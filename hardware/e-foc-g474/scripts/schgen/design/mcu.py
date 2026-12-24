@@ -68,8 +68,10 @@ def build(project, values):
 
     sh.box(175.26, 152.4, 287.02, 200.66, "Reset and boot")
     c = C(sh, "C631", "100n_0603_50V_X7R", 200.66, 176.53, "NRST", "GND", "Holds reset against noise; the pull-up is in the MCU")
-    r2 = R(sh, "R631", "10k", 241.3, 176.53, "BOOT0", "GND", "Start from flash. To enter the bootloader, tie TP602 to +3V3 at reset")
-    sh.note(180.34, 191.77, ["BOOT0 low: start from flash. Tie TP602 to +3V3 in reset for ST's bootloader."])
+    r2 = R(sh, "R631", "10k", 241.3, 176.53, "BOOT0", "GND", "Start from flash")
+    sh.note(180.34, 189.23, ["BOOT0 low: start from flash. Program through SWD only. ST's ROM bootloader",
+                           "drives PB14 (PWM_B_L) high and turns Q422 on (AN2606 Table 118): never start",
+                           "it with a motor connected."])
 
     sh.box(15.24, 205.74, 287.02, 246.38, "Test points")
     test_points(sh, 27.94, 231.14, 601, ["NRST", "BOOT0", "SWDIO", "SWCLK", "SWO", "+3V3", "GND"], pitch=22.86)

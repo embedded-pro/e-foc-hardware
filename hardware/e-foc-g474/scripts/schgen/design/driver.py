@@ -32,7 +32,7 @@ def build(project, values):
     sh.note(20.32, 123.19, [
         "Dead time: the driver adds 200 ns of its own to the firmware's. Measure the total again at bring-up (D-003).",
         "Bootstrap: 100 nF, above the data sheet's minimum for 25 nC. The high side cannot stay on at 100 %: the firmware's 95 % limit recharges it.",
-        "PHx slew: 2 V/ns maximum for the driver. The 22 ohm gate resistors (sheet 4) set it; S2 checks it."])
+        "PHx slew: 2 V/ns maximum for the driver. The gate networks on sheet 4 set it (D-027); S2 checks it."])
 
     sh.box(15.24, 152.4, 251.46, 198.12, "Safe state: all six FETs off while the MCU is in reset, unpowered or not programmed (HW-DRV-004)")
     pulls = [R(sh, f"R{301 + i}", "10k", 36.83 + 33.02 * i, 176.53, net, "GND", f"{net} pull-down") for i, net in enumerate(PWM)]

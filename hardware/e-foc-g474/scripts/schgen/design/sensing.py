@@ -12,7 +12,7 @@ def opamp(sh, ref, part, unit, x, y, purpose, mirror="x"):
     return u
 
 
-def difference_amp(sh, x, y, d, ref, part, unit, pins, name, out, what):
+def difference_amp(sh, x, y, d, ref, part, unit, pins, name, out, what, cap="33p_0603_50V_C0G", band="482 kHz: settles at 50 kHz PWM (D-028)"):
     """Gain 10 around VMID, out = VMID + 10 x (ISx_P - ISx_N). Sheet 4 says which shunt pad is P."""
     plus, minus, output = pins
     u = opamp(sh, ref, part, unit, x, y, f"{what}: gain 10")
@@ -20,9 +20,9 @@ def difference_amp(sh, x, y, d, ref, part, unit, pins, name, out, what):
     r1 = R(sh, f"R{d + 1}", "1k", x - 25.4, y - 2.54, inn, fbn, "Gain", rot=90)
     r2 = R(sh, f"R{d + 2}", "1k", x - 25.4, y + 10.16, inp, fbp, "Gain", rot=90)
     r3 = R(sh, f"R{d + 3}", "10k", x, y - 11.43, fbn, raw, "Gain", rot=90)
-    c1 = C(sh, f"C{d + 1}", "150p_0603_50V_C0G", x, y - 20.32, fbn, raw, "Bandwidth: 106 kHz", rot=90)
+    c1 = C(sh, f"C{d + 1}", cap, x, y - 20.32, fbn, raw, f"Bandwidth: {band}", rot=90)
     r4 = R(sh, f"R{d + 4}", "10k", x - 12.7, y + 19.05, fbp, "VMID", "Offset to mid-supply")
-    c2 = C(sh, f"C{d + 2}", "150p_0603_50V_C0G", x + 7.62, y + 19.05, fbp, "VMID", "Matches the feedback capacitor")
+    c2 = C(sh, f"C{d + 2}", cap, x + 7.62, y + 19.05, fbp, "VMID", "Matches the feedback capacitor")
     left, right = x - 12.7, x + 12.7
     sh.path(fbn, [r1["2"], (left, y - 2.54), u[minus]])
     sh.path(fbn, [(left, y - 2.54), (left, y - 11.43), r3["1"]])
@@ -48,7 +48,8 @@ def build(project, values):
     difference_amp(sh, 60.96, 48.26, 510, "U501", QUAD, 2, ("5", "6", "7"), "A", "CUR_A", "Phase A current")
     difference_amp(sh, 184.15, 48.26, 520, "U501", QUAD, 3, ("10", "9", "8"), "B", "CUR_B", "Phase B current")
     difference_amp(sh, 60.96, 121.92, 530, "U501", QUAD, 4, ("12", "13", "14"), "C", "CUR_C", "Phase C current")
-    difference_amp(sh, 184.15, 121.92, 540, "U502", DUAL, 1, ("3", "2", "1"), "T", "CUR_TOTAL", "Total bridge current")
+    difference_amp(sh, 184.15, 121.92, 540, "U502", DUAL, 1, ("3", "2", "1"), "T", "CUR_TOTAL", "Total bridge current",
+                   "150p_0603_50V_C0G", "106 kHz, against false over-current trips on COMP3")
 
     sh.box(12.7, 168.91, 144.78, 236.22, "Mid-supply reference and spare amplifier")
     r1 = R(sh, "R501", "100k", 25.4, 191.77, "VDDA", "VMID_DIV", "Mid-supply divider")
@@ -94,7 +95,8 @@ def build(project, values):
         "Transfer: V = VMID + 0.2 V/A x I. VMID is VDDA / 2 and VDDA is",
         "the ADC reference, so the zero does not move with the supply.",
         "",
-        "Same circuit and gain as v1 (D-012): the firmware's scaling stays.",
+        "Gain as v1 (D-012). Phases: 33 pF, to settle before the sample at",
+        "50 kHz (D-028). Total: v1's 150 pF, for a quiet COMP3 trip.",
         "",
         "Phases: positive is current into the motor. The + input takes the",
         "SHUNT_COM side of the shunt.",

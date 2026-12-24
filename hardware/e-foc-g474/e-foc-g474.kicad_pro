@@ -100,19 +100,37 @@
       "/4 Three-phase bridge and shunts/GHG_A": [
         "SIGNAL_90V"
       ],
+      "/4 Three-phase bridge and shunts/GHG_A_OFF": [
+        "SIGNAL_90V"
+      ],
       "/4 Three-phase bridge and shunts/GHG_B": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/GHG_B_OFF": [
         "SIGNAL_90V"
       ],
       "/4 Three-phase bridge and shunts/GHG_C": [
         "SIGNAL_90V"
       ],
+      "/4 Three-phase bridge and shunts/GHG_C_OFF": [
+        "SIGNAL_90V"
+      ],
       "/4 Three-phase bridge and shunts/GLG_A": [
+        "SIGNAL"
+      ],
+      "/4 Three-phase bridge and shunts/GLG_A_OFF": [
         "SIGNAL"
       ],
       "/4 Three-phase bridge and shunts/GLG_B": [
         "SIGNAL"
       ],
+      "/4 Three-phase bridge and shunts/GLG_B_OFF": [
+        "SIGNAL"
+      ],
       "/4 Three-phase bridge and shunts/GLG_C": [
+        "SIGNAL"
+      ],
+      "/4 Three-phase bridge and shunts/GLG_C_OFF": [
         "SIGNAL"
       ],
       "/4 Three-phase bridge and shunts/SHUNT_COM": [
@@ -377,6 +395,9 @@
         "SIGNAL"
       ],
       "NRST": [
+        "SIGNAL"
+      ],
+      "PGOOD_12V": [
         "SIGNAL"
       ],
       "PH_A": [

@@ -32,6 +32,7 @@ FLASH_MISO,PA6,af,SPI1_MISO,,FLASH_MISO,new
 FLASH_MOSI,PA7,af,SPI1_MOSI,,FLASH_MOSI,new
 SWDIO,PA13,af,SYS_JTMS-SWDIO,,SWDIO,
 SWCLK,PA14,af,SYS_JTCK-SWCLK,,SWCLK,
+PGOOD_12V,PB12,af,TIM1_BKIN,,PGOOD_12V,12 V buck power good; low is a fault (D-029)
 SWO,PB3,af,SYS_JTDO-SWO,,SWO,
 BOOT0,PB8,boot,GPIO,,BOOT0,pull-down and test pad
 HSE_IN,PF0,af,RCC_OSC_IN,,HSE_IN,24 MHz crystal (the firmware's hse_value)

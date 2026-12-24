@@ -36,19 +36,20 @@ def buck12(sh):
     r4 = R(sh, "R204", "100k", 165.1, 72.39, "+12V", "BUCK12_FB", "Feedback, top")
     r5 = R(sh, "R205", "9.1k", 165.1, 90.17, "BUCK12_FB", "GND", "Feedback, bottom: 12.0 V from a 1.0 V reference")
     fb = 81.28
-    sh.path("BUCK12_FB", [u["5"], (119.38, 68.58), (119.38, fb), (165.1, fb)])
+    sh.path("BUCK12_FB", [u["5"], (134.62, 68.58), (134.62, fb), (165.1, fb)])
     sh.path("BUCK12_FB", [r4["2"], (165.1, fb), r5["1"]])
-    sh.label("BUCK12_FB", (120.65, fb), (1, 0))
+    sh.label("BUCK12_FB", (137.16, fb), (1, 0))
     c6 = C(sh, "C206", "22u_1206_25V_X5R", 179.07, 72.39, "+12V", "GND", "Output (22 uF nominal in the data sheet)")
     c7 = C(sh, "C207", "22u_1206_25V_X5R", 194.31, 72.39, "+12V", "GND", "Output, for the capacitance lost at 12 V bias")
     sh.rail("+12V", 63.5, [ind["2"], r4["1"], c6["1"], c7["1"]], tap=(194.31, (0, -1)))
     sh.rail("GND", 81.28, [c6["2"], c7["2"]], tap=(186.69, (0, 1)))
-    sh.nc(u["6"])
+    sh.net(u["6"], "PGOOD_12V")
+    R(sh, "R206", "10k", 180.34, 97.79, "+3V3", "PGOOD_12V", "Pull-up: the power-good output is an open drain (D-029)")
     sh.note(20.32, 105.41, [
         "Values: TI SNVSC73B Table 9-1, 48 V to 12 V row. Load: 148 mA (S0).",
         "R201, R202: starts between 13.3 V and 17.0 V, so before the firmware's 18 V limit (HW-PWR-006).",
         "L201: Isat 1.5 A max. drop 30 % (FNR series data sheet). The switch limits at 1.3 A to 1.9 A, so it can saturate",
-        "in a short. S3 checks that fault.",
+        "in a short. S3 checks that fault. PGOOD_12V low, under about 11 V: TIM1 break on PB12 (D-029).",
         "Layout: C204 at pins 3 and 1; the SW copper small; the pad's vias to the bottom ground."])
 
 
@@ -86,6 +87,7 @@ def buck5(sh):
     sh.rail("GND", 81.28, [c3["2"], c4["2"]], tap=(381.0, (0, 1)))
     sh.note(218.44, 105.41, [
         "Values: TI TPS54202 data sheet, 5 V design. Load: 282 mA (S0). EN is open: the internal pull-up starts U202 with +12V.",
+        "L202: Isat 2.0 A max. The switch limits at 2.5 A to 3.9 A, so it can saturate in a short. S3 checks that fault.",
         "R211, R212: 5.07 V keeps the encoder and U203 supplied after the drops of F801 and the copper."])
 
 
@@ -119,9 +121,9 @@ def build(project, values):
     buck5(sh)
     ldo(sh)
     sh.box(15.24, 215.9, 208.28, 251.46, "Test points")
-    test_points(sh, 27.94, 238.76, 201, ["+12V", "+5V", "+3V3", "VDDA", "BUCK12_SW", "BUCK5_SW", "GND", "GND"], pitch=20.32)
+    test_points(sh, 27.94, 238.76, 201, ["+12V", "+5V", "+3V3", "VDDA", "BUCK12_SW", "BUCK5_SW", "GND", "GND", "PGOOD_12V"], pitch=20.32)
     classes(sh, 220.98, 149.86, 9, {
         "PWR_1A": ["+12V", "+5V", "+3V3", "BUCK5_SW"], "PWR_1A_90V": ["BUCK12_SW"], "PWR_0p5A": ["VDDA"],
-        "SIGNAL_90V": ["BUCK12_BOOT", "BUCK12_EN"], "SIGNAL": ["BUCK5_BOOT"],
+        "SIGNAL_90V": ["BUCK12_BOOT", "BUCK12_EN"], "SIGNAL": ["BUCK5_BOOT", "PGOOD_12V"],
         "ANALOG": ["BUCK12_FB", "BUCK12_RT", "BUCK5_FB"]})
     return sh

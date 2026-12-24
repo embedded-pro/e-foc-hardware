@@ -9,6 +9,10 @@ The pins are the NUCLEO-G474RE's: `pin-data/pinmap.csv`. The rest differs from v
 | Dead time | 500 ns dead band, 70 ns effective, FAN7888 | DRV8300D adds 200 ns: measure again | wrong dead-time compensation |
 | Maximum duty | 95 %, FAN7888 bootstrap | to be set from S2 | conservative |
 | Temperature | none | NTC on PC4, ADC2_IN5 | no over-temperature protection |
+| 12 V fault | none | PB12 (TIM1_BKIN), low is a fault: enable the break input, active low (D-029) | a sagging gate supply is not seen |
+| Current-sense filter | 106 kHz | 482 kHz on the phases (D-028) | none; a later sample or a higher duty limit becomes possible |
+| 50 kHz PWM | not reached | the third phase holds 5.25 µs after the trigger (firmware `sensing-chain.md` §1): duty ≤ 47 % at 50 kHz unless two ADCs sample in parallel | keep 20 kHz |
+| UCPD pull-downs | the Nucleo's | PB4 and PB6 are free of USB-C: set `PWR_CR3.UCPD1_DBDIS` | an extra 5.1 kΩ load on LED_WARNING and ENC_A |
 | External flash | none | 1 MB on SPI1: CS PA4, SCK PA5, MISO PA6, MOSI PA7 | no staged updates |
 
 **Image size.** Commit `05d67d1`, preset NUCLEO-G474RE, RelWithDebInfo, GCC 13.2.1: `e_foc.sync_foc_sensored.main` is

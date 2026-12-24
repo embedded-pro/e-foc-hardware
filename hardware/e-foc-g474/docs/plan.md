@@ -26,7 +26,9 @@ The scripts named here come from hardware-agent-kit (`.claude/skills/`, D-019) u
 - [x] `scripts/check.sh` passes: library, schematic build, netlist, ERC, pin map, footprints, sizing, traceability.
 - [x] `jlc_stock.py` on the schematic's BOM: every line in stock for 5 boards (2026-12-24).
 - [ ] CI runs `scripts/check.sh` (`e-foc-g474.yml`): written, first run on the pull request.
-- [ ] **Gate: owner review** of the nine sheets and of D-019 to D-026.
+- [x] `board-reviewer` (2026-12-24): NO-GO on F801, from a misread table column (its I_max is 40 A, not 1 A). The four MAJOR
+  findings are closed: D-027, D-028, the bootloader note on sheet 6, and S1's P-FET criterion. The smaller ones: D-029, D-030, S1, S3.
+- [x] **Gate: owner sign-off** (2026-12-24), after the review.
 
 Moved to Phase 3: this board joins the matrices in `kicad-bot.yml`, `kicad-diff.yml` and `release.yml` when it has a
 layout, because those jobs need a `.kicad_pcb`.
@@ -36,19 +38,19 @@ layout, because those jobs need a `.kicad_pcb`.
 | FET second source | BSZ075N08NS5 (C534679), same package, by its listing. Read its data sheet before the order. |
 | P-FET second source | None. The data sheets of C41408089 and C41408040 are not available. KIA35P10AD's stock is enough for 5 boards. |
 | FET land pattern | From EasyEDA, consistent with Infineon's package outline. Check it against an Infineon land drawing before Phase 3's gate. |
-| Firmware changes | 54 V trip on COMP4 (D-009), NTC (D-015), flash on SPI1 (D-011): see `firmware-interface.md`. |
+| Firmware changes | 54 V trip on COMP4 (D-009), 12 V fault on PB12 (D-029), NTC (D-015), flash on SPI1 (D-011): see `firmware-interface.md`. |
 
 ## Phase 2: simulation
 
 | ID | Question | Pass criterion |
 |---|---|---|
-| S1 | Power entry: hot plug, reversed supply, surge | bus below 80 V; P-FET gate within ±20 V; fuse intact |
-| S2 | Half-bridge: ringing, edges, losses, bootstrap; ripple current in the bus capacitors | HW-DRV-003, HW-DRV-005, HW-PWR-007 |
+| S1 | Power entry: hot plug; reversed supply, also soon after switch-off; surge | bus below 80 V; P-FET gate within ±20 V and current within I_DM (100 A each); fuse intact |
+| S2 | Half-bridge: ringing, edges, losses, bootstrap; ripple current in the bus capacitors | HW-DRV-003, HW-DRV-005, HW-PWR-007; PHx at or below 2 V/ns (D-027); the held-off FET stays off |
 | S3 | Rails and current sensing: start-up, stability, settling | rails within tolerance; sense settled at the sampling instant |
 | S4 | Braking and the over-voltage trip | bus below 80 V with the firmware's thresholds |
 
 S1 also checks the hot-plug surge of C101 against the fuse's melting I²t. S3 also checks U203 with a ceramic output
-capacitor, L201 in a short, and the current amplifiers with their output filters.
+capacitor, L201 and L202 in a short, a shorted encoder cable, and the current amplifiers with their output filters.
 
 Gate: every check passes, or the change is in the schematic; owner review.
 
@@ -71,3 +73,4 @@ Gate: `pcb_rules.py check`, DRC, `place.py gate`; the reviewer's verdict; owner 
 | Gate | Date | Conditions |
 |---|---|---|
 | Phase 0 | 2026-12-24 | O1 to O4 accepted as proposed. 5 A is the phase current's amplitude. |
+| Phase 1 | 2026-12-24 | Review first, then Phase 2. D-028 and D-029 are the owner's choices. |

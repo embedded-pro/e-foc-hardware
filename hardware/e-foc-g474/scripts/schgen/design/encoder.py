@@ -54,7 +54,8 @@ def build(project, values):
     sh.rail("GND", 119.38, [p["7"], c3["2"]], tap=(360.68, (0, 1)))
     sh.flag("ENC_5V", (124.46, 43.18))
     sh.note(20.32, 148.59, [
-        "F801: a short in the cable no longer takes +5V down with it. D801 clamps to ENC_5V, after the fuse, so a surge cannot reach +5V.",
+        "F801: limits a short in the cable after about 0.6 s at 1 A. A hard short still dips +5V, so the MCU resets and the FETs go off.",
+        "D801 clamps to ENC_5V, after the fuse, so a surge cannot reach +5V.",
         "Two inversions per channel keep the signal's polarity. U801 runs from +3V3 and takes 5 V inputs. Hall sensors use the same three inputs."])
     sh.box(15.24, 170.18, 205.74, 213.36, "Test points")
     test_points(sh, 27.94, 198.12, 801, ["ENC_5V", "ENC_A", "ENC_B", "ENC_Z", "GND"], pitch=22.86)

@@ -16,7 +16,21 @@ def half_bridge(sh, phase, i, x):
         fet.fpos = (5.08, -2.54, "left")
         y = fet["4"].y
         gate = f"G{side}G_{phase}"
-        rg = R(sh, f"R{400 + d + n}", "22", x - 27.94, y, f"G{side}_{phase}", gate, "Gate resistor: sets the edge", rot=90)
+        drive = f"G{side}_{phase}"
+        rg = R(sh, f"R{400 + d + n}", "47", x - 27.94, y, drive, gate, "Turn-on gate resistor: holds PHx under 2 V/ns (D-027)", rot=90)
+        ro = R(sh, f"R{404 + d + (n + 1) // 2}", "47", x - 20.32, y - 10.16, f"{gate}_OFF", gate,
+               "Turn-off gate resistor, in parallel with the turn-on one (D-027)", rot=90)
+        do = active(sh, f"D{d + 401 + n // 2}", "1N5819WS", "Device:D_Schottky", "Diode_SMD:D_SOD-323", x - 30.48, y - 10.16,
+                    "Lets the turn-off resistor conduct at turn-off only (D-027)")
+        do.fpos = (-3.81, 3.81, "left")
+        do.hide_value = True
+        sh.path(f"{gate}_OFF", [do["2"], (x - 25.4, y - 10.16), ro["1"]])
+        sh.path(f"{gate}_OFF", [(x - 25.4, y - 10.16), (x - 25.4, y - 15.24)])
+        sh.label(f"{gate}_OFF", (x - 25.4, y - 15.24), (-1, 0))
+        sh.path(drive, [rg["1"], (x - 35.56, y)])
+        sh.path(drive, [do["1"], (x - 35.56, y - 10.16), (x - 35.56, y)])
+        sh.label(drive, (x - 35.56, y), (-1, 0))
+        sh.path(gate, [ro["2"], (x - 15.24, y - 10.16), (x - 15.24, y)])
         rp = R(sh, f"R{401 + d + n}", "100k", x - 15.24, y + 7.62, gate, node, "Gate pull-down: off without the driver")
         rp.fpos = (-1.27, -1.27, "right")
         sh.rail(gate, y, [rg["2"], rp["1"], fet["4"]])
@@ -80,10 +94,11 @@ def build(project, values):
 
     sh.box(12.7, 218.44, 251.46, 284.48, "Notes and test points")
     sh.note(17.78, 226.06, [
-        "FETs: 103 degC calculated at 50 V, 5 A, 50 kHz and 40 degC ambient, on 6 cm2 of 70 um copper (S0). This board has 35 um: S2 and bring-up decide.",
+        "FETs: 113 degC calculated at 50 V, 5 A, 50 kHz and 40 degC ambient, on 6 cm2 of 70 um copper (S0). This board has 35 um: S2 and bring-up decide.",
+        "Gates (D-027): 47 ohm on, about 25 ohm off. U301 allows 2 V/ns on PHx. S2 checks both edges and the held-off FET.",
         "Layout: each leg's bypass pair closes the loop from the high-side drain to the shunt side ground. Gate loops return on the PHx or SRCx pin, not on GND."])
     test_points(sh, 27.94, 266.7, 401, ["PH_A", "PH_B", "PH_C", "SRC_A", "SRC_B", "SRC_C", "SHUNT_COM", "GND", "GND"], pitch=22.86)
-    classes(sh, 262.89, 160.02, 10, {
+    classes(sh, 262.89, 160.02, 13, {
         "PWR_5A_90V": ["PH_A", "PH_B", "PH_C"], "PWR_5A": ["SRC_A", "SRC_B", "SRC_C", "SHUNT_COM"],
-        "SIGNAL_90V": ["GHG_A", "GHG_B", "GHG_C", "SNUB_A", "SNUB_B", "SNUB_C"], "SIGNAL": ["GLG_A", "GLG_B", "GLG_C"]})
+        "SIGNAL_90V": ["GHG_A", "GHG_B", "GHG_C", "GHG_A_OFF", "GHG_B_OFF", "GHG_C_OFF", "SNUB_A", "SNUB_B", "SNUB_C"], "SIGNAL": ["GLG_A", "GLG_B", "GLG_C", "GLG_A_OFF", "GLG_B_OFF", "GLG_C_OFF"]})
     return sh

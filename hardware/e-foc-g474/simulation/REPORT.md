@@ -20,8 +20,8 @@ measured or simulated yet. S1 to S4 (`docs/plan.md`) come in Phase 2.
 | v1: CSD88537ND | 200 Ω | 50 kHz | 97 / 187 ns | 2.66 W | 240 °C |
 | CSD88537ND | 47 Ω | 20 kHz | 30 / 53 ns | 0.92 W | 109 °C |
 | CSD88537ND | 47 Ω | 50 kHz | 30 / 53 ns | 1.41 W | 145 °C |
-| v2: BSZ084N08NS5, 80 V single 3.3 × 3.3 | 22 Ω | 20 kHz | 38 / 47 ns | 0.61 W | 77 °C |
-| v2: BSZ084N08NS5 | 22 Ω | 50 kHz | 38 / 47 ns | 1.04 W | 103 °C |
+| v2: BSZ084N08NS5, 80 V single 3.3 × 3.3 | 47 on, 25 off Ω | 20 kHz | 62 / 52 ns | 0.68 W | 81 °C |
+| v2: BSZ084N08NS5 | 47 on, 25 off Ω | 50 kHz | 62 / 52 ns | 1.22 W | 113 °C |
 
 The v1 rows use v2's driver currents and 12 V gate drive, so they are only indicative. R_thJA is the datasheets', on
 6 cm² (one square inch) of 70 µm copper. This board has 35 µm on two layers: S2 and bring-up decide.
@@ -31,7 +31,7 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 | Check | Result | |
 |---|---|---|
 | FET voltage margin: bus ≤ 80 % of V_DS (design guide §2.1) | 62 % of 80 V (v1: 83 % of 60 V) | PASS |
-| FET T_J ≤ 125 °C at 50 V, 5 A, 50 kHz | 103 °C | PASS |
+| FET T_J ≤ 125 °C at 50 V, 5 A, 50 kHz | 113 °C | PASS |
 | TVS keeps the bus under the FETs' 80 V | up to a 32 A surge (60 V FETs: never, the part may only start to conduct at 62.7 V) | PASS |
 | TVS clamp under the buck's 85 V absolute maximum | 82.4 V at 36.4 A | PASS |
 | Reverse-polarity FETs T_J ≤ 125 °C | two in parallel: 0.41 W each, 66 °C (one alone: 1.65 W, 142 °C) | PASS |

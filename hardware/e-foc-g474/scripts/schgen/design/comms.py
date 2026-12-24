@@ -39,7 +39,7 @@ def build(project, values):
     sh.path("GND", [j["2"], (175.26, 66.04), (175.26, 81.28)])
     sh.label("GND", (175.26, 81.28), (0, 1))
     sh.note(20.32, 110.49, [
-        "D701 stands at the connector: CANH and CANL pass its pads before U701. It clamps a 24 V miswire and ESD.",
+        "D701 stands at the connector: CANH and CANL pass its pads before U701. It clamps ESD. It does not protect U701 (-4 V to 16 V) from a 24 V miswire.",
         "J701 carries GND: the nodes' grounds must meet in the cable, or the bus leaves the transceiver's common-mode range."])
 
     sh.box(210.82, 20.32, 405.13, 129.54, "Switchable split termination (HW-IF-001)")
@@ -90,7 +90,7 @@ def build(project, values):
     sh.nets(j2, {"2": "UART_RX_C", "3": "UART_TX_C"})
     C(sh, "C721", "100n_0603_50V_X7R", 152.4, 195.58, "+3V3", "GND", "D721 clamp rail bypass")
     sh.note(20.32, 212.09, [
-        "D721 clamps to +3V3, because PA3 is a 3.3 V-only pin. A 5 V adapter would feed the +3V3 rail through it: do not connect one.",
+        "D721 clamps to +3V3, because PA3 is a 3.3 V-only pin. It also feeds +3V3 from the adapter: connect a 3.3 V one only, after VBUS.",
         "J702 keeps v1's order: pin 2 goes into the MCU, pin 3 comes out of it (v1 J5 to the TM4C's PC4 U7RX and PC5 U7TX)."])
 
     sh.box(15.24, 233.68, 205.74, 276.86, "Test points")

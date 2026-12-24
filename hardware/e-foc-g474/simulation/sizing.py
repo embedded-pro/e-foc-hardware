@@ -44,10 +44,10 @@ R_SNK = VDRV / 1.5
 DUTY = 0.95
 
 
-def fet(rds, qsw, vpl, rgi, qoss, qrr, rth, rg, fsw, package_pair):
+def fet(rds, qsw, vpl, rgi, qoss, qrr, rth, rg, fsw, package_pair, rg_off=None):
     """Worst package: (loss W, T_J, edge on ns, edge off ns). package_pair: both FETs of the leg in one package."""
     ton = qsw / ((VDRV - vpl) / (rg + rgi + R_SRC))
-    toff = qsw / (vpl / (rg + rgi + R_SNK))
+    toff = qsw / (vpl / ((rg_off or rg) + rgi + R_SNK))
     conduction = IPH ** 2 * rds * HOT * (1.0 if package_pair else DUTY)
     switching = 0.5 * VBUS * IPH * (ton + toff) * fsw
     other = (qoss + qrr) * VBUS * fsw
@@ -62,10 +62,12 @@ CSD = dict(rds=15e-3, qsw=2.3e-9 + 4.6e-9 - 3.4e-9, vpl=4.0, rgi=5.5, qoss=25e-9
 BSZ = dict(rds=8.4e-3, qsw=7.1e-9, vpl=4.7, rgi=1.2, qoss=33e-9, qrr=44e-9, rth=60, package_pair=False)
 v1_50 = fet(**CSD, rg=200, fsw=50e3)
 csd_50 = fet(**CSD, rg=47, fsw=50e3)
-bsz_50 = fet(**BSZ, rg=22, fsw=50e3)
+# R4x1, R4x3 on; the same in parallel with R4x5, R4x6 and 0.3 V of Schottky off, as one resistor (D-027)
+RG_ON, RG_OFF = 47.0, 25.0
+bsz_50 = fet(**BSZ, rg=RG_ON, rg_off=RG_OFF, fsw=50e3)
 v1_20 = fet(**CSD, rg=200, fsw=20e3)
 csd_20 = fet(**CSD, rg=47, fsw=20e3)
-bsz_20 = fet(**BSZ, rg=22, fsw=20e3)
+bsz_20 = fet(**BSZ, rg=RG_ON, rg_off=RG_OFF, fsw=20e3)
 
 # --- 3 TVS clamp on the bus, straight line from V_BR max at 1 mA to V_C at I_PP (SMDJ51A)
 VBR_MIN, VBR_MAX, VC, IPP = 56.7, 62.7, 82.4, 36.4
@@ -158,7 +160,7 @@ out("| FET | R_G | f_PWM | Edges on / off | Loss | T_J |")
 out("|---|---|---|---|---|---|")
 for name, rg, f, r in (("v1: CSD88537ND, 60 V dual SO-8", 200, 20, v1_20), ("v1: CSD88537ND", 200, 50, v1_50),
                        ("CSD88537ND", 47, 20, csd_20), ("CSD88537ND", 47, 50, csd_50),
-                       ("v2: BSZ084N08NS5, 80 V single 3.3 × 3.3", 22, 20, bsz_20), ("v2: BSZ084N08NS5", 22, 50, bsz_50)):
+                       ("v2: BSZ084N08NS5, 80 V single 3.3 × 3.3", "47 on, 25 off", 20, bsz_20), ("v2: BSZ084N08NS5", "47 on, 25 off", 50, bsz_50)):
     out(f"| {name} | {rg} Ω | {f} kHz | {r[2]:.0f} / {r[3]:.0f} ns | {r[0]:.2f} W | {r[1]:.0f} °C |")
 out()
 out("The v1 rows use v2's driver currents and 12 V gate drive, so they are only indicative. R_thJA is the datasheets', on")

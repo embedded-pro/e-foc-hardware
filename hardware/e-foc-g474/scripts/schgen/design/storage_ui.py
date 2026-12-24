@@ -46,7 +46,8 @@ def build(project, values):
     for i, (net, mpn, text) in enumerate((("LED_OPERATIONAL", "KT-0603YG", "Operational"), ("LED_WARNING", "KT-0603Y", "Warning"),
                                           ("LED_FAILURE", "KT-0603R", "Failure"), ("+3V3", "KT-0603YG", "Power"))):
         x = 238.76 + 43.18 * i
-        r = R(sh, f"R{921 + i}", "470", x, 127.0, net, f"LED{i + 1}_A", f"{text} LED current: 2.8 mA at 2 V")
+        r = R(sh, f"R{921 + i}", "1k" if net == "LED_WARNING" else "470", x, 127.0, net, f"LED{i + 1}_A",
+              f"{text} LED current: " + ("1.3 mA, for PB4's 2 mA (DS12288 Table 55)" if net == "LED_WARNING" else "2.8 mA at 2 V"))
         d = active(sh, f"D{921 + i}", mpn, "Device:LED", LED, x, 142.24, f"{text} LED", rot=90, value=text)
         d.fpos = (3.81, -1.27, "left")
         sh.link(r["2"], d["2"], f"LED{i + 1}_A")
