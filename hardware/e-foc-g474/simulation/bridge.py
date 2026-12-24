@@ -3,10 +3,11 @@
 
 One cycle at 50 V, from both gates off: high side on, load on, high side off, 0.7 us of dead time (0.5 us firmware, 0.2 us driver), low side on, off, dead time, high
 side on. The load is a constant current: +5 A (out of the phase) makes the high side switch hard, -5 A the low side.
-The driver is a 5 ns conductance ramp to its supply and one to its return, each 12 V / peak current (SLVSFG5D 7.5).
+The driver is a 5 ns conductance ramp to its supply and one to its return, each 12 V / peak current.
+U301 is JSMSEMI's DRV8300DPWR-JSM or TI's DRV8300DPWR (D-036): the corners cover both.
 The low side's return is U301's GND pin, so both shunts are in that gate loop. Bootstrap supply: 11.3 V.
 RLOOP and R?GD are for convergence: far above the inductors' impedance at the ringing frequency.
-Phase slew: 30 % to 70 % of 50 V, against the driver's 2 V/ns (SLVSFG5D 7.3). 10 % to 90 % hides the fast part: the loop
+Phase slew: 30 % to 70 % of 50 V, against TI's 2 V/ns (SLVSFG5D 7.3); JSMSEMI's allows 50 V/ns (its section 2). 10 % to 90 % hides the fast part: the loop
 inductance first takes 10 V, then the other FET's diode snaps off.
 Held-off gate: the voltage on the die, against the lowest threshold: 2.2 V at 25 degC less 3.5 mV/K (the model's).
 """
@@ -18,9 +19,12 @@ import numpy as np
 import common
 from common import a, get
 
-R_BOOT, V_BOOT = 25.0, 0.85                         # U301's bootstrap diode: SLVSFG5D 7.5, highest resistance
+V_BOOT, R_DIODE = 1.25, 2.0         # D311: 1.25 V at 150 mA (JLCPCB's listing of C2128). ASSUMPTION: 2 Ohm above that
+R_INNER = 300.0                     # U301's own bootstrap diode, highest: JSMSEMI DRV8300D section 5.6 (TI: 25 Ohm)
 VBUS, IPH, TA, RTH = 50.0, 5.0, 40.0, 60.0          # R_thJA: BSZ084N08NS5 on 6 cm2 of 70 um (S0)
-DRIVER = {"weak": (0.40, 0.85), "typical": (0.75, 1.5), "strong": (1.2, 2.1)}   # source, sink A (SLVSFG5D 7.5)
+# Source, sink A. Typical: JSMSEMI section 5.6, which gives no limits. Weak: TI's lowest (SLVSFG5D 7.5).
+# Strong: ASSUMPTION, JSMSEMI's typical with TI's spread (1.2 / 0.75 and 2.1 / 1.5). TI's highest is 1.2 A, 2.1 A.
+DRIVER = {"weak": (0.40, 0.85), "typical": (1.2, 1.5), "strong": (1.92, 2.1)}
 TOL = " reltol=2e-3 abstol=1e-9 vntol=1e-5 chgtol=1e-13 itl4=100"
 SOLVER = (("method=gear" + TOL, "0.5n"), ("method=gear" + TOL, "0.4n"), ("method=trap" + TOL, "0.5n"), ("method=gear gmin=1e-10" + TOL, "0.5n"),
           ("method=gear" + TOL, "0.25n"), ("method=trap" + TOL, "0.3n"))         # settings and step, tried in this order until one converges
@@ -147,9 +151,11 @@ def main():
     # bootstrap at 95 % duty: what the high side's gate network takes in a cycle comes back while the low side is on
     charge, c_boot = 25e-9 + 11.3 * get("C413") + 11.3 / get("R412") / 20e3, 0.85 * get("C311")
     low = {f: 0.05 / f - 0.7e-6 for f in (20e3, 50e3)}
-    boot = {f: 12 - V_BOOT - charge / c_boot / (1 - math.exp(-t / (R_BOOT * c_boot))) for f, t in low.items()}
+    supply = lambda v, r: {f: 12 - v - charge / c_boot / (1 - math.exp(-t / (r * c_boot))) for f, t in low.items()}
+    boot = supply(V_BOOT, 2 * get("R307") + R_DIODE)                    # two legs can recharge through R307 at once
+    inner = supply(0.0, R_INNER)                                        # the inner diode alone, even without its drop
     ok = common.report("s2_bridge", "S2: half-bridge", rows, [
-        ("PHx slew within the driver's 2 V/ns (D-031)", worst("slew") <= 2.0,
+        ("PHx slew within TI's 2 V/ns, the lower limit of the two drivers (D-031)", worst("slew") <= 2.0,
          f"{worst('slew'):.2f} V/ns at worst; with 47 Ω (D-027) {max(r['slew'] for r in old):.1f} V/ns"),
         ("Drain-source peak at 50 V, 5 A below 64 V (HW-DRV-005)", worst("vds") <= 64,
          f"{worst('vds'):.1f} V; with 47 Ω {max(r['vds'] for r in old):.1f} V"),
@@ -157,7 +163,7 @@ def main():
         ("Gate voltage on the die within ±20 V", worst("vg_max") < 20 and min(r["vg_min"] for r in runs) > -20,
          f"{min(r['vg_min'] for r in runs):.1f} V to {worst('vg_max'):.1f} V"),
         ("High-side gate supply at 95 % duty above 6 V, where the FET's on-resistance is specified", min(boot.values()) > 6,
-         f"{boot[20e3]:.1f} V at 20 kHz, {boot[50e3]:.1f} V at 50 kHz"),
+         f"{boot[20e3]:.1f} V at 20 kHz, {boot[50e3]:.1f} V at 50 kHz; without D311 to D313 at most {inner[20e3]:.1f} V and {max(inner[50e3], 0):.1f} V"),
         ("FET T_J at 50 V, 5 A, 50 kHz, 40 °C at or below 125 °C (HW-DRV-003)", tj[50e3] <= 125,
          f"{tj[50e3]:.0f} °C; {tj[20e3]:.0f} °C at 20 kHz; {hot * 1e6:.0f} µJ a cycle in the worst FET"),
     ], ["R_thJA is the data sheet's 60 K/W on 6 cm² of 70 µm copper. This board has 35 µm on two layers: bring-up decides.",

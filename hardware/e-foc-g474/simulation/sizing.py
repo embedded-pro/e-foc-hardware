@@ -45,7 +45,7 @@ idc = 1.5 / math.sqrt(3) * IPH
 # --- 2 Half-bridge FET loss. Worst device: high side at a duty of 95 % (firmware maxDutyPercent), hard switched
 VDRV = 12.0
 HOT = 1.6            # ASSUMPTION: R_DS(on) at 125 C over 25 C
-R_SRC = VDRV / 0.75  # DRV8300D pull-up and pull-down as resistors, from the typical peak currents
+R_SRC = VDRV / 0.75  # TI's DRV8300D, the slower of the two drivers (D-036): pull-up and pull-down from the typical currents
 R_SNK = VDRV / 1.5
 DUTY = 0.95
 

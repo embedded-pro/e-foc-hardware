@@ -10,10 +10,11 @@ The board file is the source for positions. This page gives the reasons, the own
 - PHx leaves each leg to the left, straight to its terminal, on the top layer.
 - U301 is turned so its outputs face the legs in the same order. The MCU is turned so its PWM pins face U301.
 - R407 is at the top, next to its amplifier.
+- Support parts sit at the pin they serve. No other part is in the bridge or under the bars. Test points are on the bottom (D-037).
 
 ## Owner's work
 
-1. Check the anchors, move what is wrong, then lock them. The other parts wait below the outline.
+1. Review the placement. The anchors are locked; the other parts are not.
 2. Run `simulation/loop.py` and `simulation/sizing.py --write` after a move in the power stage. S5 fails above its limit.
 3. Route these nets:
 
@@ -39,5 +40,6 @@ All other cuts in the bottom ground need a reason.
 |---|---|
 | FET land | Covers every lead of Infineon's outline drawing. Infineon's land drawing could not be downloaded. |
 | Motor current in the ground plane | R407's ground end is at the top left, the input's at the bottom left. The current stays left of the amplifiers. Check it on the routed board. |
-| Fit of the other parts | A trial placement held every part without an overlap. It is not the final placement. |
+| Bootstrap capacitors | C311 is on the other side of U301. If U301 moves 2 mm to the right, all three fit at their pins. |
+| References | Provisional. Some are under a chip or far from their part; `silk.py check` lists those with no clear spot. Place them after routing. |
 | Fiducials | None on the board: order edge rails with fiducials, or add three. |

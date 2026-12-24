@@ -61,7 +61,8 @@ capacitor, L201 and L202 in a short, a shorted encoder cable, and the current am
 
 0. Keep each half-bridge's loop at or below 8 nH (D-031). S2 found 3 V/ns to 5 V/ns, not 2 V/ns, with longer loops.
    - [x] Board file, outline, fab rules and proposed anchors (`docs/layout.md`). The placement led to D-035, accepted by the owner (2026-12-24).
-1. [ ] Owner checks, moves and locks the anchors, and routes the critical nets (`docs/layout.md`).
+   - [x] Owner locked the anchors as proposed (2026-12-24). The other parts are placed; the driver changed (D-036).
+1. [ ] Owner reviews the placement and routes the critical nets (`docs/layout.md`).
 2. Add the board to the CI matrices.
 3. `pcb_rules.py apply --fab jlcpcb --netclasses`; placement and routing of the rest, with renders at each step.
 

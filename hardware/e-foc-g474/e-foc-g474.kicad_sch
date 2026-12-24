@@ -124,7 +124,7 @@
 		)
 		(uuid "9a4513fe-4201-53bb-b59e-931b5f0e3b0b")
 	)
-	(text "DRV8300D three-phase driver, 12 V gate drive\nBootstrap diodes inside, 200 ns dead time\nPWM inputs pulled down: FETs off in reset"
+	(text "DRV8300D three-phase driver, 12 V gate drive\nFits JSMSEMI's and TI's DRV8300DPWR\nPWM inputs pulled down: FETs off in reset"
 		(exclude_from_sim no)
 		(at 226.06 72.39 0)
 		(effects

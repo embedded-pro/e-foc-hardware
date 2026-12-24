@@ -106,6 +106,9 @@
       "/3 Gate driver/BST_C": [
         "SIGNAL_90V"
       ],
+      "/3 Gate driver/VBOOT": [
+        "SIGNAL"
+      ],
       "/4 Three-phase bridge and shunts/GHG_A": [
         "SIGNAL_90V"
       ],

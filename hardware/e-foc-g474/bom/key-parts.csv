@@ -1,6 +1,7 @@
 function,mpn,lcsc,qty,footprint,alt_lcsc,notes
 MCU,STM32G474RET6,C521608,1,LQFP-64_10x10mm_P0.5mm,,D-002
-Gate driver,DRV8300DPWR,C3036056,1,TSSOP-20_4.4x6.5mm_P0.65mm,,D-003
+Gate driver,DRV8300DPWR-JSM,C41421800,1,TSSOP-20_4.4x6.5mm_P0.65mm,C3036056,D-036; alternate TI DRV8300DPWR: same pins
+Bootstrap diode,1N4148WS,C2128,3,SOD-323,C7502720,D-036; 100 V 150 mA; basic part
 Half-bridge FET,BSZ084N08NS5,C534680,6,e-foc-g474:Infineon_TSDSON-8FL_3.3x3.3mm_P0.65mm,C534679,D-004; alternate BSZ075N08NS5 (80 V; 7.5 mOhm; same package) by its listing
 Reverse-polarity P-FET,KIA35P10AD,C134933,2,TO-252-2,C41408089 C41408040,D-008; alternates are unverified until their datasheets are read
 50 V to 12 V buck,LMR38010SDDAR,C5219310,1,HSOP-8-1EP_3.9x4.9mm_P1.27mm,,D-005
