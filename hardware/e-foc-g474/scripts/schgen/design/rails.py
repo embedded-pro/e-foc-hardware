@@ -6,7 +6,7 @@ from sch import Sheet
 def buck12(sh):
     sh.box(15.24, 20.32, 208.28, 134.62, "VBUS to 12 V, 1 A (LMR38010, 400 kHz)")
     u = active(sh, "U201", "LMR38010SDDAR", "e-foc-g474:LMR38010SDDA",
-               "Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias", 101.6, 63.5,
+               "e-foc-g474:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias0.3mm", 101.6, 63.5,
                "50 V to 12 V buck, 85 V abs. max. (D-005)")
     u.fpos = (-10.16, -15.24, "left")
     top = 43.18

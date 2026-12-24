@@ -40,7 +40,7 @@
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "U" (at -10.16 11.43 0) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "Value" "LMR38010SDDA" (at -10.16 -13.969999999999999 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "e-foc-g474:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias0.3mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr38010.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Description" "4.2 V to 80 V, 1 A buck converter, HSOIC-8 PowerPAD (pins: TI SNVSC73B Table 6-1)" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(symbol "LMR38010SDDA_0_1"

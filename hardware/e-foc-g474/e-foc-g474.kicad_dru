@@ -2,6 +2,7 @@
 
 # BEGIN pcb_rules managed block (jlcpcb, 2 layers). Re-run pcb_rules.py apply to change;
 # rules you add below this block override it.
+# stackup: F.Cu=SIG B.Cu=GND
 # teardrops: on; off for classes DIFF_*,RF_*
 (rule "fab: plated pad annular ring"
   (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
@@ -18,3 +19,20 @@
 (rule "quality: 45-degree corners only (no 90-degree or acute corners, no mid-track branches)"
   (constraint track_angle (min 134)))
 # END pcb_rules managed block
+
+# This board's rules. Net classes take their clearance from the voltage to GND (IPC-2221C, uncoated). These pairs need less.
+(rule "nets that float on a phase: at most 20 V to it (IPC-2221C A7, 16 V to 30 V)"
+  (condition "(A.NetName == '*GHG_A*' || A.NetName == '*GH_A' || A.NetName == '*BST_A') && (B.NetName == '*PH_A' || B.NetName == '*GHG_A*' || B.NetName == '*GH_A' || B.NetName == '*BST_A')")
+  (constraint clearance (min 0.25mm)))
+(rule "the same, phase B"
+  (condition "(A.NetName == '*GHG_B*' || A.NetName == '*GH_B' || A.NetName == '*BST_B') && (B.NetName == '*PH_B' || B.NetName == '*GHG_B*' || B.NetName == '*GH_B' || B.NetName == '*BST_B')")
+  (constraint clearance (min 0.25mm)))
+(rule "the same, phase C"
+  (condition "(A.NetName == '*GHG_C*' || A.NetName == '*GH_C' || A.NetName == '*BST_C') && (B.NetName == '*PH_C' || B.NetName == '*GHG_C*' || B.NetName == '*GH_C' || B.NetName == '*BST_C')")
+  (constraint clearance (min 0.25mm)))
+(rule "bridge FETs, inside their own land: 0.54 mm (IPC-2221C A7, 51 V to 100 V: 0.5 mm)"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('Q4*') && B.memberOfFootprint('Q4*') && !(A.NetName == '*GHG_*' && B.NetName == '*PH_*') && !(B.NetName == '*GHG_*' && A.NetName == '*PH_*') && !(A.NetName == '*GLG_*' && B.NetName == '*SRC_*') && !(B.NetName == '*GLG_*' && A.NetName == '*SRC_*')")
+  (constraint clearance (min 0.5mm)))
+(rule "U301, inside its own land: TI's pinout at 0.65 mm pitch"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U301') && B.memberOfFootprint('U301')")
+  (constraint clearance (min 0.25mm)))

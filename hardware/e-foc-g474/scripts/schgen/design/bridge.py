@@ -40,10 +40,12 @@ def half_bridge(sh, phase, i, x):
         sh.label(gate, (x - 15.24, y), (1, 0))
         sh.rail(node, NODE if side == "H" else SOURCE, [cg["2"], rp["2"], fet["1"]])
     dx = hs["5"].x
-    bulk = C(sh, f"C{401 + d}", "2.2u_1206_100V_X7R", x + 24.13, 53.34, "VBUS", "GND", f"Phase {phase} loop bypass")
-    hf = C(sh, f"C{402 + d}", "100n_0603_100V_X7R", x + 41.91, 53.34, "VBUS", "GND", f"Phase {phase} loop bypass, HF, at the drain")
+    bulk = C(sh, f"C{401 + d}", "2.2u_1206_100V_X7R", x + 24.13, 53.34, "VBUS", "SHUNT_COM", f"Phase {phase} loop bypass (D-035)")
+    hf = C(sh, f"C{402 + d}", "100n_0603_100V_X7R", x + 41.91, 53.34, "VBUS", "SHUNT_COM",
+           f"Phase {phase} loop bypass, HF: from the high-side drain to the shunt's common side (D-035)")
     sh.rail("VBUS", TOP, [hs["5"], bulk["1"], hf["1"]])
-    sh.rail("GND", 62.23, [bulk["2"], hf["2"]], tap=(x + 33.02, (0, 1)))
+    sh.rail("SHUNT_COM", 62.23, [bulk["2"], hf["2"]])
+    sh.label("SHUNT_COM", (x + 33.02, 62.23), (0, 1))
     rs = R(sh, f"R45{i + 1}", "10", x + 24.13, 87.63, out, f"SNUB_{phase}", "Snubber: slows the snap of the other FET's diode (D-031)")
     cs = C(sh, f"C45{i + 1}", "470p_0603_100V_C0G", x + 24.13, 100.33, f"SNUB_{phase}", f"SRC_{phase}",
            "Snubber: slows the snap of the other FET's diode (D-031)")
@@ -99,7 +101,7 @@ def build(project, values):
     sh.note(17.78, 226.06, [
         "FETs: junction temperature from S2, on 6 cm2 of 70 um copper. This board has 35 um: bring-up decides.",
         "Gates (D-031): 150 ohm on, about 20 ohm off, 1 nF gate to source, snubber fitted. U301 allows 2 V/ns on PHx. S2 checks both edges and the held-off FET.",
-        "Layout: at most 8 nH in each leg's loop, without the parts (S2). Its bypass pair closes the loop from the high-side drain to the shunt side ground. Gate loops return on the PHx or SRCx pin, not on GND."])
+        "Layout: at most 8 nH in each leg's loop, without the parts (S2). Its bypass pair closes the loop on SHUNT_COM, not GND: R407 is too far away (D-035). Gate loops return on the PHx or SRCx pin, not on GND."])
     test_points(sh, 27.94, 266.7, 401, ["PH_A", "PH_B", "PH_C", "SRC_A", "SRC_B", "SRC_C", "SHUNT_COM", "GND", "GND"], pitch=22.86)
     classes(sh, 262.89, 160.02, 13, {
         "PWR_5A_90V": ["PH_A", "PH_B", "PH_C"], "PWR_5A": ["SRC_A", "SRC_B", "SRC_C", "SHUNT_COM"],

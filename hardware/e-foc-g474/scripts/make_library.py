@@ -6,13 +6,15 @@
 
 Sources:
     DRV8300D     TI SLVSFG5D Table 6-2, PW package (TSSOP-20). The footprint is KiCad's.
-    LMR38010     TI SNVSC73B Table 6-1, DDA package (HSOIC-8, thermal pad = pin 9). The footprint is KiCad's.
-    TSDSON-8FL   Pad positions from the EasyEDA land for C534680. They agree with the package outline in Infineon's
-                 BSZ084N08NS5 data sheet (PG-TSDSON-8 FL). ASSUMPTION: no Infineon land drawing was found; check the
-                 land against one before the layout gate.
+    LMR38010     TI SNVSC73B Table 6-1, DDA package (HSOIC-8, thermal pad = pin 9). The footprint is KiCad's,
+                 with its thermal vias at 0.3/0.7 mm: 0.2/0.5 mm leaves 0.15 mm of ring, and JLCPCB wants 0.18 mm.
+    TSDSON-8FL   Pad positions from the EasyEDA land for C534680. The pads cover every lead in Infineon's outline
+                 drawing (BSZ084N08NS5 data sheet Rev. 2.2, figure 1), nominal size, gate at the right corner.
+                 ASSUMPTION: Infineon's own land drawing could not be downloaded; check the land against it.
     K3-2380S-E1  Land pattern in the switch's drawing (C145837). Pad numbers are ours: 1-2-3 is the left column and
                  4-5-6 the right one, top to bottom; 2 and 5 are the commons, 1 and 4 close at the same end.
 """
+import os
 import pathlib
 import sys
 
@@ -39,7 +41,7 @@ DRV8300D = dict(
 )
 LMR38010 = dict(
     name="LMR38010SDDA", ref="U",
-    footprint="Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias",
+    footprint="e-foc-g474:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias0.3mm",
     datasheet="https://www.ti.com/lit/ds/symlink/lmr38010.pdf",
     description="4.2 V to 80 V, 1 A buck converter, HSOIC-8 PowerPAD (pins: TI SNVSC73B Table 6-1)",
     body=(-10.16, -12.7, 10.16, 10.16),
@@ -138,6 +140,17 @@ def slide_switch():
                      [(-2.12, -3.72, 2.12, -3.72), (-2.12, 3.72, 2.12, 3.72), (-2.12, -3.72, -2.12, -2.8)])
 
 
+def hsop():
+    """KiCad's HSOP-8 with larger thermal vias."""
+    share = pathlib.Path(os.environ.get("KICAD10_FOOTPRINT_DIR", "/usr/share/kicad/footprints"))
+    name = "HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias"
+    text = (share / "Package_SO.pretty" / f"{name}.kicad_mod").read_text(encoding="utf-8")
+    old, new = "(size 0.5 0.5)\n\t\t(drill 0.2)", "(size 0.7 0.7)\n\t\t(drill 0.3)"
+    assert text.count(old) == 6, "KiCad changed its HSOP-8 footprint"
+    return text.replace(old, new).replace(name, HSOP)
+
+
+HSOP = "HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias0.3mm"
 SW_X, SW_PAD = 2.5, (2.0, 0.8)
 SYM_TABLE = f"""(sym_lib_table
 \t(version 7)
@@ -155,6 +168,7 @@ def main():
     pretty = OUT / f"{LIB}.pretty"
     files = {OUT / f"{LIB}.kicad_sym": symbol_library(),
              pretty / "Infineon_TSDSON-8FL_3.3x3.3mm_P0.65mm.kicad_mod": tsdson(),
+             pretty / f"{HSOP}.kicad_mod": hsop(),
              pretty / "SW_DPDT_Slide_K3-2380S-E1.kicad_mod": slide_switch(),
              OUT / "sym-lib-table": SYM_TABLE, OUT / "fp-lib-table": FP_TABLE}
     stale = [p for p, text in files.items() if not p.exists() or p.read_text(encoding="utf-8") != text]

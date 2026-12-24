@@ -7,6 +7,7 @@
 | S2 | `bridge.py` | ngspice with Infineon's FET model: one switching cycle at the die, driver, loop and temperature corners |
 | S3 | `sensing.py` | ngspice for the amplifiers; hand calculation for the rails |
 | S4 | `braking.py` | ngspice: the 54 V trip and the motor's inductance |
+| S5 | `loop.py` | Partial inductances of each half-bridge loop, from the pads on the board |
 
 ```bash
 sudo apt-get install -y ngspice && pip install numpy matplotlib

@@ -37,7 +37,7 @@ layout, because those jobs need a `.kicad_pcb`.
 |---|---|
 | FET second source | BSZ075N08NS5 (C534679), same package, by its listing. Read its data sheet before the order. |
 | P-FET second source | None. The data sheets of C41408089 and C41408040 are not available. KIA35P10AD's stock is enough for 5 boards. |
-| FET land pattern | From EasyEDA, consistent with Infineon's package outline. Check it against an Infineon land drawing before Phase 3's gate. |
+| FET land pattern | From EasyEDA, consistent with Infineon's package outline. It covers every lead (`docs/layout.md`). Check it against an Infineon land drawing before Phase 3's gate. |
 | Firmware changes | 54 V trip on COMP4 (D-009), 12 V fault on PB12 (D-029), NTC (D-015), flash on SPI1 (D-011): see `firmware-interface.md`. |
 
 ## Phase 2: simulation
@@ -60,7 +60,8 @@ capacitor, L201 and L202 in a short, a shorted encoder cable, and the current am
 ## Phase 3: layout
 
 0. Keep each half-bridge's loop at or below 8 nH (D-031). S2 found 3 V/ns to 5 V/ns, not 2 V/ns, with longer loops.
-1. Owner places and locks the connectors, FETs, shunts, driver, bucks and MCU, and routes the critical nets.
+   - [x] Board file, outline, fab rules and proposed anchors (`docs/layout.md`). The placement led to D-035.
+1. [ ] Owner checks, moves and locks the anchors, accepts D-035, and routes the critical nets (`docs/layout.md`).
 2. Add the board to the CI matrices.
 3. `pcb_rules.py apply --fab jlcpcb --netclasses`; placement and routing of the rest, with renders at each step.
 

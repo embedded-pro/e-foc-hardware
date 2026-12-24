@@ -63,10 +63,10 @@ LB VS VBUS 50n
 RB VS VBUS 1
 C1 VBUS C1A {a('c_2u2_at_50v')} IC={vbus}
 L1 C1A C1B {a('esl_1206')}
-R1 C1B 0 5m
+R1 C1B COM 5m
 C2 VBUS C2A {get('C412')} IC={vbus}
 L2 C2A C2B {a('esl_0603')}
-R2 C2B 0 15m
+R2 C2B COM 15m
 LLOOP VBUS DH {loop}
 RLOOP VBUS DH 100
 VHD DH DHX 0
@@ -77,7 +77,7 @@ RGH GH PH {get('R412')}
 RGL GL SRC {get('R414')}
 LS1 SRC S1 {a('l_shunt')}
 RS1 S1 COM 20m
-LS2 COM S2 {a('l_shunt')}
+LS2 COM S2 {a('l_shunt') + a('l_common')}
 RS2 S2 0 20m
 IL PH 0 PWL(0 0 0.2u 0 0.3u {current})
 {snub}""" + gate("H", "DRH", "GH", "PH", 11.3, high, r_on, r_off, src, snk) \

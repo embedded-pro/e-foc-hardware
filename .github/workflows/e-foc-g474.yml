@@ -35,5 +35,8 @@ jobs:
           sudo apt-get install -y --no-install-recommends kicad kicad-symbols kicad-footprints
           kicad-cli version
 
+      - name: Install the Python packages
+        run: pip install -r .claude/skills/requirements.txt
+
       - name: Run every check
         run: hardware/e-foc-g474/scripts/check.sh

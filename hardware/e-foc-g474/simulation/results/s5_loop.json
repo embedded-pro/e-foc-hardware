@@ -1,0 +1,28 @@
+{
+  "title": "S5: the half-bridge loops as placed",
+  "values": {},
+  "rows": [
+    {
+      "leg": "A",
+      "loop nH": "7.9",
+      "with the bypass on GND": "19.9"
+    },
+    {
+      "leg": "B",
+      "loop nH": "8.3",
+      "with the bypass on GND": "17.6"
+    },
+    {
+      "leg": "C",
+      "loop nH": "7.9",
+      "with the bypass on GND": "12.2"
+    }
+  ],
+  "checks": [
+    {
+      "check": "Each loop within S2's 8 nH plus one shunt and the 100 nF (D-031, D-035)",
+      "pass": true,
+      "detail": "8.3 nH; limit 10.1 nH"
+    }
+  ]
+}
