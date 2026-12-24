@@ -53,7 +53,7 @@ S1 also checks the hot-plug surge of C101 against the fuse's melting I²t. S3 al
 capacitor, L201 and L202 in a short, a shorted encoder cable, and the current amplifiers with their output filters.
 
 - [x] S1 to S4 pass (`simulation/REPORT.md`). They changed the schematic: D-031, D-032 and D-034.
-- [ ] **Gate: owner review**, with two points to accept:
+- [x] **Gate: owner sign-off** (2026-12-24), with two points accepted:
   - D-031 fits the snubbers. HW-DRV-005 said "provided, not fitted" when Phase 0 was signed off.
   - D-033 leaves out a soft start. A live supply then needs 0.25 Ω in its path, or its switch closed last (HW-PWR-009).
 
@@ -78,3 +78,4 @@ Gate: `pcb_rules.py check`, DRC, `place.py gate`; the reviewer's verdict; owner 
 |---|---|---|
 | Phase 0 | 2026-12-24 | O1 to O4 accepted as proposed. 5 A is the phase current's amplitude. |
 | Phase 1 | 2026-12-24 | Review first, then Phase 2. D-028 and D-029 are the owner's choices. |
+| Phase 2 | 2026-12-24 | Snubbers fitted (D-031) and no soft start (D-033) accepted. |
