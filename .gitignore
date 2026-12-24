@@ -63,3 +63,7 @@ Thumbs.db
 .vscode/*.local
 # ---- Python ----
 __pycache__/
+
+# ---- simulation ----
+hardware/*/simulation/work/
+hardware/*/simulation/models/infineon/

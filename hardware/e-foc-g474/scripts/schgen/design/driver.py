@@ -24,15 +24,15 @@ def build(project, values):
                                                  ("C", "14", "12", "13", "9"))):
         b, s = u[bst], u[sw]
         cap = C(sh, f"C{311 + i}", "100n_0603_50V_X7R", 177.8, b.y + 3.81, f"BST_{phase}", f"PH_{phase}",
-                f"Phase {phase} bootstrap: 25 nC gate charge moves it by 0.25 V")
+                f"Phase {phase} bootstrap: 37 nC of gate charge moves it by 0.4 V")
         sh.rail(f"BST_{phase}", b.y, [b, cap["1"]])
         sh.label(f"BST_{phase}", (152.4, b.y), (1, 0))
         sh.rail(f"PH_{phase}", s.y, [s, cap["2"]], label="right", ext=15.24)
         sh.nets(u, {gh: f"GH_{phase}", gl: f"GL_{phase}"})
     sh.note(20.32, 123.19, [
         "Dead time: the driver adds 200 ns of its own to the firmware's. Measure the total again at bring-up (D-003).",
-        "Bootstrap: 100 nF, above the data sheet's minimum for 25 nC. The high side cannot stay on at 100 %: the firmware's 95 % limit recharges it.",
-        "PHx slew: 2 V/ns maximum for the driver. The gate networks on sheet 4 set it (D-027); S2 checks it."])
+        "Bootstrap: 100 nF, above the data sheet's minimum for 37 nC (FET and its 1 nF). The high side cannot stay on at 100 %: the firmware's 95 % limit recharges it.",
+        "PHx slew: 2 V/ns maximum for the driver. The gate networks on sheet 4 set it (D-031); S2 checks it."])
 
     sh.box(15.24, 152.4, 251.46, 198.12, "Safe state: all six FETs off while the MCU is in reset, unpowered or not programmed (HW-DRV-004)")
     pulls = [R(sh, f"R{301 + i}", "10k", 36.83 + 33.02 * i, 176.53, net, "GND", f"{net} pull-down") for i, net in enumerate(PWM)]

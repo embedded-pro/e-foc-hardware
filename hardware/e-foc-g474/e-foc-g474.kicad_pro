@@ -55,6 +55,15 @@
       "+5V": [
         "PWR_1A"
       ],
+      "/1 Power entry and protection/BLK_B": [
+        "SIGNAL_90V"
+      ],
+      "/1 Power entry and protection/BLK_C": [
+        "SIGNAL_90V"
+      ],
+      "/1 Power entry and protection/BLK_S": [
+        "SIGNAL_90V"
+      ],
       "/1 Power entry and protection/PFET_G": [
         "SIGNAL_90V"
       ],

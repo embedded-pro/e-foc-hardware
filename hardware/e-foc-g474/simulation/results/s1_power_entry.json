@@ -1,0 +1,261 @@
+{
+  "title": "S1: power entry",
+  "values": {
+    "C101": 0.00021999999999999998,
+    "C103": 1e-09,
+    "R101": 47000.0,
+    "R102": 100000.0,
+    "R103": 100.0,
+    "R104": 22.0,
+    "R201": 200000.0,
+    "R202": 18000.0,
+    "R551": 200000.0,
+    "R552": 10000.0
+  },
+  "rows": [
+    {
+      "case": "hot plug, 50 m\u03a9, 0.5 \u00b5H",
+      "input A": "429",
+      "A in each P-FET": "215",
+      "I\u00b2t A\u00b2s": "3.48",
+      "bus max V": "50.0",
+      "V_GS max V": "11.9"
+    },
+    {
+      "case": "hot plug, 50 m\u03a9, 2.0 \u00b5H",
+      "input A": "309",
+      "A in each P-FET": "154",
+      "I\u00b2t A\u00b2s": "3.38",
+      "bus max V": "60.5",
+      "V_GS max V": "11.9"
+    },
+    {
+      "case": "hot plug, 100 m\u03a9, 0.5 \u00b5H",
+      "input A": "307",
+      "A in each P-FET": "153",
+      "I\u00b2t A\u00b2s": "2.13",
+      "bus max V": "50.0",
+      "V_GS max V": "11.9"
+    },
+    {
+      "case": "hot plug, 100 m\u03a9, 2.0 \u00b5H",
+      "input A": "242",
+      "A in each P-FET": "121",
+      "I\u00b2t A\u00b2s": "2.13",
+      "bus max V": "51.9",
+      "V_GS max V": "11.9"
+    },
+    {
+      "case": "hot plug, 250 m\u03a9, 0.5 \u00b5H",
+      "input A": "163",
+      "A in each P-FET": "81",
+      "I\u00b2t A\u00b2s": "0.99",
+      "bus max V": "50.0",
+      "V_GS max V": "11.9"
+    },
+    {
+      "case": "hot plug, 250 m\u03a9, 2.0 \u00b5H",
+      "input A": "145",
+      "A in each P-FET": "72",
+      "I\u00b2t A\u00b2s": "0.99",
+      "bus max V": "50.0",
+      "V_GS max V": "11.9"
+    },
+    {
+      "case": "hot plug, 500 m\u03a9, 0.5 \u00b5H",
+      "input A": "90",
+      "A in each P-FET": "45",
+      "I\u00b2t A\u00b2s": "0.53",
+      "bus max V": "50.0",
+      "V_GS max V": "11.9"
+    },
+    {
+      "case": "hot plug, 500 m\u03a9, 2.0 \u00b5H",
+      "input A": "85",
+      "A in each P-FET": "43",
+      "I\u00b2t A\u00b2s": "0.53",
+      "bus max V": "50.0",
+      "V_GS max V": "11.9"
+    },
+    {
+      "case": "hot plug, 1000 m\u03a9, 0.5 \u00b5H",
+      "input A": "47",
+      "A in each P-FET": "24",
+      "I\u00b2t A\u00b2s": "0.27",
+      "bus max V": "49.9",
+      "V_GS max V": "11.9"
+    },
+    {
+      "case": "hot plug, 1000 m\u03a9, 2.0 \u00b5H",
+      "input A": "46",
+      "A in each P-FET": "23",
+      "I\u00b2t A\u00b2s": "0.27",
+      "bus max V": "49.9",
+      "V_GS max V": "11.9"
+    },
+    {
+      "case": "\u221250 V on a bus at 0 V, 0.3 \u00b5H",
+      "input A": "3",
+      "A in each P-FET": "1",
+      "I\u00b2t A\u00b2s": "0.00",
+      "bus max V": "0.0",
+      "V_GS max V": "1.9"
+    },
+    {
+      "case": "\u221250 V on a bus at 0 V, 1.0 \u00b5H",
+      "input A": "1",
+      "A in each P-FET": "1",
+      "I\u00b2t A\u00b2s": "0.00",
+      "bus max V": "0.0",
+      "V_GS max V": "1.8"
+    },
+    {
+      "case": "\u221250 V on a bus at 2 V, 0.3 \u00b5H",
+      "input A": "33",
+      "A in each P-FET": "17",
+      "I\u00b2t A\u00b2s": "0.00",
+      "bus max V": "2.5",
+      "V_GS max V": "2.8"
+    },
+    {
+      "case": "\u221250 V on a bus at 2 V, 1.0 \u00b5H",
+      "input A": "17",
+      "A in each P-FET": "8",
+      "I\u00b2t A\u00b2s": "0.00",
+      "bus max V": "2.3",
+      "V_GS max V": "2.4"
+    },
+    {
+      "case": "\u221250 V on a bus at 5 V, 0.3 \u00b5H",
+      "input A": "99",
+      "A in each P-FET": "50",
+      "I\u00b2t A\u00b2s": "0.01",
+      "bus max V": "6.9",
+      "V_GS max V": "5.4"
+    },
+    {
+      "case": "\u221250 V on a bus at 5 V, 1.0 \u00b5H",
+      "input A": "68",
+      "A in each P-FET": "34",
+      "I\u00b2t A\u00b2s": "0.00",
+      "bus max V": "5.0",
+      "V_GS max V": "5.3"
+    },
+    {
+      "case": "\u221250 V on a bus at 13.3 V, 0.3 \u00b5H",
+      "input A": "181",
+      "A in each P-FET": "91",
+      "I\u00b2t A\u00b2s": "0.03",
+      "bus max V": "14.3",
+      "V_GS max V": "12.0"
+    },
+    {
+      "case": "\u221250 V on a bus at 13.3 V, 1.0 \u00b5H",
+      "input A": "131",
+      "A in each P-FET": "65",
+      "I\u00b2t A\u00b2s": "0.03",
+      "bus max V": "13.3",
+      "V_GS max V": "11.9"
+    },
+    {
+      "case": "the same at 13.3 V without Q103, 0.3 \u00b5H",
+      "input A": "380",
+      "A in each P-FET": "190",
+      "I\u00b2t A\u00b2s": "32.95",
+      "bus max V": "13.3",
+      "V_GS max V": "12.1"
+    },
+    {
+      "case": "the same at 13.3 V without Q103, 1.0 \u00b5H",
+      "input A": "353",
+      "A in each P-FET": "176",
+      "I\u00b2t A\u00b2s": "35.30",
+      "bus max V": "13.3",
+      "V_GS max V": "12.0"
+    },
+    {
+      "case": "input shorted at 50 V, 0.3 \u00b5H",
+      "input A": "169",
+      "A in each P-FET": "84",
+      "I\u00b2t A\u00b2s": "1.26",
+      "bus max V": "51.6",
+      "V_GS max V": "12.0"
+    },
+    {
+      "case": "input shorted at 50 V, 1.0 \u00b5H",
+      "input A": "170",
+      "A in each P-FET": "85",
+      "I\u00b2t A\u00b2s": "1.30",
+      "bus max V": "50.0",
+      "V_GS max V": "11.9"
+    },
+    {
+      "case": "surge, 32 A 10/1000 \u00b5s",
+      "input A": "0",
+      "A in each P-FET": "0",
+      "I\u00b2t A\u00b2s": "0.00",
+      "bus max V": "76.0",
+      "V_GS max V": "11.9"
+    },
+    {
+      "case": "6.6 A of braking, hot",
+      "input A": "7",
+      "A in each P-FET": "3",
+      "I\u00b2t A\u00b2s": "0.85",
+      "bus max V": "51.0",
+      "V_GS max V": "11.9"
+    }
+  ],
+  "checks": [
+    {
+      "check": "Hot plug through 0.25 \u03a9 or more: each P-FET within its 100 A pulse rating (HW-PWR-009)",
+      "pass": true,
+      "detail": "81 A; 215 A through 50 m\u03a9"
+    },
+    {
+      "check": "Reversed supply on a bus of 0 V to 13.3 V: each P-FET within 100 A (HW-PWR-002)",
+      "pass": true,
+      "detail": "91 A; 190 A without Q103"
+    },
+    {
+      "check": "Reversed supply: the bus does not go below \u22120.3 V",
+      "pass": true,
+      "detail": "-0.03 V; -5.2 V without Q103"
+    },
+    {
+      "check": "Input shorted at 50 V: each P-FET within 100 A",
+      "pass": true,
+      "detail": "85 A"
+    },
+    {
+      "check": "Fuse whole in every case: I\u00b2t below 15 A\u00b2s",
+      "pass": true,
+      "detail": "3.5 A\u00b2s; 35 A\u00b2s without Q103"
+    },
+    {
+      "check": "Bus below 80 V (HW-PWR-003)",
+      "pass": true,
+      "detail": "76.0 V"
+    },
+    {
+      "check": "P-FET gate within \u00b120 V",
+      "pass": true,
+      "detail": "12.0 V"
+    },
+    {
+      "check": "Avalanche energy when the blocker opens below a tenth of the 345 mJ rating",
+      "pass": true,
+      "detail": "14.5 mJ"
+    },
+    {
+      "check": "Braking at the 6.6 A trip leaves the P-FETs on",
+      "pass": true,
+      "detail": "V_GS 11.8 V at the end"
+    },
+    {
+      "check": "The surge and braking cases start with the P-FETs on",
+      "pass": true,
+      "detail": "V_GS above 10 V at time zero"
+    }
+  ]
+}

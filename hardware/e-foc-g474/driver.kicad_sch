@@ -1184,7 +1184,7 @@
 		)
 		(uuid "105bc2f0-3e99-5551-bce1-711a9fcaec9c")
 	)
-	(text "Dead time: the driver adds 200 ns of its own to the firmware's. Measure the total again at bring-up (D-003).\nBootstrap: 100 nF, above the data sheet's minimum for 25 nC. The high side cannot stay on at 100 %: the firmware's 95 % limit recharges it.\nPHx slew: 2 V/ns maximum for the driver. The gate networks on sheet 4 set it (D-027); S2 checks it."
+	(text "Dead time: the driver adds 200 ns of its own to the firmware's. Measure the total again at bring-up (D-003).\nBootstrap: 100 nF, above the data sheet's minimum for 37 nC (FET and its 1 nF). The high side cannot stay on at 100 %: the firmware's 95 % limit recharges it.\nPHx slew: 2 V/ns maximum for the driver. The gate networks on sheet 4 set it (D-031); S2 checks it."
 		(exclude_from_sim no)
 		(at 20.32 128.27 0)
 		(effects
@@ -3770,7 +3770,7 @@
 				)
 			)
 		)
-		(property "Purpose" "Phase A bootstrap: 25 nC gate charge moves it by 0.25 V"
+		(property "Purpose" "Phase A bootstrap: 37 nC of gate charge moves it by 0.4 V"
 			(at 177.8 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3902,6 +3902,82 @@
 			(project "e-foc-g474"
 				(path "/59c7cc85-6aaa-5d75-b473-66e6d9d7b7ba/0023ab55-03c1-5495-a097-ea865e229566"
 					(reference "TP308")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 226.06 232.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1919f478-19ea-5b5e-9e7f-c026f5f18205")
+		(property "Reference" "#PWR0050"
+			(at 226.06 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 226.06 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 232.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ede3f8e1-c5c9-53f2-bc7a-4f1fe6960352")
+		)
+		(instances
+			(project "e-foc-g474"
+				(path "/59c7cc85-6aaa-5d75-b473-66e6d9d7b7ba/0023ab55-03c1-5495-a097-ea865e229566"
+					(reference "#PWR0050")
 					(unit 1)
 				)
 			)
@@ -4802,8 +4878,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 41.91 71.12 0)
+		(lib_id "power:+12V")
+		(at 31.75 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4813,7 +4889,7 @@
 		(dnp no)
 		(uuid "569a288d-fb97-5b88-9e31-36305bf54ba9")
 		(property "Reference" "#PWR0046"
-			(at 41.91 71.12 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4823,8 +4899,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 41.91 74.93 0)
+		(property "Value" "+12V"
+			(at 31.75 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4834,7 +4910,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 71.12 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4845,7 +4921,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 71.12 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4856,7 +4932,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 41.91 71.12 0)
+			(at 31.75 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5270,7 +5346,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 134.62 116.84 0)
+		(at 119.38 186.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5280,7 +5356,7 @@
 		(dnp no)
 		(uuid "64c25f77-ef2c-57ee-9a0a-dbecf1aa06cc")
 		(property "Reference" "#PWR0048"
-			(at 134.62 116.84 0)
+			(at 119.38 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5291,7 +5367,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 134.62 120.65 0)
+			(at 119.38 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5301,7 +5377,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 134.62 116.84 0)
+			(at 119.38 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5312,7 +5388,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 116.84 0)
+			(at 119.38 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5323,7 +5399,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 134.62 116.84 0)
+			(at 119.38 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6016,7 +6092,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 226.06 232.41 0)
+		(at 134.62 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6026,7 +6102,7 @@
 		(dnp no)
 		(uuid "80441aad-0024-51ec-89f4-4c9757f00d59")
 		(property "Reference" "#PWR0049"
-			(at 226.06 232.41 0)
+			(at 134.62 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6037,7 +6113,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 226.06 236.22 0)
+			(at 134.62 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6047,7 +6123,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 226.06 232.41 0)
+			(at 134.62 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6058,7 +6134,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 232.41 0)
+			(at 134.62 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6069,7 +6145,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 226.06 232.41 0)
+			(at 134.62 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6205,7 +6281,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 119.38 186.69 0)
+		(at 41.91 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6215,7 +6291,7 @@
 		(dnp no)
 		(uuid "ac6ceaeb-4786-5684-9572-fdea98c6e256")
 		(property "Reference" "#PWR0047"
-			(at 119.38 186.69 0)
+			(at 41.91 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6226,7 +6302,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 119.38 190.5 0)
+			(at 41.91 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6236,7 +6312,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.38 186.69 0)
+			(at 41.91 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6247,7 +6323,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 186.69 0)
+			(at 41.91 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6258,7 +6334,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 119.38 186.69 0)
+			(at 41.91 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6479,7 +6555,7 @@
 				)
 			)
 		)
-		(property "Purpose" "Phase B bootstrap: 25 nC gate charge moves it by 0.25 V"
+		(property "Purpose" "Phase B bootstrap: 37 nC of gate charge moves it by 0.4 V"
 			(at 177.8 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -6500,82 +6576,6 @@
 			(project "e-foc-g474"
 				(path "/59c7cc85-6aaa-5d75-b473-66e6d9d7b7ba/0023ab55-03c1-5495-a097-ea865e229566"
 					(reference "C312")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+12V")
-		(at 31.75 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c27de279-4c64-5404-8645-a08920dd8b86")
-		(property "Reference" "#PWR0045"
-			(at 31.75 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+12V"
-			(at 31.75 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 31.75 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 31.75 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 31.75 38.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "54431308-c77d-5b9e-a93b-e087f089a822")
-		)
-		(instances
-			(project "e-foc-g474"
-				(path "/59c7cc85-6aaa-5d75-b473-66e6d9d7b7ba/0023ab55-03c1-5495-a097-ea865e229566"
-					(reference "#PWR0045")
 					(unit 1)
 				)
 			)
@@ -6668,7 +6668,7 @@
 				)
 			)
 		)
-		(property "Purpose" "Phase C bootstrap: 25 nC gate charge moves it by 0.25 V"
+		(property "Purpose" "Phase C bootstrap: 37 nC of gate charge moves it by 0.4 V"
 			(at 177.8 97.79 0)
 			(hide yes)
 			(show_name no)

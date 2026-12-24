@@ -1,0 +1,26 @@
+## S3: rails and current sensing
+
+| PWM | time to settle | error at the sample |
+|---|---|---|
+| 20 kHz, 70 % | 6.55 µs | 0.00 % |
+| 50 kHz, 47 % | 4.35 µs | 0.01 % |
+| 50 kHz, 70 % | 2.05 µs | 1.48 % |
+
+| Check | Result | |
+|---|---|---|
+| Phase current settled to 0.5 % at the sample, 20 kHz and 70 % duty (D-028) | 0.00 % | PASS |
+| The same at 50 kHz and 47 % duty | 0.01 % | PASS |
+| Sensing slope 0.2 V/A within 1 % (HW-SNS-001) | 0.1999 V/A | PASS |
+| Total-current signal reaches 90 % within 5 µs, for the COMP3 trip | 3.9 µs | PASS |
+| Amplifiers' phase margin at least 45° | 106° on the phases, 67° on the total | PASS |
+| 12 V rail within the driver's 5 V to 20 V, and above 11 V (HW-PWR-006) | 11.59 / 11.99 / 12.39 V | PASS |
+| 5 V rail within 4.75 V to 5.5 V | 4.85 / 5.07 / 5.29 V | PASS |
+| U201's output capacitance: 15 µF at 60 % loss, at most 220 µF (SNVSC73B 9.2.2.5) | 76 µF nominal, all parts on +12V | PASS |
+| U201 charges +12V in its 4 ms soft start within its 1 A | 228 mA and 148 mA of load | PASS |
+| U202's crossover below 40 kHz (SLVSD26A equation 14) | 18 kHz, 30 kHz with 40 % of the capacitance lost | PASS |
+| +12V shorted: L201's peak within 1.5 times the highest limit | 2.25 A; limit 1.3 A to 1.9 A, L201 at 30 % of its value | PASS |
+| +5V shorted: L202's peak within 1.5 times the highest limit | 4.20 A; limit 2.5 A to 3.9 A, L202 at 30 % of its value | PASS |
+
+- At 50 kHz and 70 % duty the first phase needs two ADCs sampling in parallel, whatever the filter.
+- A shorted encoder cable takes U202 into its current limit until F801 opens. The MCU resets and the FETs go off (D-030).
+- The bucks' loops and U203's loop are not simulated: no usable models. Bring-up steps their loads.

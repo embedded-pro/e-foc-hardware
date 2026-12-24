@@ -39,6 +39,26 @@ def build(project, values):
     z.fpos = (2.54, -1.27, "left")
     sh.path("VBUS", [q2["3"], (88.9, y + 25.4), (88.9, y)])
 
+    sh.box(256.54, 121.92, 406.4, 213.36, "Reverse-current blocker (D-032)")
+    b = active(sh, "Q103", "MMBT5401(RANGE:200-300)", "Transistor_BJT:MMBT3906", "Package_TO_SOT_SMD:SOT-23", 340.36, 152.4,
+               "Shorts the P-FETs' gate to source when VBUS drives a strong current back into the input (D-032)", mirror="x", value="MMBT5401")
+    b.fpos = (5.08, -1.27, "left")
+    sh.net(b["2"], "VBUS")
+    sh.net(b["1"], "BLK_B")
+    rc = R(sh, "R104", "22", 342.9, 170.18, "BLK_C", "PFET_G", "Holds Q103's current under 0.6 A")
+    sh.link(b["3"], rc["1"], "BLK_C")
+    sh.label("BLK_C", (342.9, 161.29), (1, 0))
+    R(sh, "R102", "100k", 279.4, 152.4, "VIN_F", "BLK_B", "Q103's base: 0.5 mA from a reversed 50 V supply")
+    cs = C(sh, "C103", "1n_0603_200V_X7R", 304.8, 147.32, "VIN_F", "BLK_S", "Makes Q103 act in under 1 us; sees 100 V")
+    rs = R(sh, "R103", "100", 304.8, 162.56, "BLK_S", "BLK_B", "Limits the base current from C103")
+    sh.link(cs["2"], rs["1"], "BLK_S")
+    sh.label("BLK_S", (304.8, 154.94), (1, 0))
+    sh.note(261.62, 190.5, [
+        "After switch-off VBUS keeps the P-FETs' gates charged for up to 15 s. A supply",
+        "connected backwards in that time would drive 350 A through them (S1).",
+        "Q103 sees VIN_F fall 0.6 V below VBUS, about 30 A, and turns both FETs off.",
+        "Braking current stays far below that."])
+
     tvs = active(sh, "D101", "SMDJ51A", "Device:D_Zener", "Diode_SMD:D_SMC", 135.89, y + 12.7,
                  "Bus clamp, 3 kW: 82.4 V at 36.4 A (D-007)", rot=270)
     tvs.fpos = (2.54, -1.27, "left")
@@ -54,13 +74,13 @@ def build(project, values):
 
     sh.note(20.32, 102.87, [
         "F101: 7.5 A after 25 % derating, against 4.3 A of bus current (S0). The source must not deliver more than 50 A into a short.",
-        "Q101, Q102: a reversed supply leaves the gates at the sources' potential, so both FETs block. Nothing conducts and F101 stays whole.",
+        "Q101, Q102: a reversed supply leaves the gates at the sources' potential, so both FETs block. Q103 covers a bus that is still charged.",
         "They pass current both ways, so braking current returns to the supply. 0.41 W each at 4.3 A, hot (S0).",
         "D101 stands after the FETs: a reversed supply does not see it. 56.7 V to 62.7 V breakdown; every part on VBUS is rated for its clamp.",
         "C101: 2.87 A ripple rating at 10 kHz to 100 kHz (0.7 x 4.1 A, data sheet). C102 and the bridge's ceramics carry the edges.",
-        "Hot plug: C101 charges through the FETs' body diodes. S1 checks the surge against F101's 15 A2s melting I2t."])
+        "Do not connect a live supply through less than 0.25 ohm: C101 then draws more than the P-FETs' 100 A each (S1, D-033)."])
 
     sh.box(15.24, 137.16, 251.46, 173.99, "Test points")
     test_points(sh, 30.48, 160.02, 101, ["VIN", "VIN_F", "VBUS", "PFET_G", "GND", "GND"], pitch=20.32)
-    classes(sh, 270.51, 33.02, 12, {"PWR_5A_90V": ["VIN", "VIN_F", "VBUS"], "SIGNAL_90V": ["PFET_G"], "GND": ["GND"]})
+    classes(sh, 270.51, 33.02, 12, {"PWR_5A_90V": ["VIN", "VIN_F", "VBUS"], "SIGNAL_90V": ["PFET_G", "BLK_B", "BLK_C", "BLK_S"], "GND": ["GND"]})
     return sh

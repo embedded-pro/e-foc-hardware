@@ -6,8 +6,8 @@ The pins are the NUCLEO-G474RE's: `pin-data/pinmap.csv`. The rest differs from v
 |---|---|---|---|
 | Bus voltage scale | 21.25 | 21.0 (200 kΩ / 10 kΩ) | reads 1 % high |
 | Over-voltage trip | 58 V, in software | 54 V through COMP4 (PB0), DAC3 channel 2 and the TIM1 break | the bus can pass 58 V before the trip; the TVS and the 80 V FETs take the excess |
-| Dead time | 500 ns dead band, 70 ns effective, FAN7888 | DRV8300D adds 200 ns: measure again | wrong dead-time compensation |
-| Maximum duty | 95 %, FAN7888 bootstrap | to be set from S2 | conservative |
+| Dead time | 500 ns dead band, 70 ns effective, FAN7888 | DRV8300D adds 200 ns, and the gates about 0.1 µs more: they turn on slower than off (S2). Measure again | wrong dead-time compensation |
+| Maximum duty | 95 %, FAN7888 bootstrap | 95 % is safe for the bootstrap (S2); current sampling sets the limit: 70 % at 20 kHz | conservative |
 | Temperature | none | NTC on PC4, ADC2_IN5 | no over-temperature protection |
 | 12 V fault | none | PB12 (TIM1_BKIN), low is a fault: enable the break input, active low (D-029) | a sagging gate supply is not seen |
 | Current-sense filter | 106 kHz | 482 kHz on the phases (D-028) | none; a later sample or a higher duty limit becomes possible |

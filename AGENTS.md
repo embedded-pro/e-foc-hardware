@@ -156,6 +156,7 @@ traceability checks. CI runs the same script.
 hardware/e-foc-g474/scripts/check.sh <firmware checkout>          # the checkout is optional
 python3 hardware/e-foc-g474/scripts/make_library.py               # after a change to the project library
 python3 hardware/e-foc-g474/simulation/sizing.py --write          # after a change to a sized value
+python3 hardware/e-foc-g474/simulation/run_all.py                 # after a change to a simulated value; see simulation/README.md
 python3 .claude/skills/hardware-project/scripts/passive_catalog.py hardware/e-foc-g474/bom/passives_wanted.csv --out hardware/e-foc-g474/bom/passives.json --check
 ```
 

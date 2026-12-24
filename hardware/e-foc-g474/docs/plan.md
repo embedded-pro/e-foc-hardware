@@ -45,17 +45,21 @@ layout, because those jobs need a `.kicad_pcb`.
 | ID | Question | Pass criterion |
 |---|---|---|
 | S1 | Power entry: hot plug; reversed supply, also soon after switch-off; surge | bus below 80 V; P-FET gate within ±20 V and current within I_DM (100 A each); fuse intact |
-| S2 | Half-bridge: ringing, edges, losses, bootstrap; ripple current in the bus capacitors | HW-DRV-003, HW-DRV-005, HW-PWR-007; PHx at or below 2 V/ns (D-027); the held-off FET stays off |
+| S2 | Half-bridge: ringing, edges, losses, bootstrap; ripple current in the bus capacitors | HW-DRV-003, HW-DRV-005, HW-PWR-007; PHx at or below 2 V/ns (D-031); the held-off FET stays off |
 | S3 | Rails and current sensing: start-up, stability, settling | rails within tolerance; sense settled at the sampling instant |
 | S4 | Braking and the over-voltage trip | bus below 80 V with the firmware's thresholds |
 
 S1 also checks the hot-plug surge of C101 against the fuse's melting I²t. S3 also checks U203 with a ceramic output
 capacitor, L201 and L202 in a short, a shorted encoder cable, and the current amplifiers with their output filters.
 
-Gate: every check passes, or the change is in the schematic; owner review.
+- [x] S1 to S4 pass (`simulation/REPORT.md`). They changed the schematic: D-031, D-032 and D-034.
+- [ ] **Gate: owner review**, with two points to accept:
+  - D-031 fits the snubbers. HW-DRV-005 said "provided, not fitted" when Phase 0 was signed off.
+  - D-033 leaves out a soft start. A live supply then needs 0.25 Ω in its path, or its switch closed last (HW-PWR-009).
 
 ## Phase 3: layout
 
+0. Keep each half-bridge's loop at or below 8 nH (D-031). S2 found 3 V/ns to 5 V/ns, not 2 V/ns, with longer loops.
 1. Owner places and locks the connectors, FETs, shunts, driver, bucks and MCU, and routes the critical nets.
 2. Add the board to the CI matrices.
 3. `pcb_rules.py apply --fab jlcpcb --netclasses`; placement and routing of the rest, with renders at each step.

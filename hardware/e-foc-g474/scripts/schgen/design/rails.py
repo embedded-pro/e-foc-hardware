@@ -97,7 +97,9 @@ def ldo(sh):
                160.02, "5 V to 3.3 V LDO (D-006)")
     u.fpos = (-7.62, -7.62, "left")
     c1 = C(sh, "C221", "10u_0805_25V_X5R", 38.1, 168.91, "+5V", "GND", "Input")
-    c2 = C(sh, "C222", "22u_1206_25V_X5R", 88.9, 168.91, "+3V3", "GND", "Output: the data sheet asks for 22 uF")
+    c2 = active(sh, "C222", "TAJA226K010RNJ", "Device:C_Polarized", "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A", 88.9, 168.91,
+                "Output: U203's data sheet asks for 22 uF of tantalum; its ESR keeps the loop stable (D-034)", value="22u 10V Ta")
+    c2.fpos = (3.05, -1.27, "left")
     sh.rail("+5V", 160.02, [c1["1"], u["3"]], tap=(38.1, (0, -1)))
     fbead = active(sh, "FB201", "GZ1608D601TF", "Device:FerriteBead", "Inductor_SMD:L_0603_1608Metric", 124.46, 160.02,
                    "Keeps the logic's supply noise out of VDDA (D-024)", rot=90, value="600R")
@@ -110,8 +112,8 @@ def ldo(sh):
     sh.flag("+5V", (182.88, 160.02))
     sh.flag("VDDA", (194.31, 160.02))
     sh.note(20.32, 191.77, [
-        "U203 drops 0.31 W at 182 mA (S0). Its data sheet assumes a tantalum output capacitor: S3 and bring-up check the loop",
-        "with the ceramic C222. VDDA is also VREF+ and the reference of the current sensing, so ADC readings track it."])
+        "U203 drops 0.31 W at 182 mA (S0). C222 is tantalum, as its data sheet asks (D-034).",
+        "VDDA is also VREF+ and the reference of the current sensing, so ADC readings track it."])
 
 
 def build(project, values):
