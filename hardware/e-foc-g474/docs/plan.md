@@ -3,8 +3,7 @@
 The v1 power board with an STM32G474 on it, on two layers. Firmware: `embedded-pro/e-foc`. Each phase ends at a gate the
 **owner** signs off; the next phase does not start before.
 
-The scripts named here come from hardware-agent-kit 0.4.0 unless they are in this folder. The kit is not in this repo yet:
-Phase 1 starts by adding it.
+The scripts named here come from hardware-agent-kit (`.claude/skills/`, D-019) unless they are in this folder.
 
 ## Phase 0: requirements, sizing, mechanics
 
@@ -12,7 +11,7 @@ Phase 1 starts by adding it.
 - [x] `simulation/sizing.py`: every check passes; `simulation/REPORT.md` is current.
 - [x] `scripts/check_pinmap.py --firmware <e-foc>` passes.
 - [x] `jlc_stock.py bom/key-parts.csv --boards 5`: every key part in stock (2026-12-24).
-- [ ] **Gate: owner sign-off**, with an answer to each open item below.
+- [x] **Gate: owner sign-off** (2026-12-24), with every proposal below accepted.
 
 | Open item | Proposed |
 |---|---|
@@ -23,12 +22,21 @@ Phase 1 starts by adding it.
 
 ## Phase 1: schematic
 
-1. Add the kit to the repo; schematic as code, one sheet per block.
-2. Second source for the FET, and the datasheets of the P-FET's alternates.
-3. Add the board to the matrices in `kicad-bot.yml` and `release.yml`.
+- [x] Kit in the repo; schematic as code, one sheet per block (`scripts/schgen/`).
+- [x] `scripts/check.sh` passes: library, schematic build, netlist, ERC, pin map, footprints, sizing, traceability.
+- [x] `jlc_stock.py` on the schematic's BOM: every line in stock for 5 boards (2026-12-24).
+- [ ] CI runs `scripts/check.sh` (`e-foc-g474.yml`): written, first run on the pull request.
+- [ ] **Gate: owner review** of the nine sheets and of D-019 to D-026.
 
-Gate: `schgen.py build` and `check`, ERC, `library_check.py`, `trace.py`, `jlc_stock.py` clean; netlist against
-`pin-data/pinmap.csv`; owner review.
+Moved to Phase 3: this board joins the matrices in `kicad-bot.yml`, `kicad-diff.yml` and `release.yml` when it has a
+layout, because those jobs need a `.kicad_pcb`.
+
+| Open item | State |
+|---|---|
+| FET second source | BSZ075N08NS5 (C534679), same package, by its listing. Read its data sheet before the order. |
+| P-FET second source | None. The data sheets of C41408089 and C41408040 are not available. KIA35P10AD's stock is enough for 5 boards. |
+| FET land pattern | From EasyEDA, consistent with Infineon's package outline. Check it against an Infineon land drawing before Phase 3's gate. |
+| Firmware changes | 54 V trip on COMP4 (D-009), NTC (D-015), flash on SPI1 (D-011): see `firmware-interface.md`. |
 
 ## Phase 2: simulation
 
@@ -39,15 +47,16 @@ Gate: `schgen.py build` and `check`, ERC, `library_check.py`, `trace.py`, `jlc_s
 | S3 | Rails and current sensing: start-up, stability, settling | rails within tolerance; sense settled at the sampling instant |
 | S4 | Braking and the over-voltage trip | bus below 80 V with the firmware's thresholds |
 
-Known risk for S2: the chosen electrolytics are rated 135 mA each at 120 Hz, while the guide puts the ripple near 2.5 A.
-The ceramics must carry most of it, or the capacitors change.
+S1 also checks the hot-plug surge of C101 against the fuse's melting I²t. S3 also checks U203 with a ceramic output
+capacitor, L201 in a short, and the current amplifiers with their output filters.
 
 Gate: every check passes, or the change is in the schematic; owner review.
 
 ## Phase 3: layout
 
 1. Owner places and locks the connectors, FETs, shunts, driver, bucks and MCU, and routes the critical nets.
-2. `pcb_rules.py apply --fab jlcpcb --netclasses`; placement and routing of the rest, with renders at each step.
+2. Add the board to the CI matrices.
+3. `pcb_rules.py apply --fab jlcpcb --netclasses`; placement and routing of the rest, with renders at each step.
 
 Main risk: a nearly unbroken bottom ground on two layers. If it cannot be held, stop and show the evidence; do not cut it.
 
@@ -61,3 +70,4 @@ Gate: `pcb_rules.py check`, DRC, `place.py gate`; the reviewer's verdict; owner 
 
 | Gate | Date | Conditions |
 |---|---|---|
+| Phase 0 | 2026-12-24 | O1 to O4 accepted as proposed. 5 A is the phase current's amplitude. |

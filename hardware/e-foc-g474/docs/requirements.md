@@ -5,7 +5,7 @@ Every requirement traces to a board requirement (`R1` to `R9` in the repo's `REA
 decision in `decisions.md`. The kit's `trace.py` checks the tables.
 
 Verification: **R** design review, **S** simulation or sizing (`simulation/REPORT.md`), **B** bring-up, **T** a later test.
-Rows that start with ASSUMPTION need the owner's confirmation at the Phase 0 gate.
+The owner confirmed the ambient temperature, connectors and encoder current at the Phase 0 gate (2026-12-24).
 
 ## Power
 
@@ -36,7 +36,7 @@ Rows that start with ASSUMPTION need the owner's confirmation at the Phase 0 gat
 |---|---|---|---|
 | HW-SNS-001 | Three phase currents and the total bridge current shall be sensed at 5 A/V around mid-supply, for ±8.25 A. | `BoardCharacteristics.hpp`, D-012 | R, S3, B |
 | HW-SNS-002 | The total-current signal shall reach COMP3, so an over-current turns the bridge off without software. | `PinsAndPeripherals.hpp`, REQ-PRO-001 | R, B |
-| HW-SNS-003 | The encoder supply shall give 5 V at up to 100 mA and survive a short in the cable. ASSUMPTION: 100 mA. | R9, D-014 | R, B |
+| HW-SNS-003 | The encoder supply shall give 5 V at up to 100 mA and survive a short in the cable. | R9, D-014 | R, B |
 | HW-SNS-004 | The position input shall take an A/B/Z encoder or three Hall signals, 5 V or open-collector. | R9 | R, B |
 | HW-SNS-005 | The bus voltage shall reach COMP4 through a filter faster than 20 µs. A 54 V trip shall act before the TVS conducts. | REQ-PRO-003, D-009 | S0, B |
 | HW-SNS-006 | A temperature sensor shall sit between the half-bridges. | guide §7.3, D-015 | R, B |
@@ -58,18 +58,18 @@ Rows that start with ASSUMPTION need the owner's confirmation at the Phase 0 gat
 | ID | Requirement | Source | Verify |
 |---|---|---|---|
 | HW-MEC-001 | The outline (89.4 × 66.9 mm) and the four M3 holes shall match v1. | D-016 | R |
-| HW-MEC-002 | ASSUMPTION: the power, motor, CAN, encoder and UART connectors keep v1's types and positions. The two MCU headers go. | D-016 | R |
+| HW-MEC-002 | The power, motor, CAN, encoder and UART connectors keep v1's types and positions. The two MCU headers go. | D-016 | R |
 
 ## Environment
 
 | ID | Requirement | Source | Verify |
 |---|---|---|---|
-| HW-ENV-001 | ASSUMPTION: 0 °C to 40 °C ambient in operation, indoors, non-condensing, no forced air. Every part is rated for at least −20 °C to 70 °C. | D-017 | R, T |
+| HW-ENV-001 | 0 °C to 40 °C ambient in operation, indoors, non-condensing, no forced air. Every part is rated for at least −20 °C to 70 °C. | D-019 | R, T |
 
 ## Manufacturing
 
 | ID | Requirement | Source | Verify |
 |---|---|---|---|
-| HW-MFG-001 | Two copper layers, 1.6 mm, 1 oz, made and assembled at JLCPCB. ASSUMPTION: IPC Class 2, parts on the top side only. | R8, D-017 | R |
-| HW-MFG-002 | Resistors and capacitors shall be 0603, except where voltage, capacitance or power needs a larger part. | owner's request, D-017 | R |
+| HW-MFG-001 | Two copper layers, 1.6 mm, 1 oz, made and assembled at JLCPCB. IPC Class 2, parts on the top side only. | R8, D-019 | R |
+| HW-MFG-002 | Resistors and capacitors shall be 0603, except where voltage, capacitance or power needs a larger part. | owner's request, D-019 | R |
 | HW-MFG-003 | Every supply, ground, reset, debug and protection signal shall have a test point. | kit's `hardware-project` skill | R |

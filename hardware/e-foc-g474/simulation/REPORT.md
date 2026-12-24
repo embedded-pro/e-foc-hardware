@@ -37,15 +37,16 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 | Reverse-polarity FETs T_J ≤ 125 °C | two in parallel: 0.41 W each, 66 °C (one alone: 1.65 W, 142 °C) | PASS |
 | Fuse ≥ bus current after 25 % derating | 10 A part: 7.5 A against 4.33 A | PASS |
 | Over-voltage trip above the 50 V bus and below the TVS's lowest breakdown | 54 V nominal, 51.6 to 56.4 V; TVS from 56.7 V | PASS |
-| Bus at the trip instant, 5 A regeneration | 54.2 V nominal with a 9.5 µs filter (v1: 115 V on paper with 9.5 ms and 58 V) | PASS |
-| 50 V buck starts before the firmware's 18 V under-voltage limit | starts at 13.5 / 15.3 / 17.1 V, stops at 11.6 / 13.5 / 14.9 V | PASS |
+| Bus at the trip instant, 5 A regeneration | 54.2 V nominal with a 9.5 µs filter (v1: 112 V on paper with 9.5 ms and 58 V) | PASS |
+| Bus capacitor's ripple current within its rating (HW-PWR-007) | 2.30 A at a modulation index of 0.61, against 2.87 A at 20 kHz and 50 kHz; the ceramics' share is not counted | PASS |
+| 50 V buck starts before the firmware's 18 V under-voltage limit | starts at 13.3 / 15.1 / 17.0 V, stops at 11.5 / 13.3 / 14.8 V | PASS |
 | 12 V buck load within 1 A, 5 V buck within 2 A | 148 mA and 282 mA | PASS |
 | Current sense covers the 6.6 A trip | ±8.25 A | PASS |
 | Staging slot and journal fit the external flash | 320 KB + 2 × 4 KB of 1024 KB | PASS |
 
 ### Not covered
 
-- From 50 V to the trip, the bus capacitors take only 42 mJ. The supply must sink braking energy; without one, a hard stop trips.
+- From 50 V to the trip, the bus capacitors take only 46 mJ. The supply must sink braking energy; without one, a hard stop trips.
 - A phase shorted to ground is not seen by low-side shunts.
 - After an over-voltage trip the motor's back-EMF can still charge the bus through the body diodes when its
   line-to-line peak is above the bus voltage.

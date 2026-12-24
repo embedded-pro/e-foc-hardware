@@ -17,7 +17,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 VBUS = 50.0
 IPH = 5.0            # phase current amplitude, see "Meaning of 5 A"
 FSW = 50e3
-TA = 40.0            # ASSUMPTION: HW-ENV-001
+TA = 40.0            # HW-ENV-001
 TJ_LIMIT = 125.0     # docs/foc-hardware-design-guide.md section 8
 
 lines, failed = [], []
@@ -82,7 +82,7 @@ def pfet(n):
 
 
 # --- 5 Bus sensing and over-voltage trip
-CBUS = 200e-6
+CBUS = 220e-6        # C101 (D-020)
 R_TOP, R_BOT, C_F = 200e3, 10e3, 1e-9
 slope = IPH / CBUS   # ASSUMPTION: all of 5 A returns to a bus whose supply takes none
 
@@ -107,6 +107,15 @@ COMP_OFFSET = 0.010 * ratio
 trip_lo = VTRIP * (1 - REF_TOL - DIV_TOL) - COMP_OFFSET
 trip_hi = VTRIP * (1 + REF_TOL + DIV_TOL) + COMP_OFFSET
 
+# Ripple current of the bus capacitor, worst modulation index, unity power factor, all of it in C101 (Kolar and Round,
+# "Analytical calculation of the RMS current stress on the DC-link capacitor of voltage-PWM converter systems", 2006)
+def ripple(m):
+    return IPH / math.sqrt(2) * math.sqrt(2 * m * (math.sqrt(3) / (4 * math.pi) + math.sqrt(3) / math.pi - 9 / 16 * m))
+
+
+M_WORST = max((i / 1000 for i in range(1, 1155)), key=ripple)
+RIPPLE_RATING = 4.1 * 0.7   # PA80V220M12X17: 4.1 A at 100 kHz, factor 0.7 from 10 kHz to 100 kHz
+
 # --- 6 Rails
 I3V3 = {"MCU, 170 MHz from flash, peripherals off, 125 C max (DS12288 Table 21)": 42e-3,
         "MCU peripherals (ASSUMPTION)": 40e-3,
@@ -119,7 +128,7 @@ QG12 = 25e-9 * 1.2
 i12 = i5v * 5 / 12 / 0.88 + 6 * QG12 * FSW + 5e-3
 ibus = i12 * 12 / VBUS / 0.80            # ASSUMPTION: buck efficiency at light load
 p_ldo = (5 - 3.3) * i3v3
-UV_TOP, UV_BOT = 200e3, 17.8e3
+UV_TOP, UV_BOT = 200e3, 18e3             # R201, R202
 start = [v * (UV_TOP + UV_BOT) / UV_BOT for v in (1.10, 1.25, 1.40)]   # LMR38010 V_EN-H min, typ, max
 stop = [v * (UV_TOP + UV_BOT) / UV_BOT for v in (0.95, 1.10, 1.22)]    # V_EN-L
 
@@ -173,6 +182,9 @@ check("Over-voltage trip above the 50 V bus and below the TVS's lowest breakdown
 check("Bus at the trip instant, 5 A regeneration", bus_at_trip(tau_v2, trip_hi) < 80,
       f"{bus_at_trip(tau_v2, VTRIP):.1f} V nominal with a {tau_v2 * 1e6:.1f} µs filter "
       f"(v1: {bus_at_trip(tau_v1, 58.0):.0f} V on paper with {tau_v1 * 1e3:.1f} ms and 58 V)")
+check("Bus capacitor's ripple current within its rating (HW-PWR-007)", ripple(M_WORST) <= RIPPLE_RATING,
+      f"{ripple(M_WORST):.2f} A at a modulation index of {M_WORST:.2f}, against {RIPPLE_RATING:.2f} A at 20 kHz and 50 kHz; "
+      "the ceramics' share is not counted")
 check("50 V buck starts before the firmware's 18 V under-voltage limit", start[2] < 17.5,
       f"starts at {start[0]:.1f} / {start[1]:.1f} / {start[2]:.1f} V, stops at {stop[0]:.1f} / {stop[1]:.1f} / {stop[2]:.1f} V")
 check("12 V buck load within 1 A, 5 V buck within 2 A", i12 < 1 and i5v < 2, f"{i12 * 1e3:.0f} mA and {i5v * 1e3:.0f} mA")

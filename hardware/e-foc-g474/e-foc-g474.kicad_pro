@@ -1,0 +1,528 @@
+{
+  "meta": {
+    "filename": "e-foc-g474.kicad_pro",
+    "version": 3
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.1,
+        "min_track_width": 0.1,
+        "min_via_annular_width": 0.05,
+        "min_via_diameter": 0.25,
+        "min_through_hole_diameter": 0.15,
+        "min_hole_to_hole": 0.2,
+        "min_hole_clearance": 0.2,
+        "min_copper_edge_clearance": 0.2,
+        "min_silk_clearance": 0.15,
+        "min_text_height": 1.0,
+        "min_text_thickness": 0.15
+      },
+      "rule_severities": {
+        "shorting_items": "error",
+        "tracks_crossing": "error",
+        "clearance": "error",
+        "hole_clearance": "error",
+        "hole_to_hole": "error",
+        "copper_edge_clearance": "error",
+        "zones_intersect": "error",
+        "solder_mask_bridge": "error",
+        "creepage": "error",
+        "annular_width": "error",
+        "track_width": "error",
+        "drill_out_of_range": "error",
+        "track_angle": "error"
+      },
+      "teardrop_options": [
+        {
+          "td_onpthpad": true,
+          "td_onsmdpad": true,
+          "td_onvia": true,
+          "td_onroundshapesonly": false,
+          "td_ontrackend": false
+        }
+      ]
+    }
+  },
+  "net_settings": {
+    "netclass_assignments": {
+      "+12V": [
+        "PWR_1A"
+      ],
+      "+3V3": [
+        "PWR_1A"
+      ],
+      "+5V": [
+        "PWR_1A"
+      ],
+      "/1 Power entry and protection/PFET_G": [
+        "SIGNAL_90V"
+      ],
+      "/1 Power entry and protection/VIN": [
+        "PWR_5A_90V"
+      ],
+      "/1 Power entry and protection/VIN_F": [
+        "PWR_5A_90V"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_BOOT": [
+        "SIGNAL_90V"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_EN": [
+        "SIGNAL_90V"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_FB": [
+        "ANALOG"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_RT": [
+        "ANALOG"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_SW": [
+        "PWR_1A_90V"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_BOOT": [
+        "SIGNAL"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_FB": [
+        "ANALOG"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_SW": [
+        "PWR_1A"
+      ],
+      "/3 Gate driver/BST_A": [
+        "SIGNAL_90V"
+      ],
+      "/3 Gate driver/BST_B": [
+        "SIGNAL_90V"
+      ],
+      "/3 Gate driver/BST_C": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/GHG_A": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/GHG_B": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/GHG_C": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/GLG_A": [
+        "SIGNAL"
+      ],
+      "/4 Three-phase bridge and shunts/GLG_B": [
+        "SIGNAL"
+      ],
+      "/4 Three-phase bridge and shunts/GLG_C": [
+        "SIGNAL"
+      ],
+      "/4 Three-phase bridge and shunts/SHUNT_COM": [
+        "PWR_5A"
+      ],
+      "/4 Three-phase bridge and shunts/SNUB_A": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/SNUB_B": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/SNUB_C": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/SRC_A": [
+        "PWR_5A"
+      ],
+      "/4 Three-phase bridge and shunts/SRC_B": [
+        "PWR_5A"
+      ],
+      "/4 Three-phase bridge and shunts/SRC_C": [
+        "PWR_5A"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPA_N": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPA_OUT": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPA_P": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPB_N": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPB_OUT": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPB_P": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPC_N": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPC_OUT": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPC_P": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPT_N": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPT_OUT": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPT_P": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/SPARE_OUT": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/VMID": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/VMID_DIV": [
+        "ANALOG"
+      ],
+      "/7 CAN and UART/CANH": [
+        "SIGNAL"
+      ],
+      "/7 CAN and UART/CANL": [
+        "SIGNAL"
+      ],
+      "/7 CAN and UART/CAN_RS": [
+        "SIGNAL"
+      ],
+      "/7 CAN and UART/CAN_VREF": [
+        "SIGNAL"
+      ],
+      "/7 CAN and UART/TERM_H": [
+        "SIGNAL"
+      ],
+      "/7 CAN and UART/TERM_L": [
+        "SIGNAL"
+      ],
+      "/7 CAN and UART/TERM_MID": [
+        "SIGNAL"
+      ],
+      "/7 CAN and UART/UART_RX_C": [
+        "SIGNAL"
+      ],
+      "/7 CAN and UART/UART_TX_C": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_5V": [
+        "PWR_0p5A"
+      ],
+      "/8 Encoder and Hall input/ENC_A_C": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_A_F": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_A_N": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_B_C": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_B_F": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_B_N": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_Z_C": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_Z_F": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_Z_N": [
+        "SIGNAL"
+      ],
+      "BOARD_ID0": [
+        "SIGNAL"
+      ],
+      "BOARD_ID1": [
+        "SIGNAL"
+      ],
+      "BOARD_ID2": [
+        "SIGNAL"
+      ],
+      "BOOT0": [
+        "SIGNAL"
+      ],
+      "CAN_RX": [
+        "SIGNAL"
+      ],
+      "CAN_TX": [
+        "SIGNAL"
+      ],
+      "CUR_A": [
+        "ANALOG"
+      ],
+      "CUR_B": [
+        "ANALOG"
+      ],
+      "CUR_C": [
+        "ANALOG"
+      ],
+      "CUR_TOTAL": [
+        "ANALOG"
+      ],
+      "ENC_A": [
+        "SIGNAL"
+      ],
+      "ENC_B": [
+        "SIGNAL"
+      ],
+      "ENC_Z": [
+        "SIGNAL"
+      ],
+      "FLASH_CS": [
+        "SIGNAL"
+      ],
+      "FLASH_HOLD": [
+        "SIGNAL"
+      ],
+      "FLASH_MISO": [
+        "SIGNAL"
+      ],
+      "FLASH_MOSI": [
+        "SIGNAL"
+      ],
+      "FLASH_SCK": [
+        "CLK"
+      ],
+      "FLASH_WP": [
+        "SIGNAL"
+      ],
+      "GH_A": [
+        "SIGNAL_90V"
+      ],
+      "GH_B": [
+        "SIGNAL_90V"
+      ],
+      "GH_C": [
+        "SIGNAL_90V"
+      ],
+      "GL_A": [
+        "SIGNAL"
+      ],
+      "GL_B": [
+        "SIGNAL"
+      ],
+      "GL_C": [
+        "SIGNAL"
+      ],
+      "GND": [
+        "GND"
+      ],
+      "HSE_IN": [
+        "CLK"
+      ],
+      "HSE_OUT": [
+        "CLK"
+      ],
+      "HSE_XTAL": [
+        "CLK"
+      ],
+      "I2C_SCL": [
+        "SIGNAL"
+      ],
+      "I2C_SDA": [
+        "SIGNAL"
+      ],
+      "ISA_N": [
+        "SENSE"
+      ],
+      "ISA_P": [
+        "SENSE"
+      ],
+      "ISB_N": [
+        "SENSE"
+      ],
+      "ISB_P": [
+        "SENSE"
+      ],
+      "ISC_N": [
+        "SENSE"
+      ],
+      "ISC_P": [
+        "SENSE"
+      ],
+      "IST_N": [
+        "SENSE"
+      ],
+      "IST_P": [
+        "SENSE"
+      ],
+      "LED1_A": [
+        "SIGNAL"
+      ],
+      "LED2_A": [
+        "SIGNAL"
+      ],
+      "LED3_A": [
+        "SIGNAL"
+      ],
+      "LED4_A": [
+        "SIGNAL"
+      ],
+      "LED_FAILURE": [
+        "SIGNAL"
+      ],
+      "LED_OPERATIONAL": [
+        "SIGNAL"
+      ],
+      "LED_WARNING": [
+        "SIGNAL"
+      ],
+      "NRST": [
+        "SIGNAL"
+      ],
+      "PH_A": [
+        "PWR_5A_90V"
+      ],
+      "PH_B": [
+        "PWR_5A_90V"
+      ],
+      "PH_C": [
+        "PWR_5A_90V"
+      ],
+      "PWM_A_H": [
+        "SIGNAL"
+      ],
+      "PWM_A_L": [
+        "SIGNAL"
+      ],
+      "PWM_B_H": [
+        "SIGNAL"
+      ],
+      "PWM_B_L": [
+        "SIGNAL"
+      ],
+      "PWM_C_H": [
+        "SIGNAL"
+      ],
+      "PWM_C_L": [
+        "SIGNAL"
+      ],
+      "SWCLK": [
+        "SIGNAL"
+      ],
+      "SWDIO": [
+        "SIGNAL"
+      ],
+      "SWO": [
+        "SIGNAL"
+      ],
+      "TEMP_FET": [
+        "ANALOG"
+      ],
+      "UART_RX": [
+        "SIGNAL"
+      ],
+      "UART_TX": [
+        "SIGNAL"
+      ],
+      "VBUS": [
+        "PWR_5A_90V"
+      ],
+      "VBUS_SENSE": [
+        "ANALOG"
+      ],
+      "VDDA": [
+        "PWR_0p5A"
+      ]
+    },
+    "classes": [
+      {
+        "name": "ANALOG",
+        "priority": 0,
+        "via_drill": 0.3,
+        "via_diameter": 0.6,
+        "clearance": 0.15,
+        "track_width": 0.15
+      },
+      {
+        "name": "CLK",
+        "priority": 0,
+        "via_drill": 0.3,
+        "via_diameter": 0.6,
+        "clearance": 0.15,
+        "track_width": 0.15
+      },
+      {
+        "name": "GND",
+        "priority": 0,
+        "via_drill": 0.3,
+        "via_diameter": 0.6,
+        "clearance": 0.15,
+        "track_width": 0.15
+      },
+      {
+        "name": "PWR_0p5A",
+        "priority": 0,
+        "via_drill": 0.3,
+        "via_diameter": 0.6,
+        "clearance": 0.15,
+        "track_width": 0.15
+      },
+      {
+        "name": "PWR_1A",
+        "priority": 0,
+        "via_drill": 0.3,
+        "via_diameter": 0.6,
+        "clearance": 0.15,
+        "track_width": 0.3
+      },
+      {
+        "name": "PWR_1A_90V",
+        "priority": 0,
+        "via_drill": 0.3,
+        "via_diameter": 0.6,
+        "clearance": 0.64,
+        "track_width": 0.3
+      },
+      {
+        "name": "PWR_5A",
+        "priority": 0,
+        "via_drill": 0.3,
+        "via_diameter": 0.6,
+        "clearance": 0.15,
+        "track_width": 2.766
+      },
+      {
+        "name": "PWR_5A_90V",
+        "priority": 0,
+        "via_drill": 0.3,
+        "via_diameter": 0.6,
+        "clearance": 0.64,
+        "track_width": 2.766
+      },
+      {
+        "name": "SENSE",
+        "priority": 0,
+        "via_drill": 0.3,
+        "via_diameter": 0.6,
+        "clearance": 0.15,
+        "track_width": 0.15
+      },
+      {
+        "name": "SIGNAL",
+        "priority": 0,
+        "via_drill": 0.3,
+        "via_diameter": 0.6,
+        "clearance": 0.15,
+        "track_width": 0.15
+      },
+      {
+        "name": "SIGNAL_90V",
+        "priority": 0,
+        "via_drill": 0.3,
+        "via_diameter": 0.6,
+        "clearance": 0.64,
+        "track_width": 0.15
+      }
+    ]
+  }
+}

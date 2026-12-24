@@ -1,0 +1,66 @@
+"""Sheet 1: bus input, fuse, reverse polarity, surge clamp, bulk (D-007, D-008, D-010, D-020)."""
+from parts import C, R, active, classes, test_points
+from sch import Sheet
+
+
+def build(project, values):
+    sh = Sheet(project, 1, "power_in", "Power entry and protection")
+    sh.desc = ["18 V to 50 V input, 10 A fuse", "Reverse polarity: two P-FETs in parallel", "SMDJ51A clamp, 220 uF polymer bulk"]
+
+    sh.box(15.24, 20.32, 251.46, 129.54, "Bus input: fuse, reverse polarity, clamp, bulk")
+    y = 53.34
+    j = active(sh, "J101", "DB128V-5.08-2P-GN-S", "Connector:Screw_Terminal_01x02",
+               "TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal", 27.94, y + 2.54,
+               "Bus input: pin 1 GND, pin 2 +18 V to +50 V (v1's order)", rot=180, value="18-50 V in")
+    j.fpos = (-5.08, 5.08, "left")
+    f = active(sh, "F101", "0458010.DR", "Device:Fuse", "Fuse:Fuse_1206_3216Metric", 48.26, y,
+               "Bus fuse, fast, breaks 50 A at 63 V DC (D-010)", rot=90, value="10 A 63 V")
+    f.fpos = (-5.08, -5.08, "left")
+    sh.path("VIN", [j["2"], f["1"]])
+    sh.label("VIN", (35.56, y), (1, 0))
+    sh.net(j["1"], "GND")
+
+    q1 = active(sh, "Q101", "KIA35P10AD", "Transistor_FET:Q_PMOS_GDS", "Package_TO_SOT_SMD:TO-252-2", 78.74, y + 2.54,
+                "Reverse polarity, high side: drain to the input, source to VBUS (D-008)", rot=90)
+    q2 = active(sh, "Q102", "KIA35P10AD", "Transistor_FET:Q_PMOS_GDS", "Package_TO_SOT_SMD:TO-252-2", 78.74, y + 27.94,
+                "In parallel with Q101 (D-008)", rot=90)
+    q1.fpos = (-7.62, -10.16, "left")
+    q2.fpos = (-7.62, -10.16, "left")
+    sh.path("VIN_F", [f["2"], (68.58, y), q1["2"]])
+    sh.path("VIN_F", [(68.58, y), (68.58, y + 25.4), q2["2"]])
+    sh.label("VIN_F", (55.88, y), (1, 0))
+    gate = y + 15.24
+    sh.path("PFET_G", [q1["1"], (78.74, gate), (109.22, gate)])
+    sh.path("PFET_G", [q2["1"], (78.74, y + 38.1), (96.52, y + 38.1), (96.52, gate)])
+    sh.label("PFET_G", (81.28, gate), (1, 0))
+    z = active(sh, "D102", "BZT52C12", "Device:D_Zener", "Diode_SMD:D_SOD-123", 109.22, y + 7.62,
+               "Holds the P-FETs' gate-source voltage at 12 V (abs. max. 20 V)", rot=270, value="12 V")
+    r = R(sh, "R101", "47k", 109.22, y + 24.13, "PFET_G", "GND", "Gate pull-down: 0.8 mA through D102 at 50 V")
+    z.fpos = (2.54, -1.27, "left")
+    sh.path("VBUS", [q2["3"], (88.9, y + 25.4), (88.9, y)])
+
+    tvs = active(sh, "D101", "SMDJ51A", "Device:D_Zener", "Diode_SMD:D_SMC", 135.89, y + 12.7,
+                 "Bus clamp, 3 kW: 82.4 V at 36.4 A (D-007)", rot=270)
+    tvs.fpos = (2.54, -1.27, "left")
+    bulk = active(sh, "C101", "PA80V220M12X17", "Device:C_Polarized", "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm", 161.29,
+                  y + 12.7, "Bus bulk, polymer: 20 mOhm, 4.1 A at 100 kHz (D-020)", value="220u 80V")
+    bulk.fpos = (3.05, -1.27, "left")
+    hf = C(sh, "C102", "2.2u_1206_100V_X7R", 186.69, y + 12.7, "VBUS", "GND", "Bus HF bypass at the bulk capacitor")
+    sh.rail("VBUS", y, [q1["3"], (88.9, y), z["1"], tvs["1"], bulk["1"], hf["1"]], tap=(204.47, (0, -1)))
+    sh.path("PFET_G", [z["2"], (109.22, gate), r["1"]])
+    sh.rail("GND", y + 27.94, [r["2"], tvs["2"], bulk["2"], hf["2"]], tap=(204.47, (0, 1)))
+    sh.flag("VBUS", (223.52, y))
+    sh.flag("GND", (238.76, y))
+
+    sh.note(20.32, 102.87, [
+        "F101: 7.5 A after 25 % derating, against 4.3 A of bus current (S0). The source must not deliver more than 50 A into a short.",
+        "Q101, Q102: a reversed supply leaves the gates at the sources' potential, so both FETs block. Nothing conducts and F101 stays whole.",
+        "They pass current both ways, so braking current returns to the supply. 0.41 W each at 4.3 A, hot (S0).",
+        "D101 stands after the FETs: a reversed supply does not see it. 56.7 V to 62.7 V breakdown; every part on VBUS is rated for its clamp.",
+        "C101: 2.87 A ripple rating at 10 kHz to 100 kHz (0.7 x 4.1 A, data sheet). C102 and the bridge's ceramics carry the edges.",
+        "Hot plug: C101 charges through the FETs' body diodes. S1 checks the surge against F101's 15 A2s melting I2t."])
+
+    sh.box(15.24, 137.16, 251.46, 173.99, "Test points")
+    test_points(sh, 30.48, 160.02, 101, ["VIN", "VIN_F", "VBUS", "PFET_G", "GND", "GND"], pitch=20.32)
+    classes(sh, 270.51, 33.02, 12, {"PWR_5A_90V": ["VIN", "VIN_F", "VBUS"], "SIGNAL_90V": ["PFET_G"], "GND": ["GND"]})
+    return sh
