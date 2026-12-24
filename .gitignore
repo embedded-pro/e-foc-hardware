@@ -34,6 +34,8 @@ manufacturing/
 release/
 # local visual-diff output (visual_diff.py)
 diff/
+# generated BOM of the board under work (export_bom.py)
+/bom/
 # local kicad-cli review package (schematic PDF, BOM, ERC/DRC, gerbers, pcb_views)
 review_exports/
 
@@ -59,3 +61,5 @@ kicad-bot-output/
 .DS_Store
 Thumbs.db
 .vscode/*.local
+# ---- Python ----
+__pycache__/
