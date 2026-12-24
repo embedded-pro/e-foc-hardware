@@ -1,0 +1,16 @@
+# What the firmware needs to know: e-foc-g474
+
+The pins are the NUCLEO-G474RE's: `pin-data/pinmap.csv`. The rest differs from v1 as follows.
+
+| Topic | v1 with the Nucleo | This board | If the firmware does not change |
+|---|---|---|---|
+| Bus voltage scale | 21.25 | 21.0 (200 kΩ / 10 kΩ) | reads 1 % high |
+| Over-voltage trip | 58 V, in software | 54 V through COMP4 (PB0), DAC3 channel 2 and the TIM1 break | the bus can pass 58 V before the trip; the TVS and the 80 V FETs take the excess |
+| Dead time | 500 ns dead band, 70 ns effective, FAN7888 | DRV8300D adds 200 ns: measure again | wrong dead-time compensation |
+| Maximum duty | 95 %, FAN7888 bootstrap | to be set from S2 | conservative |
+| Temperature | none | NTC on PC4, ADC2_IN5 | no over-temperature protection |
+| External flash | none | 1 MB on SPI1: CS PA4, SCK PA5, MISO PA6, MOSI PA7 | no staged updates |
+
+**Image size.** Commit `05d67d1`, preset NUCLEO-G474RE, RelWithDebInfo, GCC 13.2.1: `e_foc.sync_foc_sensored.main` is
+326,016 bytes. The application slot holds 327,616 bytes after its descriptor, so 1,600 bytes are left. The build is linked
+standalone, without the bootloader's header. The pack must also fit a 320 KB staging slot with its own header and signature.

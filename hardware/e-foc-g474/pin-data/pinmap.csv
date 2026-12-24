@@ -1,0 +1,39 @@
+signal,pin,mode,function,firmware_symbol,net,notes
+CUR_A,PA0,adc,ADC1_IN1,currentPhaseA,CUR_A,
+CUR_B,PA1,adc,ADC1_IN2,currentPhaseB,CUR_B,v1's net name held a soft hyphen: typed fresh here
+CUR_C,PC0,adc,ADC1_IN6,currentPhaseC,CUR_C,
+CUR_TOTAL,PC1,adc,COMP3_INP,currentTotal,CUR_TOTAL,COMP3 against DAC3_CH1 breaks TIM1; also ADC1_IN7
+VBUS_SENSE,PB0,adc,COMP4_INP,powerSupplyVoltage,VBUS_SENSE,ADC3_IN12 today; COMP4 against DAC3_CH2 is the new over-voltage trip (D-009)
+TEMP_FET,PC4,adc,ADC2_IN5,,TEMP_FET,new: NTC between the half-bridges
+PWM_A_H,PA8,af,TIM1_CH1,pwmPhase1a,PWM_A_H,pull-down
+PWM_A_L,PB13,af,TIM1_CH1N,pwmPhase1b,PWM_A_L,pull-down
+PWM_B_H,PA9,af,TIM1_CH2,pwmPhase2a,PWM_B_H,pull-down
+PWM_B_L,PB14,af,TIM1_CH2N,pwmPhase2b,PWM_B_L,pull-down
+PWM_C_H,PA10,af,TIM1_CH3,pwmPhase3a,PWM_C_H,pull-down
+PWM_C_L,PB15,af,TIM1_CH3N,pwmPhase3b,PWM_C_L,pull-down
+ENC_A,PB6,af,TIM4_CH1,encoderA,ENC_A,
+ENC_B,PB7,af,TIM4_CH2,encoderB,ENC_B,
+ENC_Z,PD2,gpio,GPIO,encoderZ,ENC_Z,
+UART_TX,PA2,af,LPUART1_TX,uartTx,UART_TX,
+UART_RX,PA3,af,LPUART1_RX,uartRx,UART_RX,
+CAN_RX,PA11,af,FDCAN1_RX,canRx,CAN_RX,
+CAN_TX,PA12,af,FDCAN1_TX,canTx,CAN_TX,
+I2C_SCL,PC8,af,I2C3_SCL,eepromScl,I2C_SCL,
+I2C_SDA,PC9,af,I2C3_SDA,eepromSda,I2C_SDA,
+LED_OPERATIONAL,PB5,gpio,GPIO,operationalLed,LED_OPERATIONAL,
+LED_WARNING,PB4,gpio,GPIO,warningLed,LED_WARNING,
+LED_FAILURE,PB10,gpio,GPIO,failureLed,LED_FAILURE,
+BOARD_ID0,PC10,gpio,GPIO,boardId0,BOARD_ID0,DIP switch to ground: CAN node ID offset; the MCU pulls up
+BOARD_ID1,PC11,gpio,GPIO,boardId1,BOARD_ID1,
+BOARD_ID2,PC12,gpio,GPIO,boardId2,BOARD_ID2,
+FLASH_CS,PA4,gpio,GPIO,,FLASH_CS,new; pull-up. Beside the current inputs: idle while the motor runs
+FLASH_SCK,PA5,af,SPI1_SCK,,FLASH_SCK,new
+FLASH_MISO,PA6,af,SPI1_MISO,,FLASH_MISO,new
+FLASH_MOSI,PA7,af,SPI1_MOSI,,FLASH_MOSI,new
+SWDIO,PA13,af,SYS_JTMS-SWDIO,,SWDIO,
+SWCLK,PA14,af,SYS_JTCK-SWCLK,,SWCLK,
+SWO,PB3,af,SYS_JTDO-SWO,,SWO,
+BOOT0,PB8,boot,GPIO,,BOOT0,pull-down and test pad
+HSE_IN,PF0,af,RCC_OSC_IN,,HSE_IN,24 MHz crystal (the firmware's hse_value)
+HSE_OUT,PF1,af,RCC_OSC_OUT,,HSE_OUT,
+NRST,PG10,reset,GPIO,,NRST,
