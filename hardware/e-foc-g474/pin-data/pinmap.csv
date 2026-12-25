@@ -38,3 +38,11 @@ BOOT0,PB8,boot,GPIO,,BOOT0,pull-down and test pad
 HSE_IN,PF0,af,RCC_OSC_IN,,HSE_IN,24 MHz crystal (the firmware's hse_value)
 HSE_OUT,PF1,af,RCC_OSC_OUT,,HSE_OUT,
 NRST,PG10,reset,GPIO,,NRST,
+DIN1,PC6,af,TIM3_CH1,,DIN1,new; 5 V-tolerant pin (D-049)
+DIN2,PC7,af,TIM3_CH2,,DIN2,new; 5 V-tolerant pin
+DIN3,PA15,gpio,GPIO,,DIN3,new; 5 V-tolerant pin; pull-up in reset (JTDI)
+DIN4,PB9,gpio,GPIO,,DIN4,new; 5 V-tolerant pin
+DOUT3,PB1,gpio,GPIO,,DOUT3,new; pull-down
+DOUT4,PC5,gpio,GPIO,,DOUT4,new; pull-down
+AIN1,PB11,adc,ADC2_IN14,,AIN1,new; also ADC1_IN14
+AIN2,PB2,adc,ADC2_IN12,,AIN2,new

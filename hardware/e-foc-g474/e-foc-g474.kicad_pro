@@ -73,6 +73,75 @@
       "/1 Power entry and protection/VIN_F": [
         "PWR_5A_90V"
       ],
+      "/10 Field inputs and outputs/AI1_FBN": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI1_FBP": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI1_MIDN": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI1_MIDP": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI1_N": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI1_OUT": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI1_P": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI2_FBN": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI2_FBP": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI2_MIDN": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI2_MIDP": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI2_N": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI2_OUT": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI2_P": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/DIO1_T": [
+        "SIGNAL"
+      ],
+      "/10 Field inputs and outputs/DIO2_T": [
+        "SIGNAL"
+      ],
+      "/10 Field inputs and outputs/DIO3_T": [
+        "PWR_0p5A"
+      ],
+      "/10 Field inputs and outputs/DIO4_T": [
+        "PWR_0p5A"
+      ],
+      "/10 Field inputs and outputs/IO_5V": [
+        "PWR_0p5A"
+      ],
+      "/10 Field inputs and outputs/IO_5V_F": [
+        "PWR_0p5A"
+      ],
+      "/10 Field inputs and outputs/SPARE_IO": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/VMID_IO": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/VMID_IO_DIV": [
+        "ANALOG"
+      ],
       "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_BOOT": [
         "SIGNAL_90V"
       ],
@@ -277,6 +346,12 @@
       "/8 Encoder and Hall input/ENC_Z_N": [
         "SIGNAL"
       ],
+      "AIN1": [
+        "ANALOG"
+      ],
+      "AIN2": [
+        "ANALOG"
+      ],
       "BOARD_ID0": [
         "SIGNAL"
       ],
@@ -306,6 +381,24 @@
       ],
       "CUR_TOTAL": [
         "ANALOG"
+      ],
+      "DIN1": [
+        "SIGNAL"
+      ],
+      "DIN2": [
+        "SIGNAL"
+      ],
+      "DIN3": [
+        "SIGNAL"
+      ],
+      "DIN4": [
+        "SIGNAL"
+      ],
+      "DOUT3": [
+        "SIGNAL"
+      ],
+      "DOUT4": [
+        "SIGNAL"
       ],
       "ENC_A": [
         "SIGNAL"

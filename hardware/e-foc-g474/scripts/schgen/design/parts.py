@@ -78,9 +78,9 @@ def test_points(sh, x0, y, first, nets, pitch=11.43):
         sh.net(tp["1"], net)
 
 
-def classes(sh, x, y, rows, table):
+def classes(sh, x, y, rows, table, col_w=60.96):
     """Net-class table of the sheet: {class: [nets]}."""
     for cls, nets in table.items():
         for net in nets:
             sh.netclass(net, cls)
-    sh.class_table(x, y, rows=rows)
+    sh.class_table(x, y, rows=rows, col_w=col_w)

@@ -54,6 +54,10 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 | HW-IF-005 | An EEPROM of at least 512 bytes on I2C3 shall hold parameters, calibration and faults. | R5, REQ-CMS-004, REQ-PRO-006 | R, B |
 | HW-IF-006 | A serial NOR flash of at least 328 KB shall hold the staged firmware pack and its journal. | R6, REQ-FWU-002, `bootloader.md` Part A | R, S0, B |
 | HW-IF-007 | A 24 MHz crystal shall clock the MCU, within the CAN bit-timing tolerance. | `PinsAndPeripherals.cpp` (`hse_value`), R7 | R, B |
+| HW-IF-008 | Two digital inputs and two digital inputs/outputs shall read high from 2.4 V and low up to 0.8 V, and take 36 V. An open input shall read low. | D-049 | R, S0, B |
+| HW-IF-009 | The two outputs shall be open drain, for 36 V and 0.5 A. A shorted load shall not damage them. They shall be off in reset. | D-049 | R, B |
+| HW-IF-010 | The digital terminal shall give 5 V (4.3 V at the least) at up to 50 mA and survive a short in the cable. | D-049 | R, B |
+| HW-IF-011 | Two differential analog inputs shall take −10 V to +10 V into the ADC, and survive 24 V. | D-049 | R, S0, B |
 
 ## Mechanics
 
