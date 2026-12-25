@@ -46,7 +46,7 @@ def buck12(sh):
     sh.net(u["6"], "PGOOD_12V")
     R(sh, "R206", "10k", 180.34, 97.79, "+3V3", "PGOOD_12V", "Pull-up: the power-good output is an open drain (D-029)")
     sh.note(20.32, 105.41, [
-        "Values: TI SNVSC73B Table 9-1, 48 V to 12 V row. Load: 148 mA (S0).",
+        "Values: TI SNVSC73B Table 9-1, 48 V to 12 V row. Load: S0.",
         "R201, R202: starts between 13.3 V and 17.0 V, so before the firmware's 18 V limit (HW-PWR-006).",
         "L201: Isat 1.5 A max. drop 30 % (FNR series data sheet). The switch limits at 1.3 A to 1.9 A, so it can saturate",
         "in a short. S3 checks that fault. PGOOD_12V low, under about 11 V: TIM1 break on PB12 (D-029).",
@@ -86,7 +86,7 @@ def buck5(sh):
     sh.rail("+5V", 63.5, [ind["2"], r1["1"], cf["1"], c3["1"], c4["1"]], tap=(388.62, (0, -1)))
     sh.rail("GND", 81.28, [c3["2"], c4["2"]], tap=(381.0, (0, 1)))
     sh.note(218.44, 105.41, [
-        "Values: TI TPS54202 data sheet, 5 V design. Load: 282 mA (S0). EN is open: the internal pull-up starts U202 with +12V.",
+        "Values: TI TPS54202 data sheet, 5 V design. Load: S0. EN is open: the internal pull-up starts U202 with +12V.",
         "L202: Isat 2.0 A max. The switch limits at 2.5 A to 3.9 A, so it can saturate in a short. S3 checks that fault.",
         "R211, R212: 5.07 V keeps the encoder and U203 supplied after the drops of F801 and the copper."])
 
@@ -101,24 +101,34 @@ def ldo(sh):
                 "Output: U203's data sheet asks for 22 uF of tantalum; its ESR keeps the loop stable (D-034)", value="22u 10V Ta")
     c2.fpos = (3.05, -1.27, "left")
     sh.rail("+5V", 160.02, [c1["1"], u["3"]], tap=(38.1, (0, -1)))
-    fbead = active(sh, "FB201", "GZ1608D601TF", "Device:FerriteBead", "Inductor_SMD:L_0603_1608Metric", 124.46, 160.02,
-                   "Keeps the logic's supply noise out of VDDA (D-024)", rot=90, value="600R")
-    fbead.fpos = (-5.08, -7.62, "left")
-    c3 = C(sh, "C223", "10u_0603_10V_X5R", 149.86, 168.91, "VDDA", "GND", "Analog supply bulk")
-    sh.rail("+3V3", 160.02, [u["2"], c2["1"], fbead["1"]], tap=(101.6, (0, -1)))
-    sh.rail("VDDA", 160.02, [fbead["2"], c3["1"]], tap=(149.86, (0, -1)))
-    sh.rail("GND", 177.8, [c1["2"], u["1"], c2["2"], c3["2"]], tap=(63.5, (0, 1)))
-    sh.flag("+12V", (171.45, 160.02))
-    sh.flag("+5V", (182.88, 160.02))
-    sh.flag("VDDA", (194.31, 160.02))
+    sh.rail("+3V3", 160.02, [u["2"], c2["1"]], tap=(99.06, (0, -1)))
+    sh.rail("GND", 177.8, [c1["2"], u["1"], c2["2"]], tap=(63.5, (0, 1)))
+    r1 = R(sh, "R221", "10", 121.92, 160.02, "+5V", "REF_IN", "With C224, keeps U202's ripple out of U204, which passes it (D-039)", rot=90)
+    c4 = C(sh, "C224", "10u_0603_10V_X5R", 134.62, 168.91, "REF_IN", "GND", "Input filter with R221")
+    v = active(sh, "U204", "REF3033AIDBZR", "Reference_Voltage:REF3033", "Package_TO_SOT_SMD:SOT-23", 152.4, 167.64,
+               "3.3 V reference: supplies VDDA and VREF+ (D-039)")
+    v.fpos = (2.54, 7.62, "left")
+    r2 = R(sh, "R222", "10", 172.72, 171.45, "VDDA", "REF_DAMP", "Damps U204's output with its ceramics (S3)")
+    c3 = C(sh, "C223", "10u_0603_10V_X5R", 172.72, 184.15, "REF_DAMP", "GND", "Analog supply bulk, behind R222")
+    sh.rail("+5V", 160.02, [r1["1"]], tap=(111.76, (0, -1)))
+    sh.rail("REF_IN", 160.02, [r1["2"], c4["1"], v["1"]])
+    sh.label("REF_IN", (137.16, 160.02), (1, 0))
+    sh.rail("VDDA", 167.64, [v["2"], r2["1"]], tap=(165.1, (0, -1)))
+    sh.path("REF_DAMP", [r2["2"], c3["1"]])
+    sh.label("REF_DAMP", (172.72, 177.8), (1, 0))
+    sh.rail("GND", 177.8, [c4["2"], v["3"]], tap=(149.86, (0, 1)))
+    for net, x in (("+12V", 180.34), ("+5V", 191.77), ("REF_IN", 203.2)):
+        sh.flag(net, (x, 160.02))
     sh.note(20.32, 191.77, [
-        "U203 drops 0.31 W at 182 mA (S0). C222 is tantalum, as its data sheet asks (D-034).",
-        "VDDA is also VREF+ and the reference of the current sensing, so ADC readings track it."])
+        "U203: loss in S0. C222 is tantalum, as its data sheet asks (D-034).",
+        "VDDA is also VREF+ and the reference of the current sensing, so ADC readings track it. U204 sets both.",
+        "U204 gives 25 mA at most (SBVS032F); S0 adds up the load. VDDA and +3V3 may rise in any order (DS12288 3.11.1).",
+        "Ceramics straight on VDDA: 2.3 uF. More of them need R222's damping again (S3)."])
 
 
 def build(project, values):
     sh = Sheet(project, 2, "rails", "Supplies: 12 V, 5 V, 3.3 V, VDDA")
-    sh.desc = ["VBUS to 12 V: LMR38010 buck", "12 V to 5 V: TPS54202 buck", "5 V to 3.3 V: AMS1117; VDDA through a ferrite"]
+    sh.desc = ["VBUS to 12 V: LMR38010 buck", "12 V to 5 V: TPS54202 buck", "5 V to 3.3 V: AMS1117; VDDA from a REF3033 reference"]
     buck12(sh)
     buck5(sh)
     ldo(sh)
@@ -126,6 +136,6 @@ def build(project, values):
     test_points(sh, 27.94, 238.76, 201, ["+12V", "+5V", "+3V3", "VDDA", "BUCK12_SW", "BUCK5_SW", "GND", "GND", "PGOOD_12V"], pitch=20.32)
     classes(sh, 220.98, 149.86, 9, {
         "PWR_1A": ["+12V", "+5V", "+3V3", "BUCK5_SW"], "PWR_1A_90V": ["BUCK12_SW"], "PWR_0p5A": ["VDDA"],
-        "SIGNAL_90V": ["BUCK12_BOOT", "BUCK12_EN"], "SIGNAL": ["BUCK5_BOOT", "PGOOD_12V"],
+        "SIGNAL_90V": ["BUCK12_BOOT", "BUCK12_EN"], "SIGNAL": ["BUCK5_BOOT", "PGOOD_12V", "REF_IN", "REF_DAMP"],
         "ANALOG": ["BUCK12_FB", "BUCK12_RT", "BUCK5_FB"]})
     return sh

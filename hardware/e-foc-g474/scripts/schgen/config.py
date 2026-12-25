@@ -18,7 +18,7 @@ RAIL_TABLE = [
     ("+12V", "12.0 V", "U201 LMR38010", "PWR_1A"),
     ("+5V", "5.1 V", "U202 TPS54202", "PWR_1A"),
     ("+3V3", "3.3 V", "U203 AMS1117-3.3", "PWR_1A"),
-    ("VDDA", "3.3 V", "FB201 from +3V3", "PWR_0p5A"),
+    ("VDDA", "3.3 V", "U204 REF3033, from +5V", "PWR_0p5A"),
     ("ENC_5V", "5 V", "F801 from +5V", "PWR_0p5A"),
     ("GND", "0 V", "J101.1", "GND"),
 ]
@@ -30,8 +30,8 @@ ROOT_NOTES = [
      False),
     ("\n".join([
         "Power flow: J101 -> F101 -> Q101 and Q102 (reverse polarity) -> VBUS, clamped by D101. VBUS feeds the bridge (sheet 4)",
-        "and the 12 V buck U201. +12V feeds the gate driver and the 5 V buck U202. +5V feeds the encoder and the LDO U203 (+3V3).",
-        "VDDA is +3V3 through FB201: it supplies the op-amps, the ADC reference and the NTC.",
+        "and the 12 V buck U201. +12V feeds the gate driver and the 5 V buck U202. +5V feeds the encoder, the LDO U203 (+3V3)",
+        "and the reference U204 (VDDA). VDDA supplies the op-amps, the ADC reference and the NTC.",
         "",
         "Grounding: one net, GND, on the bottom copper. Motor current returns through R407 only. No split and no net tie (D-025).",
         "",

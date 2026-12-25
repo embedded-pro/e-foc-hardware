@@ -97,6 +97,12 @@
       "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_SW": [
         "PWR_1A"
       ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/REF_DAMP": [
+        "SIGNAL"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/REF_IN": [
+        "SIGNAL"
+      ],
       "/3 Gate driver/BST_A": [
         "SIGNAL_90V"
       ],

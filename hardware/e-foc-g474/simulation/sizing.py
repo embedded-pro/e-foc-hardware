@@ -110,7 +110,15 @@ ratio = (R_TOP + R_BOT) / R_BOT
 tau_v1 = 2e6 * 100e3 / 2.1e6 * 100e-9
 tau_v2 = R_TOP * R_BOT / (R_TOP + R_BOT) * C_F
 VTRIP = 54.0
-REF_TOL = 0.03       # 3V3 is the ADC and DAC reference: AMS1117-3.3 over temperature, 3.201 to 3.399 V
+# U204 (REF3033, SBVS032F): initial, 65 ppm/K box over -40 to 85 C, hysteresis, 100 uV/mA of load regulation
+I_VDDA = {"5 ADCs at 4 MSPS, VDDA and VREF+ (DS12288 Table 66)": 5 * (730e-6 + 140e-6),
+          "DAC3, two channels (DS12288 Table 76)": 2 * 955e-6,
+          "COMP3 and COMP4 (DS12288 Table 79)": 2 * 720e-6,
+          "6 op-amps (SBOS839), and 1.65 V across 11 kOhm in each of the 4 gains": 6 * 800e-6 + 4 * 1.65 / 11e3,
+          "NTC and mid-supply divider": 3.3 / 10e3 + 3.3 / 200e3}
+i_vdda = sum(I_VDDA.values())
+REF_TOL = 0.002 + 65e-6 * 125 + 100e-6 + 100e-6 * i_vdda * 1e3 / 3.3
+LDO_TOL = 0.03       # +3V3: AMS1117-3.3 over temperature, 3.201 to 3.399 V
 R_TOL = 0.001        # current-sense gain and bus divider resistors (D-038)
 DIV_TOL = 2 * R_TOL * R_TOP / (R_TOP + R_BOT)       # worst case of the ratio
 COMP_OFFSET = 0.010 * ratio
@@ -131,9 +139,9 @@ I3V3 = {"MCU, 170 MHz from flash, peripherals off, 125 C max (DS12288 Table 21)"
         "MCU peripherals (ASSUMPTION)": 40e-3,
         "CAN transceiver, dominant into 60 ohm (ASSUMPTION)": 70e-3,
         "SPI flash": 5e-3,
-        "EEPROM, op-amps, buffers, pull-ups, LEDs (ASSUMPTION)": 25e-3}
+        "EEPROM, buffers, pull-ups, LEDs (ASSUMPTION)": 25e-3}
 i3v3 = sum(I3V3.values())
-i5v = i3v3 + 100e-3                      # encoder: HW-SNS-003
+i5v = i3v3 + i_vdda + 100e-3             # encoder: HW-SNS-003
 QG12 = 25e-9 * 1.2
 i12 = i5v * 5 / 12 / 0.88 + 6 * QG12 * FSW + 5e-3
 ibus = i12 * 12 / VBUS / 0.80            # ASSUMPTION: buck efficiency at light load
@@ -216,11 +224,15 @@ check("Bus capacitor's ripple current within its rating (HW-PWR-007)", ripple(M_
 check("50 V buck starts before the firmware's 18 V under-voltage limit", start[2] < 17.5,
       f"starts at {start[0]:.1f} / {start[1]:.1f} / {start[2]:.1f} V, stops at {stop[0]:.1f} / {stop[1]:.1f} / {stop[2]:.1f} V")
 check("12 V buck load within 1 A, 5 V buck within 2 A", i12 < 1 and i5v < 2, f"{i12 * 1e3:.0f} mA and {i5v * 1e3:.0f} mA")
+check("U204's load within its 25 mA, and its input above 3.35 V (SBVS032F)", i_vdda < 25e-3 and 4.75 - 10 * i_vdda > 3.35,
+      f"{i_vdda * 1e3:.1f} mA; at least {4.75 - 10 * i_vdda:.2f} V behind R221")
+check("VDDA at most 0.3 V above +3V3, for the MCU's 3.3 V-only pins (DS12288 Table 17)", 3.3 * (1 + REF_TOL) - 3.3 * (1 - LDO_TOL) < 0.3,
+      f"{(3.3 * (1 + REF_TOL) - 3.3 * (1 - LDO_TOL)) * 1e3:.0f} mV")
 check("Current sense covers the 6.6 A trip", span > 6.6, f"±{span:.2f} A")
 check("Current sense, worst case of the resistors and the shunt: gain within 2 %, zero within 50 mA (limits: ASSUMPTION)",
       sense_gain < 0.02 and sense_zero < 0.05,
       f"{sense_gain * 100:.1f} % and {sense_zero * 1e3:.0f} mA; with 1 % resistors {sense_error(0.01)[0] * 100:.1f} % and "
-      f"{sense_error(0.01)[1] * 1e3:.0f} mA. The 3.3 V reference adds up to {REF_TOL * 100:.0f} % to the gain")
+      f"{sense_error(0.01)[1] * 1e3:.0f} mA. The 3.3 V reference adds up to {REF_TOL * 100:.1f} % to the gain")
 check("Staging slot and journal fit the external flash", 320 + 8 <= 1024, "320 KB + 2 × 4 KB of 1024 KB")
 out()
 out("### Not covered")

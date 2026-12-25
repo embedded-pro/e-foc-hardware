@@ -7387,7 +7387,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 62.23 193.04 0)
+		(at 210.82 269.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7395,9 +7395,9 @@
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2df65fec-f250-5f0a-960d-935624d6cdbf")
-		(property "Reference" "#PWR0052"
-			(at 62.23 193.04 0)
+		(uuid "3673e0b0-7bd0-5a6c-a58b-781c56f16b3a")
+		(property "Reference" "#PWR0056"
+			(at 210.82 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7408,7 +7408,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 62.23 196.85 0)
+			(at 210.82 273.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7418,7 +7418,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 193.04 0)
+			(at 210.82 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7429,7 +7429,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 193.04 0)
+			(at 210.82 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7440,7 +7440,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 62.23 193.04 0)
+			(at 210.82 269.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7450,12 +7450,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "91cce587-d2f9-5e32-9398-940aeee85898")
+			(uuid "11766d86-a64b-55d1-8326-2ae97761165a")
 		)
 		(instances
 			(project "e-foc-g474"
 				(path "/59c7cc85-6aaa-5d75-b473-66e6d9d7b7ba/a400e6e0-16d8-53bc-b86d-506df22759dc"
-					(reference "#PWR0052")
+					(reference "#PWR0056")
 					(unit 1)
 				)
 			)
@@ -8360,8 +8360,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 187.96 269.24 0)
+		(lib_id "power:VBUS")
+		(at 33.02 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8371,7 +8371,7 @@
 		(dnp no)
 		(uuid "51126bed-1947-5838-a2c3-65a94b7bd92b")
 		(property "Reference" "#PWR0053"
-			(at 187.96 269.24 0)
+			(at 33.02 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8381,8 +8381,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 187.96 273.05 0)
+		(property "Value" "VBUS"
+			(at 33.02 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8392,7 +8392,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 187.96 269.24 0)
+			(at 33.02 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8403,7 +8403,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 269.24 0)
+			(at 33.02 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8414,7 +8414,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 187.96 269.24 0)
+			(at 33.02 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12751,82 +12751,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VBUS")
-		(at 33.02 40.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c78272c6-b7f1-52cb-81fc-5d20997a5828")
-		(property "Reference" "#PWR0051"
-			(at 33.02 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBUS"
-			(at 33.02 36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 33.02 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 33.02 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "558d685d-8919-5104-ab94-7fe51e6c3e26")
-		)
-		(instances
-			(project "e-foc-g474"
-				(path "/59c7cc85-6aaa-5d75-b473-66e6d9d7b7ba/a400e6e0-16d8-53bc-b86d-506df22759dc"
-					(reference "#PWR0051")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Transistor_FET:BSC026N08NS5")
 		(at 187.96 63.5 0)
 		(unit 1)
@@ -13056,6 +12980,82 @@
 			(project "e-foc-g474"
 				(path "/59c7cc85-6aaa-5d75-b473-66e6d9d7b7ba/a400e6e0-16d8-53bc-b86d-506df22759dc"
 					(reference "C414")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 187.96 269.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d1c545c3-5efc-5405-8996-1673832c8eeb")
+		(property "Reference" "#PWR0055"
+			(at 187.96 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 187.96 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 187.96 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 187.96 269.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cdf5b81f-376c-5b0d-90f8-739068b92299")
+		)
+		(instances
+			(project "e-foc-g474"
+				(path "/59c7cc85-6aaa-5d75-b473-66e6d9d7b7ba/a400e6e0-16d8-53bc-b86d-506df22759dc"
+					(reference "#PWR0055")
 					(unit 1)
 				)
 			)
@@ -13631,7 +13631,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 210.82 269.24 0)
+		(at 62.23 193.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13641,7 +13641,7 @@
 		(dnp no)
 		(uuid "f2949b15-d715-55cd-a1cf-cdde29c6614a")
 		(property "Reference" "#PWR0054"
-			(at 210.82 269.24 0)
+			(at 62.23 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13652,7 +13652,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 210.82 273.05 0)
+			(at 62.23 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13662,7 +13662,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.82 269.24 0)
+			(at 62.23 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13673,7 +13673,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.82 269.24 0)
+			(at 62.23 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13684,7 +13684,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 210.82 269.24 0)
+			(at 62.23 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

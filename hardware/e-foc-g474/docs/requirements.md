@@ -16,7 +16,7 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 | HW-PWR-003 | Every part on the bus shall survive the bus TVS's clamp voltage at the surge it is sized for. | guide §7.1, D-004, D-007 | S0, S1 |
 | HW-PWR-004 | The bus fuse shall carry the full bus current after derating and be rated for at least 60 V DC. The source shall not be able to deliver more than 50 A into a short, the fuse's breaking capacity; a battery needs its own fuse. | guide §7.2, D-010 | R, S0 |
 | HW-PWR-009 | A live supply shall reach the board through 0.25 Ω or more, or be switched on after it is connected. | D-033 | S1, B |
-| HW-PWR-005 | Each rail shall come from a DC-DC converter, except 3V3, which may use an LDO from 5 V. | owner's request, D-005, D-006 | R, B |
+| HW-PWR-005 | Each rail shall come from a DC-DC converter, except 3V3 (an LDO from 5 V) and VDDA (a reference from 5 V). | owner's request, D-005, D-006, D-039 | R, B |
 | HW-PWR-006 | The gate-drive rail shall start below a 17.5 V bus and be in regulation at 18 V. | HW-PWR-001, D-005 | S0, B |
 | HW-PWR-007 | The bus capacitors shall carry the inverter's ripple current within their ratings at 5 A, for 20 kHz and 50 kHz PWM. Each half-bridge shall have its own ceramic bypass. | guide §2.2 | S2, B |
 | HW-PWR-008 | The 3V3 regulator shall have the output capacitor its datasheet asks for (22 µF tantalum). | D-006, D-034 | R |
