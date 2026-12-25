@@ -67,7 +67,7 @@ capacitor, L201 and L202 in a short, a shorted encoder cable, and the current am
    - [x] Digital and analog I/O (D-049), at the owner's request (2026-12-25). The outline is 85 × 115 mm with all terminals on the long edge, as the owner asked (D-050, 2026-12-25). The bridge, the supplies and the driver moved as one block. The owner accepted the placement (2026-12-25).
    - [x] Optional motor chokes and their links added (D-047). No other part on the top moved.
    - [x] Connectors moved to maxon's order and two LEDs removed (D-044 to D-046), after the owner accepted the earlier placement. The owner accepted the change (2026-12-25).
-   - [ ] The owner places the unlocked parts by hand (2026-12-25). They stand right of the outline, in groups by sheet. Only the connectors and the LEDs are locked. Commit `25ca753` holds the accepted placement.
+   - [ ] The owner places the unlocked parts by hand (2026-12-25). They stand outside the outline, in groups by sheet; the bridge (4xx) stands left as one block, in its accepted arrangement. Only the connectors and the LEDs are on the board, locked. Commit `25ca753` holds the accepted placement.
 1. [ ] Owner routes the critical nets (`docs/layout.md`).
 2. Add the board to the CI matrices.
 3. `pcb_rules.py apply --fab jlcpcb --netclasses`; placement and routing of the rest, with renders at each step.
