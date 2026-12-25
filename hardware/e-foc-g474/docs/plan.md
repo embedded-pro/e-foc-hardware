@@ -64,7 +64,7 @@ capacitor, L201 and L202 in a short, a shorted encoder cable, and the current am
    - [x] Owner locked the anchors as proposed (2026-12-24). The other parts are placed; the driver changed (D-036, accepted by the owner 2026-12-24). U301 moved 2 mm to the right at the owner's request, so the bootstrap capacitors fit at its pins.
    - [x] Board enlarged at the owner's request (2026-12-25, D-041). The anchors moved to fit and are locked again; the bridge moved as one block. The CAN transceiver and the SWD clamp changed (D-042, D-043).
    - [x] Connectors flush with the edge and locked, encoder on a screw terminal, supply order reversed (D-048), as the owner asked (2026-12-25). The outline stays. The owner accepted the placement (2026-12-25).
-   - [ ] Digital and analog I/O (D-049), at the owner's request (2026-12-25). The schematic is done. The parts wait below the board: the owner chooses the outline first.
+   - [ ] Digital and analog I/O (D-049), at the owner's request (2026-12-25). The outline is 85 × 115 mm with all terminals on the long edge, as the owner asked (D-050, 2026-12-25). The bridge, the supplies and the driver moved as one block. The owner reviews the placement.
    - [x] Optional motor chokes and their links added (D-047). No other part on the top moved.
    - [x] Connectors moved to maxon's order and two LEDs removed (D-044 to D-046), after the owner accepted the earlier placement. The owner accepted the change (2026-12-25).
 1. [ ] Owner routes the critical nets (`docs/layout.md`).

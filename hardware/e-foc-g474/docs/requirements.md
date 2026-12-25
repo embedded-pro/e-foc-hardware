@@ -63,8 +63,8 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 
 | ID | Requirement | Source | Verify |
 |---|---|---|---|
-| HW-MEC-001 | The outline shall be 100 × 85 mm. Four M3 holes shall stand 5 mm from the edges, 90 × 75 mm apart. | D-041 | R |
-| HW-MEC-002 | The supply, motor, encoder and CAN connectors shall stand on one edge in this order, with their openings outwards and level with the edge. The LEDs, UART and node ID switch shall stand on the next edge. | D-046, D-048 | R |
+| HW-MEC-001 | The outline shall be 85 × 115 mm. Four M3 holes shall stand 5 mm from the edges, 75 × 105 mm apart. | D-050 | R |
+| HW-MEC-002 | The supply, motor, encoder, digital I/O, analog I/O and CAN connectors shall stand on one 115 mm edge in this order, with their openings outwards and level with the edge. The LEDs, UART and node ID switch shall stand on the next edge. | D-046, D-048, D-050 | R |
 | HW-MEC-003 | The standoffs shall be at least 8 mm high when the motor chokes are fitted. | D-047 | R |
 
 ## Indicators

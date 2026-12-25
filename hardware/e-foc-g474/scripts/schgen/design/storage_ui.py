@@ -1,4 +1,4 @@
-"""Sheet 9: flash, EEPROM, node ID switch, LEDs, mounting holes (D-011, D-041, D-044)."""
+"""Sheet 9: flash, EEPROM, node ID switch, LEDs, mounting holes (D-011, D-044, D-050)."""
 from parts import C, R, active, classes, test_points
 from sch import Sheet
 
@@ -52,7 +52,7 @@ def build(project, values):
         sh.label(f"LED{i + 1}_A", (x, 134.62), (1, 0))
         sh.net(d["1"], "GND")
 
-    sh.box(15.24, 165.1, 205.74, 205.74, "Mounting holes, M3 (D-041)")
+    sh.box(15.24, 165.1, 205.74, 205.74, "Mounting holes, M3 (D-050)")
     for i in range(4):
         h = sh.part("Mechanical:MountingHole_Pad", f"H{901 + i}", "M3", (38.1 + 40.64 * i, 185.42), 0,
                     fp="MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom", in_bom=False, Purpose="Mounting hole, on GND")

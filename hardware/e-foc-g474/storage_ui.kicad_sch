@@ -1903,7 +1903,7 @@
 		)
 		(uuid "3b433e99-3352-5a16-9efe-5fdb0a6d72b9")
 	)
-	(text "Mounting holes, M3 (D-041)"
+	(text "Mounting holes, M3 (D-050)"
 		(exclude_from_sim no)
 		(at 16.51 168.91 0)
 		(effects

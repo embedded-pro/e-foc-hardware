@@ -4,13 +4,14 @@ The board file is the source for positions. This page gives the reasons, the own
 
 ## Floorplan
 
-- The outline is larger than v1's (D-041). The connectors follow maxon's ESCON 50/5 (D-046). The two controller headers of v1 are gone.
+- The outline is larger than v1's (D-050). The connectors follow maxon's ESCON 50/5 (D-046). The two controller headers of v1 are gone.
 - CAN runs in line from J701 through D701 to U701. D601 stands between J601 and the MCU (D-043).
-- Power runs along the left and the bottom edge. The amplifiers are at the top. The MCU and the logic are on the right.
+- Power runs along the left and the bottom edge. The amplifiers are above the bridge. The MCU and the logic are on the right. The area above the amplifiers is free.
 - The legs are stacked in the order of the motor terminal, C to A. Leg B is mirrored, so SHUNT_COM and VBUS each join two legs.
 - PHx leaves each leg to the left, through its link to the terminal, on the top layer. The optional choke stands below the link, on the bottom (D-047).
 - U301 is turned so its outputs face the legs in the same order. The MCU is turned so its PWM pins face U301.
-- R407 is at the top, next to its amplifier.
+- All terminals are on the left edge (D-050). The parts of each one stand next to it, clamps first.
+- R407 is at the top of the bridge, next to its amplifier.
 - Support parts sit at the pin they serve. No other part is in the bridge or under the bars. Test points and the optional chokes are on the bottom (D-037, D-047).
 
 ## Owner's work
@@ -31,6 +32,7 @@ The board file is the source for positions. This page gives the reasons, the own
 | BUCK12_SW, BUCK5_SW | Small top-layer areas, away from the amplifiers. |
 | HSE_IN, HSE_XTAL | Short, ground below, nothing across. |
 | CANH, CANL | A pair from J701 through D701 to U701, top layer. |
+| AI1_P, AI1_N, AI2_P, AI2_N | Pairs from J1002 through D1051 and D1052 to the gain resistors, top layer. |
 | CAN_TX, CAN_RX, ENC_A, ENC_B, ENC_Z | Top layer, in the free lane between the amplifiers and the top edge. |
 
 All other cuts in the bottom ground need a reason.
