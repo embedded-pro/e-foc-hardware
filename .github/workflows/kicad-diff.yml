@@ -34,9 +34,7 @@ jobs:
         # KiCad 10 stable PPA — must match the board file format (generator 10.x).
         run: |
           set -euo pipefail
-          sudo add-apt-repository --yes ppa:kicad/kicad-10.0-releases
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends kicad python3-pip
+          bash scripts/install_kicad.sh 10 --no-install-recommends kicad python3-pip
           python3 -m pip install --break-system-packages --quiet pymupdf pillow numpy
 
       - name: Render visual diff

@@ -11,6 +11,7 @@ on:
       - "hardware/e-foc-g474/**"
       - ".claude/skills/**"
       - ".github/workflows/e-foc-g474.yml"
+      - "scripts/install_kicad.sh"
   workflow_dispatch:
 
 permissions:
@@ -28,12 +29,7 @@ jobs:
 
       - name: Install KiCad CLI
         # The recommended packages hold KiCad's symbol and footprint libraries, which the checks read.
-        run: |
-          set -euo pipefail
-          sudo add-apt-repository --yes ppa:kicad/kicad-10.0-releases
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends kicad kicad-symbols kicad-footprints
-          kicad-cli version
+        run: bash scripts/install_kicad.sh 10 --no-install-recommends kicad kicad-symbols kicad-footprints
 
       - name: Install the Python packages
         run: pip install -r .claude/skills/requirements.txt

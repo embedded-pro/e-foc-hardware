@@ -132,7 +132,7 @@ Load the skill before the work, when it is installed:
 
 ## Domain *(repo)*
 
-Three boards, one KiCad project each, under `hardware/<board>/`:
+Three boards, one KiCad project each, in its own folder under `hardware/`:
 
 | Board | What | State |
 |---|---|---|
