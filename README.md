@@ -17,8 +17,8 @@ current sensing, protection and peripheral connectivity around it.
 > transforms, Space Vector Modulation, current/velocity PID loops, auto-tuning),
 > see the [firmware repository](https://github.com/embedded-pro/e-foc).
 
-> **Next version:** [`hardware/e-foc-g474/`](hardware/e-foc-g474/docs/plan.md) puts an STM32G474 on the board. It is in the
-> schematic phase and has no layout yet. The rest of this page describes v1.
+> **Next version:** [`hardware/e-foc-g474/`](hardware/e-foc-g474/docs/plan.md) puts an STM32G474 on the board. Its parts are
+> placed; it is not routed yet. The rest of this page describes v1.
 
 ---
 
