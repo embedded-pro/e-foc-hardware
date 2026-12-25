@@ -7757,7 +7757,7 @@
 			(justify left bottom)
 		)
 		(uuid "07a16c48-d557-559f-bf90-b3789c35c6b1")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 345.44 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7781,7 +7781,7 @@
 			(justify left bottom)
 		)
 		(uuid "0854f39f-c85f-5693-8828-8149cdef1f15")
-		(property "Net Class" "SIGNAL"
+		(property "Netclass" "SIGNAL"
 			(at 302.26 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7805,7 +7805,7 @@
 			(justify left bottom)
 		)
 		(uuid "11419df7-5511-54d4-bfb8-410791ca367f")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 388.62 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7829,7 +7829,7 @@
 			(justify left bottom)
 		)
 		(uuid "30bc3acc-e489-55a1-b004-70e490c8a041")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 345.44 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7853,7 +7853,7 @@
 			(justify left bottom)
 		)
 		(uuid "36e0c02c-f9f1-5b60-b66a-1483b35107e2")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 388.62 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7877,7 +7877,7 @@
 			(justify left bottom)
 		)
 		(uuid "43b0e787-57e2-5a70-8440-4bc7b983504c")
-		(property "Net Class" "SIGNAL"
+		(property "Netclass" "SIGNAL"
 			(at 302.26 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7901,7 +7901,7 @@
 			(justify left bottom)
 		)
 		(uuid "468eb384-6d90-56b5-bade-86d5f5adfcf6")
-		(property "Net Class" "SIGNAL"
+		(property "Netclass" "SIGNAL"
 			(at 259.08 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7925,7 +7925,7 @@
 			(justify left bottom)
 		)
 		(uuid "4a5036e1-37ef-5d6d-bd3a-1c69aa48afe5")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 345.44 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7949,7 +7949,7 @@
 			(justify left bottom)
 		)
 		(uuid "59eed081-0f01-56f1-8c65-24530567afc4")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 345.44 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7973,7 +7973,7 @@
 			(justify left bottom)
 		)
 		(uuid "64ff96ad-6e12-5503-aa2d-720ce41fa869")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 388.62 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7997,7 +7997,7 @@
 			(justify left bottom)
 		)
 		(uuid "7a712209-8199-5438-8e55-9b833e6c5ce1")
-		(property "Net Class" "PWR_0p5A"
+		(property "Netclass" "PWR_0p5A"
 			(at 259.08 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8021,7 +8021,7 @@
 			(justify left bottom)
 		)
 		(uuid "7aa72e95-2d08-5cac-819f-6bd2723d4170")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 302.26 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8045,7 +8045,7 @@
 			(justify left bottom)
 		)
 		(uuid "901970b6-287c-55fc-b107-01de443792b5")
-		(property "Net Class" "PWR_0p5A"
+		(property "Netclass" "PWR_0p5A"
 			(at 259.08 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8069,7 +8069,7 @@
 			(justify left bottom)
 		)
 		(uuid "907aa9e7-c042-5da9-94a9-4ebf631b1668")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 388.62 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8093,7 +8093,7 @@
 			(justify left bottom)
 		)
 		(uuid "9204aa0d-6760-57db-bc27-7cd2af865fca")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 345.44 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8117,7 +8117,7 @@
 			(justify left bottom)
 		)
 		(uuid "94d7748c-07b7-5d3e-8cf9-66a950f7f947")
-		(property "Net Class" "SIGNAL"
+		(property "Netclass" "SIGNAL"
 			(at 259.08 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8141,7 +8141,7 @@
 			(justify left bottom)
 		)
 		(uuid "9818ba00-bd8d-5a28-b2a6-1bcdb3d43ddf")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 345.44 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8165,7 +8165,7 @@
 			(justify left bottom)
 		)
 		(uuid "9da8656d-22ee-5fb6-aed9-13ae48b21e0a")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 388.62 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8189,7 +8189,7 @@
 			(justify left bottom)
 		)
 		(uuid "9f695e71-7458-5062-850c-4370ff616120")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 345.44 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8213,7 +8213,7 @@
 			(justify left bottom)
 		)
 		(uuid "a87dec7b-fc08-5b90-8492-216c5ebeff01")
-		(property "Net Class" "SIGNAL"
+		(property "Netclass" "SIGNAL"
 			(at 259.08 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8237,7 +8237,7 @@
 			(justify left bottom)
 		)
 		(uuid "b802848e-cf46-56e6-8f2d-f024bae8695e")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 302.26 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8261,7 +8261,7 @@
 			(justify left bottom)
 		)
 		(uuid "c999a212-9224-5089-b2a5-ecb38c89b4b4")
-		(property "Net Class" "PWR_0p5A"
+		(property "Netclass" "PWR_0p5A"
 			(at 259.08 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8285,7 +8285,7 @@
 			(justify left bottom)
 		)
 		(uuid "cc8a0114-98b8-5654-8f59-3455c2d3de94")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 388.62 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8309,7 +8309,7 @@
 			(justify left bottom)
 		)
 		(uuid "ce310bb4-6189-5ff7-b5a3-54bf813c780d")
-		(property "Net Class" "SIGNAL"
+		(property "Netclass" "SIGNAL"
 			(at 259.08 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8333,7 +8333,7 @@
 			(justify left bottom)
 		)
 		(uuid "d1ba8992-a010-5711-9d2d-097f831f363a")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 302.26 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8357,7 +8357,7 @@
 			(justify left bottom)
 		)
 		(uuid "dccca6ac-afed-5ed8-ae35-615e788e5769")
-		(property "Net Class" "PWR_0p5A"
+		(property "Netclass" "PWR_0p5A"
 			(at 259.08 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8381,7 +8381,7 @@
 			(justify left bottom)
 		)
 		(uuid "ecf090eb-47d1-5012-bd32-5e157771c5f4")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 345.44 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8405,7 +8405,7 @@
 			(justify left bottom)
 		)
 		(uuid "f68e70d7-e6c8-5224-a583-5c67dd2c0fd6")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 302.26 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8429,7 +8429,7 @@
 			(justify left bottom)
 		)
 		(uuid "fb2ef774-04c1-50c4-971a-c46550ad8a1a")
-		(property "Net Class" "ANALOG"
+		(property "Netclass" "ANALOG"
 			(at 388.62 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8453,7 +8453,7 @@
 			(justify left bottom)
 		)
 		(uuid "fbb96f9d-326e-5339-8994-e33fe8aa4df2")
-		(property "Net Class" "SIGNAL"
+		(property "Netclass" "SIGNAL"
 			(at 302.26 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8477,7 +8477,7 @@
 			(justify left bottom)
 		)
 		(uuid "fec31bc7-0acc-54d3-8f8b-ab76465d8ba6")
-		(property "Net Class" "SIGNAL"
+		(property "Netclass" "SIGNAL"
 			(at 302.26 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
