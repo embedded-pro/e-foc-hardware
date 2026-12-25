@@ -1404,7 +1404,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1452,7 +1452,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C95204"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1464,7 +1464,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5349,7 +5349,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5397,7 +5397,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C110776"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5409,7 +5409,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "RT0603BRD071KL"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6112,7 +6112,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -6160,7 +6160,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C95204"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -6172,7 +6172,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -17090,7 +17090,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 0.1%"
 			(at 0 1.43 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -17138,7 +17138,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C110776"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -17150,7 +17150,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "RT0603BRD071KL"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -22796,7 +22796,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -22844,7 +22844,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C95204"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -22856,7 +22856,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -25778,7 +25778,7 @@
 				)
 			)
 		)
-		(property "Value" "200k 0.5%"
+		(property "Value" "200k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25826,7 +25826,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C706050"
+		(property "LCSC" "C728585"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25838,7 +25838,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603DRE07200KL"
+		(property "MPN" "RT0603BRD07200KL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25850,7 +25850,7 @@
 				)
 			)
 		)
-		(property "Purpose" "Bus divider, top (D-009)"
+		(property "Purpose" "Bus divider, top (D-009, D-038)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26420,7 +26420,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 0.1%"
 			(at 0 1.43 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -26468,7 +26468,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C110776"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -26480,7 +26480,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "RT0603BRD071KL"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -27707,7 +27707,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -27755,7 +27755,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C110776"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -27767,7 +27767,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "RT0603BRD071KL"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -29518,7 +29518,7 @@
 				)
 			)
 		)
-		(path "/80837862-ff30-5f07-9f4a-8ef9ba91836d/c9dc9b1f-80f7-510f-8761-cb27e55cba48")
+		(path "/80837862-ff30-5f07-9f4a-8ef9ba91836d/80df8b58-16b6-52ca-942f-748fdea50558")
 		(sheetname "/5 Current, bus voltage and temperature sensing/")
 		(sheetfile "sensing.kicad_sch")
 		(attr smd)
@@ -31167,7 +31167,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31215,7 +31215,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C110776"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31227,7 +31227,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "RT0603BRD071KL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31844,7 +31844,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -31892,7 +31892,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C95204"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -31904,7 +31904,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -36249,7 +36249,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -36297,7 +36297,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C95204"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -36309,7 +36309,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40724,7 +40724,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40772,7 +40772,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C110776"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40784,7 +40784,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "RT0603BRD071KL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -42297,7 +42297,7 @@
 				)
 			)
 		)
-		(property "Value" "10k 0.5%"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -42345,7 +42345,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C706017"
+		(property "LCSC" "C95204"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -42357,7 +42357,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603DRE0710KL"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -42369,7 +42369,7 @@
 				)
 			)
 		)
-		(property "Purpose" "Bus divider, bottom (D-009)"
+		(property "Purpose" "Bus divider, bottom (D-009, D-038)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -45162,7 +45162,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -45210,7 +45210,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C95204"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -45222,7 +45222,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -45635,7 +45635,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -45683,7 +45683,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C95204"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -45695,7 +45695,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -54328,7 +54328,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -54376,7 +54376,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C110776"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -54388,7 +54388,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "RT0603BRD071KL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -54542,7 +54542,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -54590,7 +54590,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C95204"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -54602,7 +54602,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -58786,7 +58786,7 @@
 				)
 			)
 		)
-		(path "/80837862-ff30-5f07-9f4a-8ef9ba91836d/c19be071-ed28-5010-b2b6-457e89279c71")
+		(path "/80837862-ff30-5f07-9f4a-8ef9ba91836d/66b1ddec-ff2b-5b28-b49c-74646b417eb8")
 		(sheetname "/5 Current, bus voltage and temperature sensing/")
 		(sheetfile "sensing.kicad_sch")
 		(attr smd)
@@ -59835,7 +59835,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 0.1%"
 			(at 0 1.43 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -59883,7 +59883,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C110776"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -59895,7 +59895,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "RT0603BRD071KL"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)

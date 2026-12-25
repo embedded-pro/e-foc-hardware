@@ -17,11 +17,11 @@ def difference_amp(sh, x, y, d, ref, part, unit, pins, name, out, what, cap="33p
     plus, minus, output = pins
     u = opamp(sh, ref, part, unit, x, y, f"{what}: gain 10")
     inn, inp, fbn, fbp, raw = f"IS{name}_N", f"IS{name}_P", f"AMP{name}_N", f"AMP{name}_P", f"AMP{name}_OUT"
-    r1 = R(sh, f"R{d + 1}", "1k", x - 25.4, y - 2.54, inn, fbn, "Gain", rot=90)
-    r2 = R(sh, f"R{d + 2}", "1k", x - 25.4, y + 10.16, inp, fbp, "Gain", rot=90)
-    r3 = R(sh, f"R{d + 3}", "10k", x, y - 11.43, fbn, raw, "Gain", rot=90)
+    r1 = R(sh, f"R{d + 1}", "1k0.1", x - 25.4, y - 2.54, inn, fbn, "Gain", rot=90)
+    r2 = R(sh, f"R{d + 2}", "1k0.1", x - 25.4, y + 10.16, inp, fbp, "Gain", rot=90)
+    r3 = R(sh, f"R{d + 3}", "10k0.1", x, y - 11.43, fbn, raw, "Gain", rot=90)
     c1 = C(sh, f"C{d + 1}", cap, x, y - 20.32, fbn, raw, f"Bandwidth: {band}", rot=90)
-    r4 = R(sh, f"R{d + 4}", "10k", x - 12.7, y + 19.05, fbp, "VMID", "Offset to mid-supply")
+    r4 = R(sh, f"R{d + 4}", "10k0.1", x - 12.7, y + 19.05, fbp, "VMID", "Offset to mid-supply")
     c2 = C(sh, f"C{d + 2}", cap, x + 7.62, y + 19.05, fbp, "VMID", "Matches the feedback capacitor")
     left, right = x - 12.7, x + 12.7
     sh.path(fbn, [r1["2"], (left, y - 2.54), u[minus]])
@@ -77,8 +77,8 @@ def build(project, values):
         sh.rail("GND", 111.76, [p[vm], c["2"]], tap=(x + 7.62, (0, 1)))
 
     sh.box(149.86, 168.91, 259.08, 236.22, "Bus voltage and FET temperature")
-    r3 = R(sh, "R551", "200k0.5", 162.56, 189.23, "VBUS", "VBUS_SENSE", "Bus divider, top (D-009)")
-    r4 = R(sh, "R552", "10k0.5", 162.56, 208.28, "VBUS_SENSE", "GND", "Bus divider, bottom (D-009)")
+    r3 = R(sh, "R551", "200k0.1", 162.56, 189.23, "VBUS", "VBUS_SENSE", "Bus divider, top (D-009, D-038)")
+    r4 = R(sh, "R552", "10k0.1", 162.56, 208.28, "VBUS_SENSE", "GND", "Bus divider, bottom (D-009, D-038)")
     c2 = C(sh, "C551", "1n_0603_50V_X7R", 184.15, 208.28, "VBUS_SENSE", "GND", "Filter, 9.5 us: fast enough for COMP4 (HW-SNS-005)")
     sh.rail("VBUS_SENSE", 198.12, [r3["2"], r4["1"], c2["1"]], label="right", ext=2.54)
     r5 = R(sh, "R561", "10k", 222.25, 189.23, "VDDA", "TEMP_FET", "NTC pull-up")
@@ -95,7 +95,7 @@ def build(project, values):
         "Transfer: V = VMID + 0.2 V/A x I. VMID is VDDA / 2 and VDDA is",
         "the ADC reference, so the zero does not move with the supply.",
         "",
-        "Gain as v1 (D-012). Phases: 33 pF, to settle before the sample at",
+        "Gain as v1 (D-012), 0.1 % resistors (D-038). Phases: 33 pF, to settle before the sample at",
         "50 kHz (D-028). Total: v1's 150 pF, for a quiet COMP3 trip.",
         "",
         "Phases: positive is current into the motor. The + input takes the",

@@ -10,6 +10,7 @@ longer has fails here.
 
 Exit 1 also when a check fails. Values marked ASSUMPTION are not from a datasheet or a requirement.
 """
+import itertools
 import json
 import math
 import pathlib
@@ -110,7 +111,8 @@ tau_v1 = 2e6 * 100e3 / 2.1e6 * 100e-9
 tau_v2 = R_TOP * R_BOT / (R_TOP + R_BOT) * C_F
 VTRIP = 54.0
 REF_TOL = 0.03       # 3V3 is the ADC and DAC reference: AMS1117-3.3 over temperature, 3.201 to 3.399 V
-DIV_TOL = 0.01       # 0.5 % resistors, worst case of the ratio (1 % resistors fail the check below)
+R_TOL = 0.001        # current-sense gain and bus divider resistors (D-038)
+DIV_TOL = 2 * R_TOL * R_TOP / (R_TOP + R_BOT)       # worst case of the ratio
 COMP_OFFSET = 0.010 * ratio
 trip_lo = VTRIP * (1 - REF_TOL - DIV_TOL) - COMP_OFFSET
 trip_hi = VTRIP * (1 + REF_TOL + DIV_TOL) + COMP_OFFSET
@@ -143,6 +145,25 @@ stop = [v * (UV_TOP + UV_BOT) / UV_BOT for v in (0.95, 1.10, 1.22)]    # V_EN-L
 # --- 7 Current sense
 RSH, GAIN = 20e-3, 10
 span = 1.65 / (RSH * GAIN)
+SHUNT_TOL = 0.01
+
+
+def sense_error(tol):
+    """Worst case over all corners: gain error, and zero error in A, of the difference amplifier around 1.65 V."""
+    def vout(r, amps, shunt):
+        plus = (amps * shunt / r[1] + 1.65 / r[3]) / (1 / r[1] + 1 / r[3])
+        return plus * (1 + r[2] / r[0])
+
+    gains, zeros = [], []
+    for signs in itertools.product((-1, 1), repeat=5):
+        r = [v * (1 + s * tol) for v, s in zip((1e3, 1e3, 10e3, 10e3), signs)]
+        zero = vout(r, 0, RSH)
+        zeros.append(abs(zero - 1.65) / (RSH * GAIN))
+        gains.append(abs((vout(r, 1, RSH * (1 + signs[4] * SHUNT_TOL)) - zero) / (RSH * GAIN) - 1))
+    return max(gains), max(zeros)
+
+
+sense_gain, sense_zero = sense_error(R_TOL)
 
 out("# Simulation report")
 out()
@@ -196,6 +217,10 @@ check("50 V buck starts before the firmware's 18 V under-voltage limit", start[2
       f"starts at {start[0]:.1f} / {start[1]:.1f} / {start[2]:.1f} V, stops at {stop[0]:.1f} / {stop[1]:.1f} / {stop[2]:.1f} V")
 check("12 V buck load within 1 A, 5 V buck within 2 A", i12 < 1 and i5v < 2, f"{i12 * 1e3:.0f} mA and {i5v * 1e3:.0f} mA")
 check("Current sense covers the 6.6 A trip", span > 6.6, f"±{span:.2f} A")
+check("Current sense, worst case of the resistors and the shunt: gain within 2 %, zero within 50 mA (limits: ASSUMPTION)",
+      sense_gain < 0.02 and sense_zero < 0.05,
+      f"{sense_gain * 100:.1f} % and {sense_zero * 1e3:.0f} mA; with 1 % resistors {sense_error(0.01)[0] * 100:.1f} % and "
+      f"{sense_error(0.01)[1] * 1e3:.0f} mA. The 3.3 V reference adds up to {REF_TOL * 100:.0f} % to the gain")
 check("Staging slot and journal fit the external flash", 320 + 8 <= 1024, "320 KB + 2 × 4 KB of 1024 KB")
 out()
 out("### Not covered")

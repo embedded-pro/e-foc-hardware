@@ -25,7 +25,7 @@ def _beside(p, rot):
 def R(sh, ref, value, x, y, n1, n2, purpose, rot=0, dnp=False):
     """0603 resistor. rot 0: vertical, pin 1 on top. rot 90: horizontal, pin 1 on the left."""
     entry = PASSIVES[f"R_{value}_0603"]
-    shown = value.replace("0.5", " 0.5%") if value.endswith("k0.5") else value
+    shown = value.replace("k0.1", "k 0.1%")
     p = sh.part("Device:R", ref, shown, (x, y), rot, fp=FOOTPRINT["R0603"], lcsc=entry["lcsc"], mpn=entry["mpn"],
                 dnp=dnp, Purpose=purpose)
     _beside(p, rot)

@@ -1862,7 +1862,7 @@
 		)
 		(uuid "0625cd15-88b2-5358-9977-7438e0a66848")
 	)
-	(text "Transfer: V = VMID + 0.2 V/A x I. VMID is VDDA / 2 and VDDA is\nthe ADC reference, so the zero does not move with the supply.\n\nGain as v1 (D-012). Phases: 33 pF, to settle before the sample at\n50 kHz (D-028). Total: v1's 150 pF, for a quiet COMP3 trip.\n\nPhases: positive is current into the motor. The + input takes the\nSHUNT_COM side of the shunt.\nTotal: positive is current out of VBUS. The + input takes the\nbridge side of R407. COMP3 trips on it without software.\n\nBus: 1/21, so 54 V reads 2.571 V. At D101's 82.4 V clamp PB0 sees\n3.92 V (abs. max. 4.0 V, DS12288) through 200k: no clamp diode,\nwhose leakage would shift the reading.\n\nNTC: 10k at 25 degC, B 3435. The firmware does not read it yet.\n\nOutputs: 100 ohm and 470 pF (D-026). S3 checks the op-amps'\nstability and the settling at the sampling instant.\n\nLayout: ISx_P and ISx_N as pairs from the net ties, away from PHx."
+	(text "Transfer: V = VMID + 0.2 V/A x I. VMID is VDDA / 2 and VDDA is\nthe ADC reference, so the zero does not move with the supply.\n\nGain as v1 (D-012), 0.1 % resistors (D-038). Phases: 33 pF, to settle before the sample at\n50 kHz (D-028). Total: v1's 150 pF, for a quiet COMP3 trip.\n\nPhases: positive is current into the motor. The + input takes the\nSHUNT_COM side of the shunt.\nTotal: positive is current out of VBUS. The + input takes the\nbridge side of R407. COMP3 trips on it without software.\n\nBus: 1/21, so 54 V reads 2.571 V. At D101's 82.4 V clamp PB0 sees\n3.92 V (abs. max. 4.0 V, DS12288) through 200k: no clamp diode,\nwhose leakage would shift the reading.\n\nNTC: 10k at 25 degC, B 3435. The firmware does not read it yet.\n\nOutputs: 100 ohm and 470 pF (D-026). S3 checks the op-amps'\nstability and the settling at the sampling instant.\n\nLayout: ISx_P and ISx_N as pairs from the net ties, away from PHx."
 		(exclude_from_sim no)
 		(at 270.51 67.31 0)
 		(effects
@@ -6741,7 +6741,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 0.1%"
 			(at 35.56 61.636 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6783,7 +6783,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C110776"
 			(at 35.56 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6794,7 +6794,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "RT0603BRD071KL"
 			(at 35.56 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6966,7 +6966,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 50.8 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7009,7 +7009,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C95204"
 			(at 48.26 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -7020,7 +7020,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 48.26 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -7154,7 +7154,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 0.1%"
 			(at 158.75 135.296 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7196,7 +7196,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C110776"
 			(at 158.75 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -7207,7 +7207,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "RT0603BRD071KL"
 			(at 158.75 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -7398,7 +7398,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k 0.5%"
+		(property "Value" "10k 0.1%"
 			(at 165.1 209.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7441,7 +7441,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C706017"
+		(property "LCSC" "C95204"
 			(at 162.56 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -7452,7 +7452,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603DRE0710KL"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 162.56 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -7463,7 +7463,7 @@
 				)
 			)
 		)
-		(property "Purpose" "Bus divider, bottom (D-009)"
+		(property "Purpose" "Bus divider, bottom (D-009, D-038)"
 			(at 162.56 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -7511,7 +7511,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 173.99 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7554,7 +7554,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C95204"
 			(at 171.45 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -7565,7 +7565,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 171.45 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8258,7 +8258,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 60.96 40.046 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8300,7 +8300,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C95204"
 			(at 60.96 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -8311,7 +8311,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 60.96 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -8948,7 +8948,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 0.1%"
 			(at 158.75 48.936 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8990,7 +8990,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C110776"
 			(at 158.75 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9001,7 +9001,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "RT0603BRD071KL"
 			(at 158.75 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9171,7 +9171,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 50.8 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9214,7 +9214,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C95204"
 			(at 48.26 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -9225,7 +9225,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 48.26 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -9848,7 +9848,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 0.1%"
 			(at 158.75 61.636 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9890,7 +9890,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C110776"
 			(at 158.75 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9901,7 +9901,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "RT0603BRD071KL"
 			(at 158.75 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -10296,7 +10296,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 0.1%"
 			(at 35.56 48.936 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10338,7 +10338,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C110776"
 			(at 35.56 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -10349,7 +10349,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "RT0603BRD071KL"
 			(at 35.56 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -10520,7 +10520,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 0.1%"
 			(at 35.56 122.596 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10562,7 +10562,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C110776"
 			(at 35.56 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -10573,7 +10573,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "RT0603BRD071KL"
 			(at 35.56 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -10632,7 +10632,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 173.99 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10675,7 +10675,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C95204"
 			(at 171.45 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10686,7 +10686,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 171.45 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10858,7 +10858,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "200k 0.5%"
+		(property "Value" "200k 0.1%"
 			(at 165.1 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10901,7 +10901,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C706050"
+		(property "LCSC" "C728585"
 			(at 162.56 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -10912,7 +10912,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603DRE07200KL"
+		(property "MPN" "RT0603BRD07200KL"
 			(at 162.56 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -10923,7 +10923,7 @@
 				)
 			)
 		)
-		(property "Purpose" "Bus divider, top (D-009)"
+		(property "Purpose" "Bus divider, top (D-009, D-038)"
 			(at 162.56 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -11379,7 +11379,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 184.15 113.706 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11421,7 +11421,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C95204"
 			(at 184.15 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -11432,7 +11432,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 184.15 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -11490,7 +11490,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 60.96 113.706 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11532,7 +11532,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C95204"
 			(at 60.96 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -11543,7 +11543,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 60.96 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -12706,7 +12706,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 184.15 40.046 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12748,7 +12748,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C95204"
 			(at 184.15 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -12759,7 +12759,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "RT0603BRD0710KL"
 			(at 184.15 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -13606,7 +13606,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 0.1%"
 			(at 35.56 135.296 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13648,7 +13648,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C110776"
 			(at 35.56 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -13659,7 +13659,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "RT0603BRD071KL"
 			(at 35.56 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -13717,7 +13717,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 0.1%"
 			(at 158.75 122.596 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13759,7 +13759,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C110776"
 			(at 158.75 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -13770,7 +13770,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "RT0603BRD071KL"
 			(at 158.75 119.38 0)
 			(hide yes)
 			(show_name no)

@@ -35,12 +35,13 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 | TVS clamp under the buck's 85 V absolute maximum | 82.4 V at 36.4 A | PASS |
 | Reverse-polarity FETs T_J ≤ 125 °C | two in parallel: 0.41 W each, 66 °C (one alone: 1.65 W, 142 °C) | PASS |
 | Fuse ≥ bus current after 25 % derating | 10 A part: 7.5 A against 4.33 A | PASS |
-| Over-voltage trip above the 50 V bus and below the TVS's lowest breakdown | 54 V nominal, 51.6 to 56.4 V; TVS from 56.7 V | PASS |
+| Over-voltage trip above the 50 V bus and below the TVS's lowest breakdown | 54 V nominal, 52.1 to 55.9 V; TVS from 56.7 V | PASS |
 | Bus at the trip instant, 5 A regeneration | 54.2 V nominal with a 9.5 µs filter (v1: 112 V on paper with 9.5 ms and 58 V) | PASS |
 | Bus capacitor's ripple current within its rating (HW-PWR-007) | 2.30 A at a modulation index of 0.61, against 2.87 A at 20 kHz and 50 kHz; the ceramics' share is not counted | PASS |
 | 50 V buck starts before the firmware's 18 V under-voltage limit | starts at 13.3 / 15.1 / 17.0 V, stops at 11.5 / 13.3 / 14.8 V | PASS |
 | 12 V buck load within 1 A, 5 V buck within 2 A | 148 mA and 282 mA | PASS |
 | Current sense covers the 6.6 A trip | ±8.25 A | PASS |
+| Current sense, worst case of the resistors and the shunt: gain within 2 %, zero within 50 mA (limits: ASSUMPTION) | 1.2 % and 30 mA; with 1 % resistors 3.0 % and 306 mA. The 3.3 V reference adds up to 3 % to the gain | PASS |
 | Staging slot and journal fit the external flash | 320 KB + 2 × 4 KB of 1024 KB | PASS |
 
 ### Not covered
