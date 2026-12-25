@@ -32,7 +32,7 @@ SWD header 2x5 1.27 mm,HX PZ1.27-2x5P TP,C41376037,1,PinHeader_2x05_P1.27mm_Vert
 Bus terminal,DB128V-5.08-2P-GN-S,C2915639,1,TerminalBlock_CUI_TB007-508-02,C3816270,hand,D-022
 Motor terminal,DB128V-5.08-3P-GN-S,C2915640,1,TerminalBlock_CUI_TB007-508-03,,hand,D-022
 CAN terminal,XY308-2.54-3P,C557686,1,TerminalBlock_Xinya_XY308-2.54-3P,,hand,D-022
-Encoder header,PH2.54-1X5P-H25,C42431835,1,PinHeader_1x05_P2.54mm_Vertical,,hand,D-022
+Encoder terminal,XY308-2.54-5P,C915914,1,TerminalBlock_Xinya_XY308-2.54-5P,,hand,D-048
 UART header,2.54-1*3PPin,C49257,1,PinHeader_1x03_P2.54mm_Vertical,C42431836,hand,D-022
 LED red,KT-0603R,C2286,1,LED_0603_1608Metric,,,D-021; D-044
 LED yellow-green,KT-0603YG,C2289,1,LED_0603_1608Metric,C2986030,,D-021; D-044

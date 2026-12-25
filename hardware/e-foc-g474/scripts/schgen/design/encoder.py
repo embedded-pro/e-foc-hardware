@@ -9,12 +9,12 @@ def build(project, values):
     sh = Sheet(project, 8, "encoder", "Encoder and Hall input")
     sh.desc = ["A, B, Z or three Halls, 5 V or open collector", "Resettable fuse, ESD clamp, RC filter", "74LVC14 Schmitt buffer to 3.3 V"]
     sh.box(15.24, 20.32, 405.13, 165.1, "Encoder input")
-    j = active(sh, "J801", "PH2.54-1X5P-H25", "Connector_Generic:Conn_01x05", "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
-               30.48, 88.9, "Encoder: 1 GND, 2 +5 V, 3 A, 4 B, 5 Z (v1's order)", value="Encoder", mirror="y")
+    j = active(sh, "J801", "XY308-2.54-5P", "Connector:Screw_Terminal_01x05", "TerminalBlock:TerminalBlock_Xinya_XY308-2.54-5P_1x05_P2.54mm_Horizontal",
+               30.48, 88.9, "Encoder: 1 Z, 2 B, 3 A, 4 +5 V, 5 GND (D-048)", value="Encoder", rot=180)
     j.fpos = (-5.08, -11.43, "left")
-    sh.path("GND", [j["1"], (50.8, 83.82), (50.8, 99.06)])
+    sh.path("GND", [j["5"], (50.8, 83.82), (50.8, 99.06)])
     sh.label("GND", (50.8, 99.06), (0, 1))
-    sh.nets(j, {"2": "ENC_5V", "3": "ENC_A_C", "4": "ENC_B_C", "5": "ENC_Z_C"})
+    sh.nets(j, {"4": "ENC_5V", "3": "ENC_A_C", "2": "ENC_B_C", "1": "ENC_Z_C"})
 
     f = active(sh, "F801", "SMD0603P020TF", "Device:Polyfuse", "Fuse:Fuse_0603_1608Metric", 60.96, 43.18,
                "Encoder supply: holds 200 mA, trips at 500 mA (D-014)", rot=90, value="200 mA")

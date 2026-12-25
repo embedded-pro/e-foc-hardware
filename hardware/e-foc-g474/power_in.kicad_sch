@@ -3557,7 +3557,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 27.94 55.88 180)
+		(at 27.94 53.34 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3567,7 +3568,7 @@
 		(dnp no)
 		(uuid "0c4db0c6-b2a6-525a-a0b1-a1c98025eb6e")
 		(property "Reference" "J101"
-			(at 22.86 60.96 0)
+			(at 22.86 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3578,7 +3579,7 @@
 			)
 		)
 		(property "Value" "18-50 V in"
-			(at 22.86 63.5 0)
+			(at 22.86 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3589,7 +3590,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal"
-			(at 27.94 55.88 0)
+			(at 27.94 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3600,7 +3601,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 27.94 55.88 0)
+			(at 27.94 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3611,7 +3612,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 27.94 55.88 0)
+			(at 27.94 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3621,7 +3622,7 @@
 			)
 		)
 		(property "LCSC" "C2915639"
-			(at 27.94 55.88 0)
+			(at 27.94 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3632,7 +3633,7 @@
 			)
 		)
 		(property "MPN" "DB128V-5.08-2P-GN-S"
-			(at 27.94 55.88 0)
+			(at 27.94 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3642,8 +3643,8 @@
 				)
 			)
 		)
-		(property "Purpose" "Bus input: pin 1 GND, pin 2 +18 V to +50 V (v1's order)"
-			(at 27.94 55.88 0)
+		(property "Purpose" "Bus input: pin 1 +18 V to +50 V, pin 2 GND (maxon's order, D-048)"
+			(at 27.94 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3654,7 +3655,7 @@
 			)
 		)
 		(property "Assembly" "hand"
-			(at 27.94 55.88 0)
+			(at 27.94 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

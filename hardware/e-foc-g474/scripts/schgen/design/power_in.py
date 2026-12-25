@@ -10,15 +10,15 @@ def build(project, values):
     sh.box(15.24, 20.32, 251.46, 129.54, "Bus input: fuse, reverse polarity, clamp, bulk")
     y = 53.34
     j = active(sh, "J101", "DB128V-5.08-2P-GN-S", "Connector:Screw_Terminal_01x02",
-               "TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal", 27.94, y + 2.54,
-               "Bus input: pin 1 GND, pin 2 +18 V to +50 V (v1's order)", rot=180, value="18-50 V in")
+               "TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal", 27.94, y,
+               "Bus input: pin 1 +18 V to +50 V, pin 2 GND (maxon's order, D-048)", rot=180, mirror="x", value="18-50 V in")
     j.fpos = (-5.08, 5.08, "left")
     f = active(sh, "F101", "0458010.DR", "Device:Fuse", "Fuse:Fuse_1206_3216Metric", 48.26, y,
                "Bus fuse, fast, breaks 50 A at 63 V DC (D-010)", rot=90, value="10 A 63 V")
     f.fpos = (-5.08, -5.08, "left")
-    sh.path("VIN", [j["2"], f["1"]])
+    sh.path("VIN", [j["1"], f["1"]])
     sh.label("VIN", (35.56, y), (1, 0))
-    sh.net(j["1"], "GND")
+    sh.net(j["2"], "GND")
 
     q1 = active(sh, "Q101", "KIA35P10AD", "Transistor_FET:Q_PMOS_GDS", "Package_TO_SOT_SMD:TO-252-2", 78.74, y + 2.54,
                 "Reverse polarity, high side: drain to the input, source to VBUS (D-008)", rot=90)
