@@ -137,7 +137,7 @@ RIPPLE_RATING = 4.1 * 0.7   # PA80V220M12X17: 4.1 A at 100 kHz, factor 0.7 from 
 # --- 6 Rails
 I3V3 = {"MCU, 170 MHz from flash, peripherals off, 125 C max (DS12288 Table 21)": 42e-3,
         "MCU peripherals (ASSUMPTION)": 40e-3,
-        "CAN transceiver, dominant into 60 ohm (ASSUMPTION)": 70e-3,
+        "CAN transceiver, dominant into 50 ohm, max, and its I/O supply (SLLSFS8A 5.6)": 60.3e-3,
         "SPI flash": 5e-3,
         "EEPROM, buffers, pull-ups, LEDs (ASSUMPTION)": 25e-3}
 i3v3 = sum(I3V3.values())

@@ -190,7 +190,7 @@
 		)
 		(uuid "e16d7054-304a-5e24-9424-5bf12ab45dfa")
 	)
-	(text "CAN 1 Mbps: SN65HVD230, NUP2105L\nSplit termination on a slide switch\n3.3 V UART with SRV05-4 and series resistors"
+	(text "CAN 1 Mbps: TCAN3413, NUP2105L\nSplit termination on a slide switch\n3.3 V UART with SRV05-4 and series resistors"
 		(exclude_from_sim no)
 		(at 226.06 128.27 0)
 		(effects

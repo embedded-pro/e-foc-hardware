@@ -58,13 +58,18 @@ def build(project, values):
         "Load: 12 pF each and about 4 pF of copper give 10 pF, the crystal's CL.",
         "Start-up: 0.77 mA/V needed, 1.5 mA/V allowed (DS12288 Table 41)."])
 
-    sh.box(292.1, 86.36, 405.13, 147.32, "Debug: SWD, 1.27 mm, 10 pins")
+    sh.box(292.1, 86.36, 405.13, 147.32, "Debug: SWD, 1.27 mm, 10 pins, ESD array (D-043)")
     j = active(sh, "J601", "HX PZ1.27-2x5P TP", "Connector:Conn_ARM_JTAG_SWD_10",
-               "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD", 337.82, 116.84,
+               "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD", 317.5, 116.84,
                "SWD and SWO, Arm Cortex 10-pin (HW-IF-004)", value="SWD")
     j.fpos = (12.7, -13.97, "left")
     sh.nets(j, {"1": "+3V3", "2": "SWDIO", "3": "GND", "4": "SWCLK", "5": "GND", "6": "SWO", "7": None, "8": None, "9": "GND",
                 "10": "NRST"})
+    d = active(sh, "D601", "SRV05-4-P-T7", "Power_Protection:SRV05-4", "Package_TO_SOT_SMD:SOT-23-6", 372.11, 116.84,
+               "SWD ESD clamp (D-043)", value="SRV05-4")
+    d.fpos = (2.54, -16.51, "left")
+    sh.nets(d, {"1": "SWDIO", "3": "SWCLK", "4": "SWO", "6": "NRST", "5": "+3V3", "2": "GND"})
+    C(sh, "C641", "100n_0603_50V_X7R", 391.16, 133.35, "+3V3", "GND", "D601 clamp rail bypass")
 
     sh.box(175.26, 152.4, 287.02, 200.66, "Reset and boot")
     c = C(sh, "C631", "100n_0603_50V_X7R", 200.66, 176.53, "NRST", "GND", "Holds reset against noise; the pull-up is in the MCU")

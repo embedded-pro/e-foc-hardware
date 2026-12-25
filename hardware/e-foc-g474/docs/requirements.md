@@ -46,10 +46,10 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 
 | ID | Requirement | Source | Verify |
 |---|---|---|---|
-| HW-IF-001 | CAN at up to 1 Mbps, with GND in the connector and ESD protection. The split termination shall be switchable, both halves together. | R7, D-013 | R, B |
+| HW-IF-001 | CAN at up to 1 Mbps, with GND in the connector and ESD protection. The bus pins shall survive 24 V. The split termination shall be switchable, both halves together. | R7, D-013, D-042 | R, B |
 | HW-IF-002 | Three switches shall set the CAN node ID offset, read as in the firmware. | `PlatformFactoryImpl.cpp` `ReadBoardIdPins` | R, B |
 | HW-IF-003 | The UART shall have ESD protection and series resistors. | guide §7.4, D-014 | R, B |
-| HW-IF-004 | An SWD connector shall allow programming and debugging, with reset and SWO. | D-002 | R, B |
+| HW-IF-004 | An SWD connector shall allow programming and debugging, with reset and SWO, and with ESD protection. | D-002, D-043 | R, B |
 | HW-IF-005 | An EEPROM of at least 512 bytes on I2C3 shall hold parameters, calibration and faults. | R5, REQ-CMS-004, REQ-PRO-006 | R, B |
 | HW-IF-006 | A serial NOR flash of at least 328 KB shall hold the staged firmware pack and its journal. | R6, REQ-FWU-002, `bootloader.md` Part A | R, S0, B |
 | HW-IF-007 | A 24 MHz crystal shall clock the MCU, within the CAN bit-timing tolerance. | `PinsAndPeripherals.cpp` (`hse_value`), R7 | R, B |
@@ -58,8 +58,8 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 
 | ID | Requirement | Source | Verify |
 |---|---|---|---|
-| HW-MEC-001 | The outline (89.4 × 66.9 mm) and the four M3 holes shall match v1. | D-016 | R |
-| HW-MEC-002 | The power, motor, CAN, encoder and UART connectors keep v1's types and positions. The two MCU headers go. | D-016 | R |
+| HW-MEC-001 | The outline shall be 100 × 85 mm. Four M3 holes shall stand 5 mm from the edges, 90 × 75 mm apart. | D-041 | R |
+| HW-MEC-002 | The power, motor, CAN, encoder and UART connectors keep v1's types, edges and order. The two MCU headers go. | D-016, D-041 | R |
 
 ## Environment
 

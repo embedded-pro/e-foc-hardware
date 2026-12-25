@@ -1,27 +1,26 @@
-"""Sheet 7: CAN and UART with their protection (D-013, D-014, D-023)."""
+"""Sheet 7: CAN and UART with their protection (D-013, D-014, D-023, D-042)."""
 from parts import C, R, active, classes, test_points
 from sch import Sheet
 
 
 def build(project, values):
     sh = Sheet(project, 7, "comms", "CAN and UART")
-    sh.desc = ["CAN 1 Mbps: SN65HVD230, NUP2105L", "Split termination on a slide switch", "3.3 V UART with SRV05-4 and series resistors"]
+    sh.desc = ["CAN 1 Mbps: TCAN3413, NUP2105L", "Split termination on a slide switch", "3.3 V UART with SRV05-4 and series resistors"]
 
     sh.box(15.24, 20.32, 205.74, 129.54, "CAN transceiver and connector")
-    u = active(sh, "U701", "SN65HVD230DR", "Interface_CAN_LIN:SN65HVD230", "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm", 71.12, 63.5,
-               "CAN transceiver, 3.3 V (D-013)")
+    u = active(sh, "U701", "TCAN3413DR", "e-foc-g474:TCAN3413D", "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm", 71.12, 63.5,
+               "CAN transceiver, 3.3 V, 58 V fault-protected bus (D-042)")
     u.fpos = (3.81, -10.16, "left")
     sh.nets(u, {"1": "CAN_TX", "4": "CAN_RX", "3": "+3V3", "2": "GND"})
     c1 = C(sh, "C701", "100n_0603_50V_X7R", 25.4, 50.8, "+3V3", "GND", "U701 supply bypass, at pin 3")
-    c1b = C(sh, "C702", "10u_0603_10V_X5R", 40.64, 50.8, "+3V3", "GND", "U701 supply bulk: 70 mA while dominant")
+    c1b = C(sh, "C702", "10u_0603_10V_X5R", 40.64, 50.8, "+3V3", "GND", "U701 supply bulk: 60 mA while dominant")
     sh.rail("+3V3", 43.18, [c1["1"], c1b["1"]], tap=(25.4, (0, -1)))
     sh.rail("GND", 58.42, [c1["2"], c1b["2"]], tap=(25.4, (0, 1)))
-    c2 = C(sh, "C703", "100n_0603_50V_X7R", 34.29, 87.63, "CAN_VREF", "GND", "Vref bypass, as in v1")
-    sh.path("CAN_VREF", [u["5"], (34.29, 66.04), c2["1"]])
-    sh.label("CAN_VREF", (36.83, 66.04), (1, 0))
-    r1 = R(sh, "R701", "0", 55.88, 87.63, "CAN_RS", "GND", "Slope control: 0 ohm is full speed; 10k limits the edges to 15 V/us")
-    sh.path("CAN_RS", [u["8"], (55.88, 68.58), r1["1"]])
-    sh.label("CAN_RS", (55.88, 76.2), (1, 0))
+    c2 = C(sh, "C703", "100n_0603_50V_X7R", 34.29, 87.63, "+3V3", "GND", "U701 I/O supply bypass, at pin 5")
+    sh.path("+3V3", [u["5"], (34.29, 66.04), c2["1"]])
+    sh.label("+3V3", (34.29, 66.04), (0, -1))
+    sh.path("GND", [u["8"], (55.88, 68.58), (55.88, 76.2)])
+    sh.label("GND", (55.88, 76.2), (0, 1))
     d = active(sh, "D701", "NUP2105LT1G", "Power_Protection:NUP2105L", "Package_TO_SOT_SMD:SOT-23", 119.38, 83.82,
                "CAN ESD and surge clamp, 24 V (D-013)")
     d.fpos = (7.62, -1.27, "left")
@@ -39,7 +38,8 @@ def build(project, values):
     sh.path("GND", [j["2"], (175.26, 66.04), (175.26, 81.28)])
     sh.label("GND", (175.26, 81.28), (0, 1))
     sh.note(20.32, 110.49, [
-        "D701 stands at the connector: CANH and CANL pass its pads before U701. It clamps ESD. It does not protect U701 (-4 V to 16 V) from a 24 V miswire.",
+        "D701 stands at the connector: CANH and CANL pass its pads before U701. It clamps ESD. U701's bus pins take 58 V, so a 24 V miswire",
+        "does not destroy it. With SW701 on, it burns the termination.",
         "J701 carries GND: the nodes' grounds must meet in the cable, or the bus leaves the transceiver's common-mode range."])
 
     sh.box(210.82, 20.32, 405.13, 129.54, "Switchable split termination (HW-IF-001)")
@@ -96,6 +96,6 @@ def build(project, values):
     sh.box(15.24, 233.68, 205.74, 276.86, "Test points")
     test_points(sh, 27.94, 261.62, 701, ["CAN_TX", "CAN_RX", "CANH", "CANL", "UART_TX", "UART_RX", "GND"], pitch=22.86)
     classes(sh, 220.98, 142.24, 8, {
-        "SIGNAL": ["CANH", "CANL", "TERM_H", "TERM_L", "TERM_MID", "CAN_TX", "CAN_RX", "CAN_VREF", "CAN_RS", "UART_TX", "UART_RX",
+        "SIGNAL": ["CANH", "CANL", "TERM_H", "TERM_L", "TERM_MID", "CAN_TX", "CAN_RX", "UART_TX", "UART_RX",
                    "UART_TX_C", "UART_RX_C"]})
     return sh

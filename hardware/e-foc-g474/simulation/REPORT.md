@@ -8,8 +8,8 @@ with the schematic's values. Nothing here is measured: bring-up comes in Phase 4
 **Meaning of 5 A.** R2 is read as 5 A of phase current *amplitude* (or DC at standstill). The sense range is ±8.25 A and the firmware trips at 6.6 A, so 5 A RMS (7.07 A peak) could never run.
 
 - DC bus current at full modulation: 4.33 A.
-- 3V3 load 182 mA; 5 V load 295 mA (100 mA of it for the encoder); 12 V load 154 mA; 46 mA from a 50 V bus.
-- LDO loss 0.31 W.
+- 3V3 load 172 mA; 5 V load 286 mA (100 mA of it for the encoder); 12 V load 149 mA; 45 mA from a 50 V bus.
+- LDO loss 0.29 W.
 - Shunt loss at 5 A: 0.50 W in a 2 W part.
 
 ### Half-bridge FETs at 50 V and 5 A, worst package, 40 °C ambient
@@ -39,7 +39,7 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 | Bus at the trip instant, 5 A regeneration | 54.2 V nominal with a 9.5 µs filter (v1: 112 V on paper with 9.5 ms and 58 V) | PASS |
 | Bus capacitor's ripple current within its rating (HW-PWR-007) | 2.30 A at a modulation index of 0.61, against 2.87 A at 20 kHz and 50 kHz; the ceramics' share is not counted | PASS |
 | 50 V buck starts before the firmware's 18 V under-voltage limit | starts at 13.3 / 15.1 / 17.0 V, stops at 11.5 / 13.3 / 14.8 V | PASS |
-| 12 V buck load within 1 A, 5 V buck within 2 A | 154 mA and 295 mA | PASS |
+| 12 V buck load within 1 A, 5 V buck within 2 A | 149 mA and 286 mA | PASS |
 | U204's load within its 25 mA, and its input above 3.35 V (SBVS032F) | 13.4 mA; at least 4.62 V behind R221 | PASS |
 | VDDA at most 0.3 V above +3V3, for the MCU's 3.3 V-only pins (DS12288 Table 17) | 134 mV | PASS |
 | Current sense covers the 6.6 A trip | ±8.25 A | PASS |

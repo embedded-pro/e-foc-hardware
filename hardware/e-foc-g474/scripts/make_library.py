@@ -8,6 +8,7 @@ Sources:
     DRV8300D     TI SLVSFG5D Table 6-2, PW package (TSSOP-20). The footprint is KiCad's.
     LMR38010     TI SNVSC73B Table 6-1, DDA package (HSOIC-8, thermal pad = pin 9). The footprint is KiCad's,
                  with its thermal vias at 0.3/0.7 mm: 0.2/0.5 mm leaves 0.15 mm of ring, and JLCPCB wants 0.18 mm.
+    TCAN3413     TI SLLSFS8A Table 4-1, D package (SOIC-8). The footprint is KiCad's.
     TSDSON-8FL   Pad positions from the EasyEDA land for C534680. The pads cover every lead in Infineon's outline
                  drawing (BSZ084N08NS5 data sheet Rev. 2.2, figure 1), nominal size, gate at the right corner.
                  ASSUMPTION: Infineon's own land drawing could not be downloaded; check the land against it.
@@ -52,6 +53,17 @@ LMR38010 = dict(
           ("1", "GND", "power_in", -2.54, -15.24, 90), ("9", "EP", "power_in", 2.54, -15.24, 90)],
     hide_names=False,
 )
+TCAN3413 = dict(
+    name="TCAN3413D", ref="U", footprint="Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    datasheet="https://www.ti.com/lit/ds/symlink/tcan3413.pdf",
+    description="CAN FD transceiver, 3.3 V, 58 V bus fault protection, SOIC-8 (pins: TI SLLSFS8A Table 4-1)",
+    body=(-7.62, -7.62, 7.62, 5.08),
+    pins=[("1", "TXD", "input", -10.16, 2.54, 0), ("4", "RXD", "output", -10.16, 0.0, 0),
+          ("5", "VIO", "power_in", -10.16, -2.54, 0), ("8", "STB", "input", -10.16, -5.08, 0),
+          ("3", "VCC", "power_in", 0.0, 7.62, 270), ("2", "GND", "power_in", 0.0, -10.16, 90),
+          ("7", "CANH", "bidirectional", 10.16, 0.0, 180), ("6", "CANL", "bidirectional", 10.16, -2.54, 180)],
+    hide_names=False,
+)
 
 
 def q(s):
@@ -88,7 +100,8 @@ def symbol(d):
 
 def symbol_library():
     return ("(kicad_symbol_lib\n\t(version 20251024)\n\t(generator \"e_foc_g474_make_library\")\n"
-            "\t(generator_version \"10.0\")\n" + symbol(DRV8300D) + "\n" + symbol(LMR38010) + "\n)\n")
+            "\t(generator_version \"10.0\")\n" + symbol(DRV8300D) + "\n" + symbol(LMR38010) + "\n"
+            + symbol(TCAN3413) + "\n)\n")
 
 
 def pad(number, x, y, w, h):

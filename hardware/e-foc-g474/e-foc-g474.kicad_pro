@@ -223,12 +223,6 @@
       "/7 CAN and UART/CANL": [
         "SIGNAL"
       ],
-      "/7 CAN and UART/CAN_RS": [
-        "SIGNAL"
-      ],
-      "/7 CAN and UART/CAN_VREF": [
-        "SIGNAL"
-      ],
       "/7 CAN and UART/TERM_H": [
         "SIGNAL"
       ],

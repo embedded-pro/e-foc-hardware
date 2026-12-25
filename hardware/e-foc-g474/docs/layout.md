@@ -4,7 +4,8 @@ The board file is the source for positions. This page gives the reasons, the own
 
 ## Floorplan
 
-- Outline, holes and connectors are v1's (D-016). The two controller headers of v1 are gone.
+- The outline is larger than v1's (D-041). The connectors keep v1's edges and order. The two controller headers of v1 are gone.
+- CAN runs in line from J701 through D701 to U701. D601 stands between J601 and the MCU (D-043).
 - Power runs along the left and the bottom edge. The amplifiers are at the top. The MCU, the logic and CAN are on the right.
 - The legs are stacked in the order of the motor terminal, C to A. Leg B is mirrored, so SHUNT_COM and VBUS each join two legs.
 - PHx leaves each leg to the left, straight to its terminal, on the top layer.
@@ -40,5 +41,5 @@ All other cuts in the bottom ground need a reason.
 |---|---|
 | FET land | Covers every lead of Infineon's outline drawing. Infineon's land drawing could not be downloaded. |
 | Motor current in the ground plane | R407's ground end is at the top left, the input's at the bottom left. The current stays left of the amplifiers. Check it on the routed board. |
-| References | Provisional. Some are under a chip or far from their part; `scripts/silk.py check` lists those with no clear spot. Place them after routing. |
+| References | Provisional. Some are under a chip or far from their part. Place them after routing. |
 | Fiducials | None on the board: order edge rails with fiducials, or add three. |
