@@ -4,9 +4,9 @@ The board file is the source for positions. This page gives the reasons, the own
 
 ## Floorplan
 
-- The outline is larger than v1's (D-041). The connectors keep v1's edges and order. The two controller headers of v1 are gone.
+- The outline is larger than v1's (D-041). The connectors follow maxon's ESCON 50/5 (D-046). The two controller headers of v1 are gone.
 - CAN runs in line from J701 through D701 to U701. D601 stands between J601 and the MCU (D-043).
-- Power runs along the left and the bottom edge. The amplifiers are at the top. The MCU, the logic and CAN are on the right.
+- Power runs along the left and the bottom edge. The amplifiers are at the top. The MCU and the logic are on the right.
 - The legs are stacked in the order of the motor terminal, C to A. Leg B is mirrored, so SHUNT_COM and VBUS each join two legs.
 - PHx leaves each leg to the left, straight to its terminal, on the top layer.
 - U301 is turned so its outputs face the legs in the same order. The MCU is turned so its PWM pins face U301.
@@ -28,6 +28,8 @@ The board file is the source for positions. This page gives the reasons, the own
 | ISx_P, ISx_N, IST_P, IST_N | Pairs from the net ties under the shunts. No other current in them. |
 | BUCK12_SW, BUCK5_SW | Small top-layer areas, away from the amplifiers. |
 | HSE_IN, HSE_XTAL | Short, ground below, nothing across. |
+| CANH, CANL | A pair from J701 through D701 to U701, top layer. |
+| CAN_TX, CAN_RX, ENC_A, ENC_B, ENC_Z | Top layer, in the free lane between the amplifiers and the top edge. |
 
 All other cuts in the bottom ground need a reason.
 

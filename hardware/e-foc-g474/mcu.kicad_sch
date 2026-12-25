@@ -4079,7 +4079,7 @@
 		)
 		(uuid "21ef04c8-dee5-5291-a981-ae3ab429fbe7")
 	)
-	(text "Pins: the firmware's own (pin-data/pinmap.csv; scripts/check_pinmap.py checks it against the firmware).\nPA0, PA1, PA3, PB0, PB10 and PC1 are 3.3 V-only pins (TT_a, DS12288). No 5 V signal reaches them.\nUnused pins are open: the firmware sets them to analog.\nPB4 has a pull-up in reset (NJTRST): LED_WARNING may glow until the firmware starts."
+	(text "Pins: the firmware's own (pin-data/pinmap.csv; scripts/check_pinmap.py checks it against the firmware).\nPA0, PA1, PA3, PB0, PB10 and PC1 are 3.3 V-only pins (TT_a, DS12288). No 5 V signal reaches them.\nUnused pins are open: the firmware sets them to analog.\nPB4 has a pull-up in reset (NJTRST). It only feeds a test pad: the board has no warning LED (D-044)."
 		(exclude_from_sim no)
 		(at 20.32 182.88 0)
 		(effects
@@ -10045,7 +10045,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -10127,6 +10127,17 @@
 			)
 		)
 		(property "Purpose" "SWD and SWO, Arm Cortex 10-pin (HW-IF-004)"
+			(at 317.5 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
 			(at 317.5 116.84 0)
 			(hide yes)
 			(show_name no)

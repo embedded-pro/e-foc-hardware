@@ -388,13 +388,7 @@
       "LED1_A": [
         "SIGNAL"
       ],
-      "LED2_A": [
-        "SIGNAL"
-      ],
       "LED3_A": [
-        "SIGNAL"
-      ],
-      "LED4_A": [
         "SIGNAL"
       ],
       "LED_FAILURE": [

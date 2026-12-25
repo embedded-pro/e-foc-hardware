@@ -57,7 +57,7 @@
 		)
 		(uuid "51cf34ed-7ebc-5670-bb86-42ee4949f5ed")
 	)
-	(text "1 MB SPI flash for the firmware staging slot\n512-byte I2C EEPROM for parameters\nNode ID switch, four LEDs, M3 holes"
+	(text "1 MB SPI flash for the firmware staging slot\n512-byte I2C EEPROM for parameters\nNode ID switch, two LEDs, M3 holes"
 		(exclude_from_sim no)
 		(at 33.02 184.15 0)
 		(effects

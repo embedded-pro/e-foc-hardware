@@ -3561,7 +3561,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -3643,6 +3643,17 @@
 			)
 		)
 		(property "Purpose" "Bus input: pin 1 GND, pin 2 +18 V to +50 V (v1's order)"
+			(at 27.94 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
 			(at 27.94 55.88 0)
 			(hide yes)
 			(show_name no)

@@ -59,7 +59,13 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 | ID | Requirement | Source | Verify |
 |---|---|---|---|
 | HW-MEC-001 | The outline shall be 100 × 85 mm. Four M3 holes shall stand 5 mm from the edges, 90 × 75 mm apart. | D-041 | R |
-| HW-MEC-002 | The power, motor, CAN, encoder and UART connectors keep v1's types, edges and order. The two MCU headers go. | D-016, D-041 | R |
+| HW-MEC-002 | The supply, motor, encoder and CAN connectors shall stand on one edge in this order, with their openings outwards. The LEDs, UART and node ID switch shall stand on the next edge. | D-046 | R |
+
+## Indicators
+
+| ID | Requirement | Source | Verify |
+|---|---|---|---|
+| HW-UI-001 | A green LED shall show operation and a red LED failure. | D-044 | R, B |
 
 ## Environment
 
@@ -74,3 +80,4 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 | HW-MFG-001 | Two copper layers, 1.6 mm, 1 oz, made and assembled at JLCPCB. IPC Class 2, parts on the top side only. | R8, D-019 | R |
 | HW-MFG-002 | Resistors and capacitors shall be 0603, except where voltage, capacitance or power needs a larger part. | owner's request, D-019 | R |
 | HW-MFG-003 | Every supply, ground, reset, debug and protection signal shall have a test point. | kit's `hardware-project` skill | R |
+| HW-MFG-004 | The connectors and the node ID switch shall be hand-soldered, after assembly. | D-045 | R |

@@ -6556,7 +6556,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -6638,6 +6638,17 @@
 			)
 		)
 		(property "Purpose" "UART: 1 GND, 2 RX (into the board), 3 TX (out of the board), v1's order"
+			(at 185.42 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
 			(at 185.42 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -8307,10 +8318,11 @@
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x03")
 		(at 185.42 66.04 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -8391,7 +8403,18 @@
 				)
 			)
 		)
-		(property "Purpose" "CAN: 1 CANH, 2 GND, 3 CANL (v1's order)"
+		(property "Purpose" "CAN: 1 CANL, 2 GND, 3 CANH (D-046)"
+			(at 185.42 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
 			(at 185.42 66.04 0)
 			(hide yes)
 			(show_name no)

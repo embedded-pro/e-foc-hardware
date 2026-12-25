@@ -13,6 +13,7 @@ The pins are the NUCLEO-G474RE's: `pin-data/pinmap.csv`. The rest differs from v
 | Current-sense filter | 106 kHz | 482 kHz on the phases (D-028) | none; a later sample or a higher duty limit becomes possible |
 | 50 kHz PWM | not reached | the third phase holds 5.25 µs after the trigger (firmware `sensing-chain.md` §1): duty ≤ 47 % at 50 kHz unless two ADCs sample in parallel | keep 20 kHz |
 | UCPD pull-downs | the Nucleo's | PB4 and PB6 are free of USB-C: set `PWR_CR3.UCPD1_DBDIS` | an extra 5.1 kΩ load on LED_WARNING and ENC_A |
+| Status LEDs | green, amber, red | green and red; the amber signal is on TP908 (D-044) | Idle (no calibration), Calibrating and Ready look the same: a green heartbeat |
 | External flash | none | 1 MB on SPI1: CS PA4, SCK PA5, MISO PA6, MOSI PA7 | no staged updates |
 
 **Image size.** Commit `05d67d1`, preset NUCLEO-G474RE, RelWithDebInfo, GCC 13.2.1: `e_foc.sync_foc_sensored.main` is

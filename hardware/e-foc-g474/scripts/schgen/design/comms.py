@@ -26,11 +26,11 @@ def build(project, values):
     d.fpos = (7.62, -1.27, "left")
     sh.net(d["3"], "GND")
     j = active(sh, "J701", "XY308-2.54-3P", "Connector:Screw_Terminal_01x03",
-               "TerminalBlock:TerminalBlock_Xinya_XY308-2.54-3P_1x03_P2.54mm_Horizontal", 185.42, 66.04, "CAN: 1 CANH, 2 GND, 3 CANL (v1's order)",
-               value="CAN")
+               "TerminalBlock:TerminalBlock_Xinya_XY308-2.54-3P_1x03_P2.54mm_Horizontal", 185.42, 66.04, "CAN: 1 CANL, 2 GND, 3 CANH (D-046)",
+               value="CAN", mirror="x")
     j.fpos = (-1.27, -8.89, "left")
-    sh.path("CANH", [u["7"], j["1"]])
-    sh.path("CANL", [u["6"], (149.86, 66.04), (149.86, 68.58), j["3"]])
+    sh.path("CANH", [u["7"], j["3"]])
+    sh.path("CANL", [u["6"], (149.86, 66.04), (149.86, 68.58), j["1"]])
     sh.path("CANH", [d["1"], (116.84, 63.5)])
     sh.path("CANL", [d["2"], (121.92, 66.04)])
     sh.label("CANH", (88.9, 63.5), (1, 0))

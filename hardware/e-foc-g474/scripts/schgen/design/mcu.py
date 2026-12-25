@@ -27,7 +27,7 @@ def build(project, values):
         "Pins: the firmware's own (pin-data/pinmap.csv; scripts/check_pinmap.py checks it against the firmware).",
         "PA0, PA1, PA3, PB0, PB10 and PC1 are 3.3 V-only pins (TT_a, DS12288). No 5 V signal reaches them.",
         "Unused pins are open: the firmware sets them to analog.",
-        "PB4 has a pull-up in reset (NJTRST): LED_WARNING may glow until the firmware starts."])
+        "PB4 has a pull-up in reset (NJTRST). It only feeds a test pad: the board has no warning LED (D-044)."])
 
     sh.box(175.26, 20.32, 405.13, 81.28, "Supply bypass (AN5093): one 100 nF at each VDD pin")
     v = [C(sh, f"C{601 + i}", "100n_0603_50V_X7R", 187.96 + 17.78 * i, 50.8, "+3V3", "GND", f"VDD bypass at pin {pin}")

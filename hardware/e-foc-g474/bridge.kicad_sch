@@ -4973,7 +4973,7 @@
 			)
 		)
 	)
-	(global_label "PH_C"
+	(global_label "PH_A"
 		(shape bidirectional)
 		(at 165.1 180.34 180)
 		(fields_autoplaced yes)
@@ -5180,7 +5180,7 @@
 			)
 		)
 	)
-	(global_label "PH_A"
+	(global_label "PH_C"
 		(shape bidirectional)
 		(at 165.1 175.26 180)
 		(fields_autoplaced yes)
@@ -11066,7 +11066,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -11147,7 +11147,18 @@
 				)
 			)
 		)
-		(property "Purpose" "Motor phases A, B, C"
+		(property "Purpose" "Motor phases; A is next to the supply terminal (D-046)"
+			(at 172.72 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
 			(at 172.72 177.8 0)
 			(hide yes)
 			(show_name no)

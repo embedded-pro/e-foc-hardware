@@ -93,9 +93,9 @@ def build(project, values):
     sh.box(124.46, 152.4, 203.2, 213.36, "Motor")
     j = active(sh, "J401", "DB128V-5.08-3P-GN-S", "Connector:Screw_Terminal_01x03",
                "TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-03_1x03_P5.08mm_Horizontal", 172.72, 177.8,
-               "Motor phases A, B, C", value="Motor")
+               "Motor phases; A is next to the supply terminal (D-046)", value="Motor")
     j.fpos = (-1.27, -8.89, "left")
-    sh.nets(j, {"1": "PH_A", "2": "PH_B", "3": "PH_C"})
+    sh.nets(j, {"1": "PH_C", "2": "PH_B", "3": "PH_A"})
 
     sh.box(12.7, 218.44, 251.46, 284.48, "Notes and test points")
     sh.note(17.78, 226.06, [
