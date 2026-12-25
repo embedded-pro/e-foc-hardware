@@ -17,7 +17,7 @@ The board file is the source for positions. This page gives the reasons, the own
 
 ## Owner's work
 
-1. The placement is accepted (`docs/plan.md`). The anchors are locked; the other parts are not.
+1. Place the unlocked parts (`docs/plan.md`). The anchors are locked.
 2. Run `simulation/loop.py` and `simulation/sizing.py --write` after a move in the power stage. S5 fails above its limit.
 3. Route these nets:
 
