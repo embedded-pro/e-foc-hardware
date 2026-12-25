@@ -11,12 +11,13 @@ The board file is the source for positions. This page gives the reasons, the own
 - PHx leaves each leg to the left, through its link to the terminal, on the top layer. The optional choke stands below the link, on the bottom (D-047).
 - U301 is turned so its outputs face the legs in the same order. The MCU is turned so its PWM pins face U301.
 - All terminals are on the left edge (D-050). The parts of each one stand next to it, clamps first.
+- The LEDs are on the short edge, at its terminal end, as on maxon's ESCON 50/5 (rel9042, Fig. 3-21).
 - R407 is at the top of the bridge, next to its amplifier.
 - Support parts sit at the pin they serve. No other part is in the bridge or under the bars. Test points and the optional chokes are on the bottom (D-037, D-047).
 
 ## Owner's work
 
-1. Review the placement. The anchors are locked; the other parts are not.
+1. The placement is accepted (`docs/plan.md`). The anchors are locked; the other parts are not.
 2. Run `simulation/loop.py` and `simulation/sizing.py --write` after a move in the power stage. S5 fails above its limit.
 3. Route these nets:
 
