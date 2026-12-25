@@ -88,13 +88,13 @@
 		(tags "capacitor")
 		(property "Reference" "C611"
 			(hide no)
-			(at -4.262 4.55 0)
+			(at -2.81 2.4304 90)
 			(layer "F.SilkS")
 			(uuid "6c90237b-80d6-5bae-b9c6-b57b965f645b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -302,13 +302,13 @@
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q103"
 			(hide no)
-			(at -1.602 3.782 90)
+			(at 3.4496 0.4484 0)
 			(layer "F.SilkS")
 			(uuid "a8343423-162d-570f-bee8-943984803fb6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -751,13 +751,13 @@
 		(tags "resistor")
 		(property "Reference" "R723"
 			(hide no)
-			(at 4.5 -3.964 90)
+			(at 2.01 1.1888 90)
 			(layer "F.SilkS")
 			(uuid "4af6678e-0b89-52f1-9122-b98c16eb80c1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -965,13 +965,13 @@
 		(tags "capacitor")
 		(property "Reference" "C801"
 			(hide no)
-			(at 2.68 -0.962 0)
+			(at 2.19 -0.3196 0)
 			(layer "F.SilkS")
 			(uuid "c05c3b45-4427-51e0-91e8-b2676610cf6e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -1180,13 +1180,13 @@
 		(tags "capacitor")
 		(property "Reference" "C423"
 			(hide no)
-			(at 3.338 -0.0265 0)
+			(at 2.9804 0.0588 0)
 			(layer "F.SilkS")
 			(uuid "8b7c1b8c-b828-517d-86b7-980550bdc83f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -1394,13 +1394,13 @@
 		(tags "resistor")
 		(property "Reference" "R543"
 			(hide no)
-			(at 3.9235 -5.764 0)
+			(at -3.0388 -1.6588 90)
 			(layer "F.SilkS")
 			(uuid "f8d3b828-1836-575e-a89d-a8419af329ed")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -1608,13 +1608,13 @@
 		(tags "capacitor")
 		(property "Reference" "C501"
 			(hide no)
-			(at -0.7 -4.388 90)
+			(at 0.8196 -4.24 0)
 			(layer "F.SilkS")
 			(uuid "690b49f9-c3ba-5287-acd3-8625fc07e7a9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -1822,13 +1822,13 @@
 		(tags "resistor")
 		(property "Reference" "R103"
 			(hide no)
-			(at 2.3 0.764 0)
+			(at 2.21 0.2112 0)
 			(layer "F.SilkS")
 			(uuid "5ca05f5a-7333-5784-8e6c-c8caa3e77969")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -2037,13 +2037,13 @@
 		(tags "resistor")
 		(property "Reference" "R424"
 			(hide no)
-			(at 0.0625 -3.1735 0)
+			(at 0.02 -1.2588 0)
 			(layer "F.SilkS")
 			(uuid "c293282b-1cef-5e91-a5fc-be22ff3f55f6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -2251,13 +2251,13 @@
 		(tags "capacitor")
 		(property "Reference" "C911"
 			(hide no)
-			(at 3.5 6.588 90)
+			(at -4.41 0.0304 90)
 			(layer "F.SilkS")
 			(uuid "19b13151-f114-5195-aa7b-476221ccd391")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -2465,13 +2465,13 @@
 		(tags "capacitor")
 		(property "Reference" "C543"
 			(hide no)
-			(at 6.338 1.6265 90)
+			(at 5.7804 1.5412 90)
 			(layer "F.SilkS")
 			(uuid "3cd4f16a-7402-5e04-bd26-9de0c2d2f453")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -2679,13 +2679,13 @@
 		(tags "capacitor")
 		(property "Reference" "C603"
 			(hide no)
-			(at 5.062 5.25 0)
+			(at 3.0196 0.56 0)
 			(layer "F.SilkS")
 			(uuid "8bce8ea1-1cfd-5957-bf1e-059185a7078a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -2893,13 +2893,13 @@
 		(tags "resistor")
 		(property "Reference" "R903"
 			(hide no)
-			(at -5.486 4.35 0)
+			(at 0.99 -2.1888 90)
 			(layer "F.SilkS")
 			(uuid "0492bafc-7875-5469-a48c-1481c7f32b14")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -3108,13 +3108,13 @@
 		(tags "TSDSON-8 FL MOSFET")
 		(property "Reference" "Q422"
 			(hide no)
-			(at -0.0085 -4.082 0)
+			(at 0.0672 -3.7196 0)
 			(layer "F.SilkS")
 			(uuid "c39a8907-f833-580a-924b-a1321e9369ac")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -3467,13 +3467,13 @@
 		(tags "capacitor")
 		(property "Reference" "C551"
 			(hide no)
-			(at 7.338 0.55 0)
+			(at -3.0196 0.84 0)
 			(layer "F.SilkS")
 			(uuid "ad4a19be-a77b-5e38-9117-8a25a3cc50c9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -3682,13 +3682,13 @@
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D801"
 			(hide no)
-			(at -0.07 3.666 90)
+			(at 3.4688 1.39 0)
 			(layer "F.SilkS")
 			(uuid "dfd4b3e3-06cc-5636-881a-c03988ebbd37")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -4144,13 +4144,13 @@
 		(tags "resistor")
 		(property "Reference" "R701"
 			(hide no)
-			(at 4.1 1.636 0)
+			(at -3.8388 -1.64 90)
 			(layer "F.SilkS")
 			(uuid "f60788bc-1c92-5cb6-af35-a45f23f29113")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -4359,13 +4359,13 @@
 		(tags "mountinghole M3 DIN965")
 		(property "Reference" "H903"
 			(hide no)
-			(at 0.092 3.73 0)
+			(at 0.0496 3.64 0)
 			(layer "F.SilkS")
 			(uuid "1e4fe290-4c15-5305-b61f-87ea5c461b09")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -4545,13 +4545,13 @@
 		(tags "capacitor")
 		(property "Reference" "C302"
 			(hide no)
-			(at -0.7 -4.988 0)
+			(at -0.01 -4.6304 0)
 			(layer "F.SilkS")
 			(uuid "6ef93b11-974e-560e-9821-8c69cc6d34dc")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -4759,13 +4759,13 @@
 		(tags "capacitor")
 		(property "Reference" "C601"
 			(hide no)
-			(at 3.5 5.012 0)
+			(at 5.59 4.5696 0)
 			(layer "F.SilkS")
 			(uuid "7f0c1031-082b-5d79-a49d-8306a346a25f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -4974,13 +4974,13 @@
 		(tags "wirewound power shielded")
 		(property "Reference" "L201"
 			(hide no)
-			(at -0.37 -1.9885 90)
+			(at 0.0452 -1.96 0)
 			(layer "F.SilkS")
 			(uuid "1fb5acfb-ebb4-58b3-9b2c-4f2f9e934e6e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -5339,13 +5339,13 @@
 		(tags "resistor")
 		(property "Reference" "R521"
 			(hide no)
-			(at -5.3 -0.964 0)
+			(at -5.0388 -2.64 90)
 			(layer "F.SilkS")
 			(uuid "651379c6-e68e-587c-a6bb-001f5c1ea57f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -5553,13 +5553,13 @@
 		(tags "SOD-323")
 		(property "Reference" "D313"
 			(hide no)
-			(at 6.566 -3.37 0)
+			(at -5.2812 0.54 0)
 			(layer "F.SilkS")
 			(uuid "fbc9f04a-1eae-5f08-a69e-281fe17c268c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -5888,13 +5888,13 @@
 		(tags "fuse")
 		(property "Reference" "F101"
 			(hide no)
-			(at -0.0425 -1.75 0)
+			(at 0.096 -1.64 0)
 			(layer "F.SilkS")
 			(uuid "e6f56c0c-7bbb-5f8d-91a8-d1f8b75cfd6f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -6102,13 +6102,13 @@
 		(tags "resistor")
 		(property "Reference" "R523"
 			(hide no)
-			(at -5.7 -3.436 0)
+			(at 5.4388 -3.96 90)
 			(layer "F.SilkS")
 			(uuid "f33ff032-2e5b-5ece-bef8-fe571a6a964d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -6317,13 +6317,13 @@
 		(tags "resistor")
 		(property "Reference" "R453"
 			(hide no)
-			(at -3.314 0.0265 0)
+			(at -2.9612 -0.0588 0)
 			(layer "F.SilkS")
 			(uuid "a7a9df0d-f983-5c10-a7b9-b9faaf03d521")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -6531,13 +6531,13 @@
 		(tags "resistor")
 		(property "Reference" "R922"
 			(hide no)
-			(at 6.314 -3.75 90)
+			(at 1.99 -0.6112 0)
 			(layer "F.SilkS")
 			(uuid "3303da53-ad10-5e8a-a1eb-7a01b30b353f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -6746,13 +6746,13 @@
 		(tags "resistor")
 		(property "Reference" "R412"
 			(hide no)
-			(at 3.314 -0.0265 0)
+			(at 2.9612 0.0588 0)
 			(layer "F.SilkS")
 			(uuid "6d0420b1-c0ab-5612-ad21-cc632731b769")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -6960,13 +6960,13 @@
 		(tags "resistor")
 		(property "Reference" "R501"
 			(hide no)
-			(at -2.7 5.364 0)
+			(at -1.99 0.0112 0)
 			(layer "F.SilkS")
 			(uuid "e3c78128-710f-516d-9cf1-112743522aeb")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -7174,13 +7174,13 @@
 		(tags "resistor")
 		(property "Reference" "R901"
 			(hide no)
-			(at -7.286 2.95 0)
+			(at -0.81 -2.9888 90)
 			(layer "F.SilkS")
 			(uuid "ff76f533-7bd3-544e-8ba8-2a4708fdb356")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -7389,13 +7389,13 @@
 		(tags "resistor")
 		(property "Reference" "R432"
 			(hide no)
-			(at 3.314 -0.0265 0)
+			(at 2.9612 0.0588 0)
 			(layer "F.SilkS")
 			(uuid "b75d123c-ca8d-5152-a54c-a7017f77f5cc")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -7604,13 +7604,13 @@
 		(tags "capacitor")
 		(property "Reference" "C412"
 			(hide no)
-			(at -2.0765 -1.588 0)
+			(at 0.0088 -2.2304 0)
 			(layer "F.SilkS")
 			(uuid "33390f50-0965-5692-bc85-b70450fe3420")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -7818,13 +7818,13 @@
 		(tags "resistor")
 		(property "Reference" "R302"
 			(hide no)
-			(at -7.314 -4.85 90)
+			(at -2.7612 -1.96 90)
 			(layer "F.SilkS")
 			(uuid "fc23743b-b4c1-5997-947c-3c4514bd446e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -8032,13 +8032,13 @@
 		(tags "resistor")
 		(property "Reference" "R205"
 			(hide no)
-			(at -3.9 -1.036 90)
+			(at -4.01 1.6112 90)
 			(layer "F.SilkS")
 			(uuid "2be15430-39ff-5a52-992e-b8b338d0fc19")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -8246,13 +8246,13 @@
 		(tags "resistor")
 		(property "Reference" "R821"
 			(hide no)
-			(at -3.7 2.564 90)
+			(at -0.0388 1.24 0)
 			(layer "F.SilkS")
 			(uuid "2d95108d-a6b3-5576-9f25-43c2b740f4fd")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -8460,13 +8460,13 @@
 		(tags "SOD-323")
 		(property "Reference" "D312"
 			(hide no)
-			(at 3.82 2.816 0)
+			(at 0.0812 -1.66 90)
 			(layer "F.SilkS")
 			(uuid "caaaad52-89ab-5b63-90ed-8ab851af0ce1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -8794,13 +8794,13 @@
 		(tags "resistor")
 		(property "Reference" "R221"
 			(hide no)
-			(at 4.114 4.45 90)
+			(at 2.39 4.3888 0)
 			(layer "F.SilkS")
 			(uuid "0a92f7c2-3cf3-52ea-bd21-7c92e3d87f92")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -9009,13 +9009,13 @@
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J702"
 			(hide no)
-			(at 0.01 -3.3875 0)
+			(at -2.08 2.474 0)
 			(layer "F.SilkS")
 			(uuid "969985f4-6e9d-5af3-a29a-373202284472")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -9328,13 +9328,13 @@
 		(tags "capacitor")
 		(property "Reference" "C703"
 			(hide no)
-			(at 0.062 1.55 90)
+			(at 2.01 1.0304 0)
 			(layer "F.SilkS")
 			(uuid "f96f1802-befc-5ad5-bfbf-0b8c7ec54376")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -9542,13 +9542,13 @@
 		(tags "capacitor")
 		(property "Reference" "C312"
 			(hide no)
-			(at 2.7 -2.588 0)
+			(at -0.61 -2.2304 0)
 			(layer "F.SilkS")
 			(uuid "18721c61-0785-5e49-82d3-b9501b161604")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -9756,13 +9756,13 @@
 		(tags "capacitor")
 		(property "Reference" "C214"
 			(hide no)
-			(at 5.6765 6.5885 90)
+			(at -1.2088 3.3508 90)
 			(layer "F.SilkS")
 			(uuid "8f70b929-7467-5fae-b4f4-4e65c1b4cb7a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -9970,13 +9970,13 @@
 		(tags "resistor")
 		(property "Reference" "R713"
 			(hide no)
-			(at -3.514 -1.95 0)
+			(at 0.2388 -1.24 0)
 			(layer "F.SilkS")
 			(uuid "417f3a01-71be-5ef4-a4ec-33edb7f34647")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -10185,13 +10185,13 @@
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D701"
 			(hide no)
-			(at 0.05 3.666 90)
+			(at -0.0112 2.39 0)
 			(layer "F.SilkS")
 			(uuid "ad791ae9-44e3-5aa2-b6ab-f48917c2ae00")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -10634,13 +10634,13 @@
 		(tags "capacitor")
 		(property "Reference" "C223"
 			(hide no)
-			(at -7.338 2.15 90)
+			(at -1.19 -3.7696 0)
 			(layer "F.SilkS")
 			(uuid "3bfb1b01-58af-51b0-ad04-34d02b914953")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -10848,13 +10848,13 @@
 		(tags "capacitor")
 		(property "Reference" "C503"
 			(hide no)
-			(at 0.062 -5.15 0)
+			(at -1.1804 5.16 0)
 			(layer "F.SilkS")
 			(uuid "71493714-9551-5f53-9885-2b8e602c8096")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -11063,13 +11063,13 @@
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U202"
 			(hide no)
-			(at 1.13 -6.558 90)
+			(at 2.0496 -5.21 0)
 			(layer "F.SilkS")
 			(uuid "94c75df9-4acd-5ac5-b0c9-ce5876c8ff70")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -11525,13 +11525,13 @@
 		(tags "resistor")
 		(property "Reference" "R102"
 			(hide no)
-			(at 0.086 1.45 0)
+			(at 0.0388 1.36 0)
 			(layer "F.SilkS")
 			(uuid "2bd2c79a-0b60-5ace-874b-1e3819565881")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -11739,13 +11739,13 @@
 		(tags "capacitor")
 		(property "Reference" "C613"
 			(hide no)
-			(at 3.3 6.188 90)
+			(at -5.4196 0.04 0)
 			(layer "F.SilkS")
 			(uuid "243b930b-99e5-5513-8efb-d6e8a29e76e0")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -11953,13 +11953,13 @@
 		(tags "LED")
 		(property "Reference" "D922"
 			(hide no)
-			(at 3.314 1.55 0)
+			(at -0.0388 1.44 0)
 			(layer "F.SilkS")
 			(uuid "11e3cd0c-8d66-5d69-9579-25bff3d6d988")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -12219,13 +12219,13 @@
 		(tags "SMD DIP Switch SPST Slide 7.62mm 300mil")
 		(property "Reference" "SW901"
 			(hide no)
-			(at 1.72 -0.0255 0)
+			(at 0.01 -4.9584 0)
 			(layer "F.SilkS")
 			(uuid "cc8f0575-be2b-5a9c-896a-4beb31c807b1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -12717,13 +12717,13 @@
 		(tags "resistor")
 		(property "Reference" "R407"
 			(hide no)
-			(at 5.6875 -0.0265 0)
+			(at 5.33 0.0588 0)
 			(layer "F.SilkS")
 			(uuid "5dd6fdfc-3a64-527c-8369-9c2a8e587899")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -12931,13 +12931,13 @@
 		(tags "resistor")
 		(property "Reference" "R206"
 			(hide no)
-			(at 1.314 3.25 90)
+			(at -1.2388 1.76 90)
 			(layer "F.SilkS")
 			(uuid "d4f5ad14-1aac-599e-99a7-a3c9a0f96555")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -13146,13 +13146,13 @@
 		(tags "capacitor")
 		(property "Reference" "C422"
 			(hide no)
-			(at -2.3235 -1.012 0)
+			(at -2.0088 0.4304 0)
 			(layer "F.SilkS")
 			(uuid "18f0b96c-e53f-5871-ab34-e45dd3d4616e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -13360,13 +13360,13 @@
 		(tags "resistor")
 		(property "Reference" "R924"
 			(hide no)
-			(at -2.0765 -1.1875 0)
+			(at -1.9912 -0.03 0)
 			(layer "F.SilkS")
 			(uuid "37dc35cf-e67e-5a6d-9831-2701101c7c59")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -13574,13 +13574,13 @@
 		(tags "capacitor")
 		(property "Reference" "C213"
 			(hide no)
-			(at -1.5 3.988 90)
+			(at -2.2196 5.04 0)
 			(layer "F.SilkS")
 			(uuid "08c84377-f29e-5bd0-bde6-ee833b37b134")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -13789,13 +13789,13 @@
 		(tags "Surface mounted pin header SMD 2x05 1.27mm double row")
 		(property "Reference" "J601"
 			(hide no)
-			(at -0.8525 -6.5 0)
+			(at -4.714 0.01 0)
 			(layer "F.SilkS")
 			(uuid "10475c92-4737-5e49-b20f-64b81db32590")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -14553,13 +14553,13 @@
 		(tags "SOD-323")
 		(property "Reference" "D431"
 			(hide no)
-			(at -6.834 1.6065 0)
+			(at -6.4812 -1.2788 0)
 			(layer "F.SilkS")
 			(uuid "c3580920-5a88-5a93-b392-7de009a16be1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -14887,13 +14887,13 @@
 		(tags "capacitor")
 		(property "Reference" "C614"
 			(hide no)
-			(at 4.9235 6.5885 0)
+			(at -2.5912 -0.6492 0)
 			(layer "F.SilkS")
 			(uuid "072239f1-e334-56f3-a024-34a967d07010")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -15101,13 +15101,13 @@
 		(tags "capacitor")
 		(property "Reference" "C831"
 			(hide no)
-			(at 0.1 2.612 0)
+			(at -2.01 0.5696 0)
 			(layer "F.SilkS")
 			(uuid "dfc1b509-c6de-5132-8e35-a30dec56d6c5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -15316,13 +15316,13 @@
 		(tags "capacitor")
 		(property "Reference" "C204"
 			(hide no)
-			(at -5.4765 -5.8115 0)
+			(at -4.9912 -5.4492 0)
 			(layer "F.SilkS")
 			(uuid "35406427-d38b-5398-957a-cc20bad4e21d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -15530,13 +15530,13 @@
 		(tags "capacitor")
 		(property "Reference" "C207"
 			(hide no)
-			(at 4.2185 -0.37 0)
+			(at 0.59 6.1308 90)
 			(layer "F.SilkS")
 			(uuid "391823ba-a4d5-54d1-857e-6154c2920458")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -15745,13 +15745,13 @@
 		(tags "mountinghole M3 DIN965")
 		(property "Reference" "H902"
 			(hide no)
-			(at 0.092 -3.67 0)
+			(at -4.5504 0.04 0)
 			(layer "F.SilkS")
 			(uuid "e2597904-f489-52ba-89c1-c498d42ac893")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -15932,13 +15932,13 @@
 		(tags "resistor")
 		(property "Reference" "R433"
 			(hide no)
-			(at 7.314 -5.0265 0)
+			(at 6.1612 -2.3412 0)
 			(layer "F.SilkS")
 			(uuid "841579a7-53b4-5b10-9707-58c904eabac8")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -16147,13 +16147,13 @@
 		(tags "SOIC SO")
 		(property "Reference" "U901"
 			(hide no)
-			(at 4.28 0.642 90)
+			(at -6.01 -0.0004 90)
 			(layer "F.SilkS")
 			(uuid "b9787e20-b9c8-55ff-bbce-96284936c2cd")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -16651,13 +16651,13 @@
 		(tags "resistor")
 		(property "Reference" "R831"
 			(hide no)
-			(at 2.5 0.764 90)
+			(at -2.8388 0.84 0)
 			(layer "F.SilkS")
 			(uuid "5b43a3be-d229-5847-8a2f-668028bf53e2")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -16866,13 +16866,13 @@
 		(tags "capacitor")
 		(property "Reference" "C433"
 			(hide no)
-			(at 3.338 -0.0265 0)
+			(at 2.9804 0.0588 0)
 			(layer "F.SilkS")
 			(uuid "9c962f5b-1cc5-5bd5-824e-f0d27bd1afbb")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -17080,13 +17080,13 @@
 		(tags "resistor")
 		(property "Reference" "R923"
 			(hide no)
-			(at 0.086 1.45 0)
+			(at -2.9612 -0.04 0)
 			(layer "F.SilkS")
 			(uuid "e7a0f2b6-4b08-5866-aa80-9c7975ce0296")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -17294,13 +17294,13 @@
 		(tags "resistor")
 		(property "Reference" "R531"
 			(hide no)
-			(at -5.3 0.964 0)
+			(at -0.99 2.2112 0)
 			(layer "F.SilkS")
 			(uuid "30737e6f-99ac-5263-a600-d3110c7eee92")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -17508,13 +17508,13 @@
 		(tags "capacitor")
 		(property "Reference" "C821"
 			(hide no)
-			(at 2.1 -0.012 0)
+			(at 2.01 0.0304 0)
 			(layer "F.SilkS")
 			(uuid "8d747757-afef-5437-8069-3640dcf1029c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -17723,13 +17723,13 @@
 		(tags "net tie")
 		(property "Reference" "NT405"
 			(hide no)
-			(at 0.036 2.7315 0)
+			(at -2.6538 -0.0302 90)
 			(layer "F.SilkS")
 			(uuid "040f3d10-3c15-5906-bb12-cedffc5dd329")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -17876,13 +17876,13 @@
 		(tags "resistor")
 		(property "Reference" "R426"
 			(hide no)
-			(at 7.314 -0.0265 0)
+			(at 6.3612 0.0588 0)
 			(layer "F.SilkS")
 			(uuid "75d3471f-4e57-5fa9-ace9-760bbc0ba679")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -18090,13 +18090,13 @@
 		(tags "capacitor")
 		(property "Reference" "C541"
 			(hide no)
-			(at 2.462 3.4265 0)
+			(at 1.1912 4.1696 90)
 			(layer "F.SilkS")
 			(uuid "78ef0647-59e7-52e3-99e1-027eea1de40b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -18304,13 +18304,13 @@
 		(tags "capacitor")
 		(property "Reference" "C711"
 			(hide no)
-			(at 5.5 -6.588 90)
+			(at 0.4196 1.96 0)
 			(layer "F.SilkS")
 			(uuid "39b0785a-750c-5132-ab26-1250679afb0f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -18519,13 +18519,13 @@
 		(tags "Through hole pin header THT 1x05 2.54mm single row")
 		(property "Reference" "J801"
 			(hide no)
-			(at -0.0675 -2.25 0)
+			(at -0.006 -2.16 0)
 			(layer "F.SilkS")
 			(uuid "767f5bd2-98a6-5edf-b503-1ae6737780f6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -18882,13 +18882,13 @@
 		(tags "capacitor")
 		(property "Reference" "C561"
 			(hide no)
-			(at 1.9 4.388 90)
+			(at -5.4196 -2.96 0)
 			(layer "F.SilkS")
 			(uuid "21214c26-467f-55d5-9fbd-556b20840d53")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -19097,13 +19097,13 @@
 		(tags "resistor")
 		(property "Reference" "R451"
 			(hide no)
-			(at -3.314 0.0265 0)
+			(at -2.9612 -0.0588 0)
 			(layer "F.SilkS")
 			(uuid "a9904859-914a-5f60-a87e-59da46263ef0")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -19312,13 +19312,13 @@
 		(tags "SOIC SO")
 		(property "Reference" "U911"
 			(hide no)
-			(at -0.52 0.042 90)
+			(at -0.81 -0.0004 90)
 			(layer "F.SilkS")
 			(uuid "91ddb7db-1ebc-5a3d-845c-fed9d38f22b2")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -19816,13 +19816,13 @@
 		(tags "capacitor")
 		(property "Reference" "C621"
 			(hide no)
-			(at 7.338 0.05 90)
+			(at 1.99 -0.0304 0)
 			(layer "F.SilkS")
 			(uuid "02299aad-3548-5506-ae72-e9841edd29b7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -20031,13 +20031,13 @@
 		(tags "CP Radial series Radial pin pitch 5.00mm diameter 12.5mm height 20mm Electrolytic Capacitor")
 		(property "Reference" "C101"
 			(hide no)
-			(at -4.82 0.642 90)
+			(at -5.7004 -1.01 0)
 			(layer "F.SilkS")
 			(uuid "6195d191-0785-595e-8272-9f1ac4687180")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -22599,13 +22599,13 @@
 		(tags "capacitor")
 		(property "Reference" "C604"
 			(hide no)
-			(at 5.5615 4.9735 0)
+			(at 0.0088 4.4492 90)
 			(layer "F.SilkS")
 			(uuid "a5a82025-1ba4-54d9-9f29-1c0eb0da7a4c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -22814,13 +22814,13 @@
 		(tags "mountinghole M3 DIN965")
 		(property "Reference" "H904"
 			(hide no)
-			(at 0.0685 3.7065 0)
+			(at 4.4308 0.0212 0)
 			(layer "F.SilkS")
 			(uuid "d12705b3-42ff-5618-93b6-7df1d0d5a141")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -23000,13 +23000,13 @@
 		(tags "resistor")
 		(property "Reference" "R513"
 			(hide no)
-			(at -0.1 6.364 0)
+			(at -1.79 -4.5888 0)
 			(layer "F.SilkS")
 			(uuid "0f6d286e-8fbd-5494-b5e6-fc4086a33611")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -23214,13 +23214,13 @@
 		(tags "resistor")
 		(property "Reference" "R101"
 			(hide no)
-			(at 3.314 -0.05 0)
+			(at 2.9612 0.04 0)
 			(layer "F.SilkS")
 			(uuid "f458b177-4ea1-5ce3-84c3-19c7843b5bad")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -23428,13 +23428,13 @@
 		(tags "capacitor")
 		(property "Reference" "C602"
 			(hide no)
-			(at -3.338 -0.45 90)
+			(at -2.9804 -0.36 90)
 			(layer "F.SilkS")
 			(uuid "dda6c5c8-138c-5c2c-8381-abfa9e80c1d6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -23643,13 +23643,13 @@
 		(tags "capacitor")
 		(property "Reference" "C434"
 			(hide no)
-			(at -3.9235 -5.8115 90)
+			(at -6.5992 -1.4588 0)
 			(layer "F.SilkS")
 			(uuid "c0fb9360-22bb-529e-a270-c3b223394aba")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -23857,13 +23857,13 @@
 		(tags "SOD-323")
 		(property "Reference" "D311"
 			(hide no)
-			(at 2.02 -2.784 0)
+			(at 1.91 -3.0312 0)
 			(layer "F.SilkS")
 			(uuid "b6b34ec4-4b0c-5afb-9aa3-1151ad77b9ca")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -24192,13 +24192,13 @@
 		(tags "DPDT slide switch")
 		(property "Reference" "SW701"
 			(hide no)
-			(at 0.03 9.4945 90)
+			(at -4.26 1.1616 90)
 			(layer "F.SilkS")
 			(uuid "2b83bb7b-deb4-5063-a976-a7572fc6892d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -24481,13 +24481,13 @@
 		(tags "capacitor")
 		(property "Reference" "C631"
 			(hide no)
-			(at 3.3 0.012 0)
+			(at 1.99 0.5696 0)
 			(layer "F.SilkS")
 			(uuid "1d5b449b-33d4-5f3c-b41b-7b64251aed1b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -24695,13 +24695,13 @@
 		(tags "resistor")
 		(property "Reference" "R912"
 			(hide no)
-			(at -4.3 6.436 0)
+			(at -2.01 0.1888 0)
 			(layer "F.SilkS")
 			(uuid "7d649065-ea06-56d3-add9-43fb3a294a58")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -24909,13 +24909,13 @@
 		(tags "fuse")
 		(property "Reference" "F801"
 			(hide no)
-			(at 0.1 2.5075 0)
+			(at -2.01 0.046 0)
 			(layer "F.SilkS")
 			(uuid "6799797c-ba03-50dc-8d5c-6709ec54f5f1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -25124,13 +25124,13 @@
 		(tags "capacitor")
 		(property "Reference" "C411"
 			(hide no)
-			(at -3.0565 -0.008 0)
+			(at -2.7712 -0.0504 0)
 			(layer "F.SilkS")
 			(uuid "65f4315c-ad2f-5d9c-a1d0-33dfc672cde0")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -25339,13 +25339,13 @@
 		(tags "resistor")
 		(property "Reference" "R452"
 			(hide no)
-			(at -3.314 0.0265 0)
+			(at -2.9612 -0.0588 0)
 			(layer "F.SilkS")
 			(uuid "dde3d0bb-7879-5266-8afd-f613202ef83c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -25554,13 +25554,13 @@
 		(tags "capacitor")
 		(property "Reference" "C452"
 			(hide no)
-			(at 3.262 0.0265 0)
+			(at 3.0196 -0.0588 0)
 			(layer "F.SilkS")
 			(uuid "18bf15e9-f907-5a82-9d07-037711789e90")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -25768,13 +25768,13 @@
 		(tags "capacitor")
 		(property "Reference" "C212"
 			(hide no)
-			(at 6.338 4.25 90)
+			(at 2.9804 0.16 90)
 			(layer "F.SilkS")
 			(uuid "e9ca2127-94a2-54ed-9aed-f8c6cf8edeb1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -25982,13 +25982,13 @@
 		(tags "resistor")
 		(property "Reference" "R551"
 			(hide no)
-			(at -3.714 -0.95 0)
+			(at -5.3612 2.96 0)
 			(layer "F.SilkS")
 			(uuid "9e554d49-352e-5806-be68-c26c5e75c84a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -26196,13 +26196,13 @@
 		(tags "capacitor")
 		(property "Reference" "C203"
 			(hide no)
-			(at 2.92 -0.792 90)
+			(at 0.0004 -1.74 0)
 			(layer "F.SilkS")
 			(uuid "620e796b-6362-57dc-8f72-08b4338e0008")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -26410,13 +26410,13 @@
 		(tags "capacitor")
 		(property "Reference" "C533"
 			(hide no)
-			(at 4.538 1.65 90)
+			(at 1.99 -0.0304 0)
 			(layer "F.SilkS")
 			(uuid "7f7d342c-8f62-57d2-a175-3d3f7034e2ad")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -26624,13 +26624,13 @@
 		(tags "resistor")
 		(property "Reference" "R541"
 			(hide no)
-			(at -5.5235 3.964 0)
+			(at -3.8088 3.6112 0)
 			(layer "F.SilkS")
 			(uuid "d899c7ef-8348-50d9-a4f6-2af274f78031")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -26839,13 +26839,13 @@
 		(tags "resistor")
 		(property "Reference" "R434"
 			(hide no)
-			(at -6.7375 -1.3735 0)
+			(at -0.18 1.9412 0)
 			(layer "F.SilkS")
 			(uuid "e2d603df-3a0f-5de1-bea6-b6ea90edac2c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -27053,13 +27053,13 @@
 		(tags "resistor")
 		(property "Reference" "R305"
 			(hide no)
-			(at 2.9 -5.564 90)
+			(at 2.0388 1.16 0)
 			(layer "F.SilkS")
 			(uuid "19ccf2ee-fc90-56e2-a90c-707c90b02bc5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -27268,13 +27268,13 @@
 		(tags "resistor")
 		(property "Reference" "R402"
 			(hide no)
-			(at 6.336 1.6265 0)
+			(at 0.0888 -0.8588 0)
 			(layer "F.SilkS")
 			(uuid "f2640d2e-8698-5b0f-8f93-44e20c578f95")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -27483,13 +27483,13 @@
 		(tags "capacitor")
 		(property "Reference" "C201"
 			(hide no)
-			(at -5.442 -5.77 90)
+			(at 4.6004 -2.26 90)
 			(layer "F.SilkS")
 			(uuid "3f1542de-85a4-58b9-a66b-a93df2d3456f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -27697,13 +27697,13 @@
 		(tags "resistor")
 		(property "Reference" "R515"
 			(hide no)
-			(at 0.7 -2.564 90)
+			(at 0.61 -2.2112 90)
 			(layer "F.SilkS")
 			(uuid "73f16d02-acb8-5c5f-80cc-8cf3a309bb26")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -27911,13 +27911,13 @@
 		(tags "resistor")
 		(property "Reference" "R522"
 			(hide no)
-			(at -2.9 -3.964 0)
+			(at -2.01 0.5888 0)
 			(layer "F.SilkS")
 			(uuid "c8020f81-4f47-5b5c-a8df-4460bcda948a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -28126,13 +28126,13 @@
 		(tags "capacitor")
 		(property "Reference" "C421"
 			(hide no)
-			(at 0.0565 -2.992 0)
+			(at 2.7712 -0.3496 0)
 			(layer "F.SilkS")
 			(uuid "832028e8-7861-5f59-a20c-1e9dfb6e2993")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -28340,13 +28340,13 @@
 		(tags "capacitor")
 		(property "Reference" "C103"
 			(hide no)
-			(at 2.1 0.012 0)
+			(at -0.01 -2.2304 0)
 			(layer "F.SilkS")
 			(uuid "7f2d0236-f14b-5656-a0c8-22f02c768bc2")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -28554,13 +28554,13 @@
 		(tags "capacitor")
 		(property "Reference" "C513"
 			(hide no)
-			(at -5.3 3.788 90)
+			(at -0.0196 1.24 0)
 			(layer "F.SilkS")
 			(uuid "906791dd-1d36-54db-899e-3f7cf1124912")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -28768,13 +28768,13 @@
 		(tags "resistor")
 		(property "Reference" "R722"
 			(hide no)
-			(at 5.7 2.036 0)
+			(at 5.3612 -2.64 90)
 			(layer "F.SilkS")
 			(uuid "230b50cd-8f80-54b9-99f5-c996ac494d0b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -28982,13 +28982,13 @@
 		(tags "capacitor")
 		(property "Reference" "C811"
 			(hide no)
-			(at -3.338 -0.15 0)
+			(at 0.0196 -1.24 0)
 			(layer "F.SilkS")
 			(uuid "a36500ec-b5bb-5666-adf5-0f4089880350")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -29196,13 +29196,13 @@
 		(tags "capacitor")
 		(property "Reference" "C206"
 			(hide no)
-			(at -5.92 -1.808 90)
+			(at 5.79 2.7496 90)
 			(layer "F.SilkS")
 			(uuid "0a81288a-15f2-5ca5-b954-e84e35bd7636")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -29411,13 +29411,13 @@
 		(tags "capacitor")
 		(property "Reference" "C451"
 			(hide no)
-			(at -5.938 4.4265 0)
+			(at -5.5804 1.3412 0)
 			(layer "F.SilkS")
 			(uuid "084dca4d-c350-59a2-a453-199c087ccf5e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -29626,13 +29626,13 @@
 		(tags "TSSOP SO JEDEC-MO-153-AB-1 Texas_PW0014A NXP-SOT402-1 Infineon_PG-TSSOP-14-1")
 		(property "Reference" "U501"
 			(hide no)
-			(at -5.92 -6.208 90)
+			(at -0.0004 -1.86 0)
 			(layer "F.SilkS")
 			(uuid "7c2a3ae6-cf8f-5e88-bb35-f7530e18e903")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -30252,13 +30252,13 @@
 		(tags "capacitor")
 		(property "Reference" "C313"
 			(hide no)
-			(at 3.1 -2.788 0)
+			(at 2.99 -2.4304 0)
 			(layer "F.SilkS")
 			(uuid "5f98a96d-2a2c-5135-bf1a-36c73a6230ba")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -30466,13 +30466,13 @@
 		(tags "resistor")
 		(property "Reference" "R714"
 			(hide no)
-			(at 0 -1.43 0)
+			(at -4.8088 -0.23 90)
 			(layer "F.SilkS")
 			(uuid "ecca8100-4b51-5084-b0dc-247238042362")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -30680,13 +30680,13 @@
 		(tags "resistor")
 		(property "Reference" "R911"
 			(hide no)
-			(at -6.914 -1.45 90)
+			(at -1.39 2.2112 0)
 			(layer "F.SilkS")
 			(uuid "e414a2f5-8445-58a3-9f7e-2539c3d05e9b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -30894,13 +30894,13 @@
 		(tags "capacitor tantalum")
 		(property "Reference" "C222"
 			(hide no)
-			(at 7.568 1.33 90)
+			(at -3.18 0.0496 0)
 			(layer "F.SilkS")
 			(uuid "9e969e46-b46e-5ea8-8e7a-030312c3e430")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -31157,13 +31157,13 @@
 		(tags "resistor")
 		(property "Reference" "R307"
 			(hide no)
-			(at 4.1375 1.75 0)
+			(at -4.22 4.44 0)
 			(layer "F.SilkS")
 			(uuid "3e3d3358-35d3-574b-b30f-8ae4d04e7a9a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -31371,13 +31371,13 @@
 		(tags "resistor")
 		(property "Reference" "R532"
 			(hide no)
-			(at -1.314 -1.95 0)
+			(at -0.9612 -4.24 0)
 			(layer "F.SilkS")
 			(uuid "1914acd9-b26a-5b2f-895a-618a305b2800")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -31586,13 +31586,13 @@
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "D721"
 			(hide no)
-			(at 6.716 -2.92 0)
+			(at 0.4688 -2.41 0)
 			(layer "F.SilkS")
 			(uuid "6e73afc4-88bf-54c8-8e76-3dae28f0f065")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -32048,13 +32048,13 @@
 		(tags "resistor")
 		(property "Reference" "R524"
 			(hide no)
-			(at 5.1375 3.4265 90)
+			(at 5.58 -2.6588 90)
 			(layer "F.SilkS")
 			(uuid "f6e84979-0a00-5d24-92a8-d0f99ba53b1c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -32262,13 +32262,13 @@
 		(tags "SOD-123")
 		(property "Reference" "D102"
 			(hide no)
-			(at 4.216 -0.17 0)
+			(at 3.7688 -0.06 0)
 			(layer "F.SilkS")
 			(uuid "baa6bc53-1036-541f-9d11-413a2e9a89be")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -32606,13 +32606,13 @@
 		(tags "capacitor")
 		(property "Reference" "C702"
 			(hide no)
-			(at 5.062 3.05 0)
+			(at 2.01 0.5696 90)
 			(layer "F.SilkS")
 			(uuid "d2798abb-095e-522d-bf50-45004ab6a3e9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -32820,13 +32820,13 @@
 		(tags "capacitor")
 		(property "Reference" "C803"
 			(hide no)
-			(at 3.262 0.05 0)
+			(at 0.0196 -1.24 0)
 			(layer "F.SilkS")
 			(uuid "8424c8e8-7e25-5bb9-ae11-5fbc0f5f079a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -33035,13 +33035,13 @@
 		(tags "Diode SMC (DO-214AB)")
 		(property "Reference" "D101"
 			(hide no)
-			(at -0.134 0.03 0)
+			(at 0.0188 -2.46 0)
 			(layer "F.SilkS")
 			(uuid "50463556-fb2c-5443-b6c2-bc60dd1e49b4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -33369,13 +33369,13 @@
 		(tags "capacitor")
 		(property "Reference" "C221"
 			(hide no)
-			(at -0.08 5.562 0)
+			(at 0.81 5.3196 0)
 			(layer "F.SilkS")
 			(uuid "74514626-6f49-55f7-a872-480ab309478b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -33583,13 +33583,13 @@
 		(tags "resistor")
 		(property "Reference" "R204"
 			(hide no)
-			(at 3.5375 1.6265 90)
+			(at 5.0088 6.17 0)
 			(layer "F.SilkS")
 			(uuid "09e6c060-62aa-5b7a-ab93-7f106324e204")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -33797,13 +33797,13 @@
 		(tags "capacitor")
 		(property "Reference" "C202"
 			(hide no)
-			(at 3.52 2.208 90)
+			(at 3.8004 0.06 0)
 			(layer "F.SilkS")
 			(uuid "5c4798d4-3459-5d80-b3f9-684a323946cc")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -34012,13 +34012,13 @@
 		(tags "THT Terminal Block Xinya XY308-2.54-3P pitch 2.54mm size 8.12x6.5mm drill 1.2mm pad 2mm")
 		(property "Reference" "J701"
 			(hide no)
-			(at 12.0725 -2.88 0)
+			(at 2.534 -2.39 0)
 			(layer "F.SilkS")
 			(uuid "6a753396-6e99-5fbb-aa9a-d27f4ebb2ae1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -34488,13 +34488,13 @@
 		(tags "THT Terminal Block CUI TB007-508-03 pitch 5.08mm size 15.8x10.2mm drill 1.6mm pad 2.4mm")
 		(property "Reference" "J401"
 			(hide no)
-			(at 14.2435 0.2375 0)
+			(at 14.1288 0.176 0)
 			(layer "F.SilkS")
 			(uuid "409e1e25-9358-5ae9-8926-7cdf2559cb05")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -34943,13 +34943,13 @@
 		(tags "LED")
 		(property "Reference" "D924"
 			(hide no)
-			(at -0.8765 -3.0125 90)
+			(at 3.18 -1.5412 0)
 			(layer "F.SilkS")
 			(uuid "c4cec1e2-b74d-5b12-b374-9938dacc513c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -35208,13 +35208,13 @@
 		(tags "capacitor")
 		(property "Reference" "C224"
 			(hide no)
-			(at -7.3615 2.7735 90)
+			(at -6.9992 -1.1412 90)
 			(layer "F.SilkS")
 			(uuid "8a7afc41-7fe4-5f0f-94a6-8931eed8c2db")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -35423,13 +35423,13 @@
 		(tags "DPAK TO-252 DPAK-3 TO-252-3 SOT-428")
 		(property "Reference" "Q101"
 			(hide no)
-			(at -4.008 -0.032 0)
+			(at -3.7704 0.0484 0)
 			(layer "F.SilkS")
 			(uuid "a142ef50-cb66-573e-93e3-b93f21f322b6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -35811,13 +35811,13 @@
 		(tags "capacitor")
 		(property "Reference" "C215"
 			(hide no)
-			(at 6.88 6.992 90)
+			(at 6.59 2.7496 90)
 			(layer "F.SilkS")
 			(uuid "b1c6b940-dcc3-5b22-bd2b-11da17707fa0")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -36025,13 +36025,13 @@
 		(tags "capacitor")
 		(property "Reference" "C622"
 			(hide no)
-			(at -5.5 2.212 0)
+			(at 3.5804 3.76 90)
 			(layer "F.SilkS")
 			(uuid "3e59d2a3-aa5e-5995-9d29-ab69223c47b7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -36239,13 +36239,13 @@
 		(tags "resistor")
 		(property "Reference" "R306"
 			(hide no)
-			(at 7.086 -0.55 0)
+			(at 4.61 -2.2112 90)
 			(layer "F.SilkS")
 			(uuid "0d98fcfe-c15b-5bd9-9860-d6ea42382c6c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -36453,13 +36453,13 @@
 		(tags "resistor")
 		(property "Reference" "R561"
 			(hide no)
-			(at -6.914 3.45 0)
+			(at 0.0388 -1.24 0)
 			(layer "F.SilkS")
 			(uuid "4eeb6818-017a-5fcc-b034-383d41d5218d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -36667,13 +36667,13 @@
 		(tags "resistor")
 		(property "Reference" "R544"
 			(hide no)
-			(at -0.7235 4.2125 90)
+			(at -2.58 4.1412 0)
 			(layer "F.SilkS")
 			(uuid "3b16e4c7-4b8b-5114-b56a-4677a20c287e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -36882,13 +36882,13 @@
 		(tags "net tie")
 		(property "Reference" "NT408"
 			(hide no)
-			(at -1.564 -2.6685 0)
+			(at -4.1302 -1.3538 0)
 			(layer "F.SilkS")
 			(uuid "01a8182d-e160-5b5c-ac37-ecbf0e26cef4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -37035,13 +37035,13 @@
 		(tags "resistor")
 		(property "Reference" "TH561"
 			(hide no)
-			(at 0.1 -3.0405 0)
+			(at -0.01 -2.5924 0)
 			(layer "F.SilkS")
 			(uuid "56ac8e7d-f98d-51ec-b899-c778b785347f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -37249,13 +37249,13 @@
 		(tags "resistor")
 		(property "Reference" "R711"
 			(hide no)
-			(at -3.314 -5.15 0)
+			(at 0.0388 4.96 0)
 			(layer "F.SilkS")
 			(uuid "47377099-3dda-5d2a-b149-b269b4abbda9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -37464,13 +37464,13 @@
 		(tags "THT Terminal Block CUI TB007-508-02 pitch 5.08mm size 10.8x10.2mm drill 1.6mm pad 2.4mm")
 		(property "Reference" "J101"
 			(hide no)
-			(at -3.46 0.2125 0)
+			(at 2.85 2.674 0)
 			(layer "F.SilkS")
 			(uuid "a743f053-294e-5126-87fd-3298fcab5ee8")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -37867,13 +37867,13 @@
 		(tags "net tie")
 		(property "Reference" "NT403"
 			(hide no)
-			(at 0.036 -4.2685 0)
+			(at -2.6538 -0.0302 90)
 			(layer "F.SilkS")
 			(uuid "8010d89f-c2c5-54d7-86bc-ba53eacf1414")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -38019,13 +38019,13 @@
 		(tags "LED")
 		(property "Reference" "D923"
 			(hide no)
-			(at 5.114 -0.05 0)
+			(at -0.0388 -1.56 0)
 			(layer "F.SilkS")
 			(uuid "f4020cab-be48-5112-99c2-ffb1858d52b2")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -38284,13 +38284,13 @@
 		(tags "resistor")
 		(property "Reference" "R721"
 			(hide no)
-			(at 4.914 -1.35 90)
+			(at 1.99 -0.4112 0)
 			(layer "F.SilkS")
 			(uuid "6c905ec8-454d-59a1-a49c-a06e6934c188")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -38499,13 +38499,13 @@
 		(tags "resistor")
 		(property "Reference" "R421"
 			(hide no)
-			(at 3.314 -0.0265 0)
+			(at 2.9612 0.0588 0)
 			(layer "F.SilkS")
 			(uuid "3c336a3a-4e1a-5142-9770-09218a0f5eae")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -38713,13 +38713,13 @@
 		(tags "capacitor")
 		(property "Reference" "C522"
 			(hide no)
-			(at 2.3 -0.012 0)
+			(at 3.0196 1.44 90)
 			(layer "F.SilkS")
 			(uuid "e1dbfc74-2410-518a-a764-80f6a632805a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -38927,13 +38927,13 @@
 		(tags "capacitor")
 		(property "Reference" "C606"
 			(hide no)
-			(at 2.3 -3.588 90)
+			(at 1.2196 -1.24 0)
 			(layer "F.SilkS")
 			(uuid "4ee2c906-67f3-50d4-9f08-cfb2f59ad3d6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -39142,13 +39142,13 @@
 		(tags "HSOP SO")
 		(property "Reference" "U201"
 			(hide no)
-			(at -8.358 -5.72 0)
+			(at 4.19 -1.2004 90)
 			(layer "F.SilkS")
 			(uuid "25d3dd55-6065-59ef-a573-607bb25bc562")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -39857,13 +39857,13 @@
 		(tags "capacitor")
 		(property "Reference" "C414"
 			(hide no)
-			(at 4.0385 -1.5735 0)
+			(at 0.0008 -1.2588 0)
 			(layer "F.SilkS")
 			(uuid "1bbe358c-ac9a-5645-86da-93e9bf7eb7ef")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -40071,13 +40071,13 @@
 		(tags "resistor")
 		(property "Reference" "R822"
 			(hide no)
-			(at 0.086 1.45 0)
+			(at 2.8388 -1.04 0)
 			(layer "F.SilkS")
 			(uuid "28f94f03-8e8d-5e59-b924-cbe08e819e65")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -40286,13 +40286,13 @@
 		(tags "resistor")
 		(property "Reference" "R403"
 			(hide no)
-			(at -4.4735 0.036 90)
+			(at 5.2888 -0.0588 0)
 			(layer "F.SilkS")
 			(uuid "a75f04e0-bdec-5340-b4a5-8c00c9fd9a20")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -40500,13 +40500,13 @@
 		(tags "capacitor")
 		(property "Reference" "C901"
 			(hide no)
-			(at 7.262 4.05 0)
+			(at 0.0196 -3.04 0)
 			(layer "F.SilkS")
 			(uuid "ac6b7c8d-d5bb-56e9-9ca0-8cb0eedfb353")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -40714,13 +40714,13 @@
 		(tags "resistor")
 		(property "Reference" "R832"
 			(hide no)
-			(at 3.286 0.05 0)
+			(at -2.9612 -0.04 0)
 			(layer "F.SilkS")
 			(uuid "0fd0a38e-509b-5c41-bf79-39f005d6ad97")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -40928,13 +40928,13 @@
 		(tags "resistor")
 		(property "Reference" "R511"
 			(hide no)
-			(at 3.086 -4.35 0)
+			(at -2.9612 -0.04 0)
 			(layer "F.SilkS")
 			(uuid "322b370b-5005-5e5b-9f42-f713f6ab9671")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -41142,13 +41142,13 @@
 		(tags "resistor")
 		(property "Reference" "R201"
 			(hide no)
-			(at -5.514 3.05 0)
+			(at -1.9612 1.16 0)
 			(layer "F.SilkS")
 			(uuid "b4deef52-01b7-54b8-aacf-d1a36422fc65")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -41356,13 +41356,13 @@
 		(tags "capacitor")
 		(property "Reference" "C542"
 			(hide no)
-			(at 5.3235 -6.588 0)
+			(at 5.0088 -0.0304 0)
 			(layer "F.SilkS")
 			(uuid "fa77c369-3493-5952-a51c-834ff42b6225")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -41570,13 +41570,13 @@
 		(tags "resistor")
 		(property "Reference" "R921"
 			(hide no)
-			(at -1.3 -6.164 90)
+			(at -2.9612 0.16 0)
 			(layer "F.SilkS")
 			(uuid "f821b42f-03e0-56b1-9757-9c3f19fc2d02")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -41785,13 +41785,13 @@
 		(tags "TSSOP SO")
 		(property "Reference" "U301"
 			(hide no)
-			(at 7.508 -3.08 0)
+			(at -0.0496 0.41 0)
 			(layer "F.SilkS")
 			(uuid "c0ef1cda-d8aa-5e50-a38a-7122a223957b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -42501,13 +42501,13 @@
 		(tags "resistor")
 		(property "Reference" "R552"
 			(hide no)
-			(at -3.514 3.75 90)
+			(at -4.1612 -1.36 90)
 			(layer "F.SilkS")
 			(uuid "df0f0cda-0577-5719-848a-63ec06f5af27")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -42716,13 +42716,13 @@
 		(tags "TSDSON-8 FL MOSFET")
 		(property "Reference" "Q412"
 			(hide no)
-			(at -0.0085 -4.082 0)
+			(at 0.0672 -3.7196 0)
 			(layer "F.SilkS")
 			(uuid "944705ba-b78e-5a97-b4d9-fc374a01ed8c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -43075,13 +43075,13 @@
 		(tags "capacitor")
 		(property "Reference" "C502"
 			(hide no)
-			(at 6.738 4.15 0)
+			(at 5.3804 -1.96 0)
 			(layer "F.SilkS")
 			(uuid "d8ef0352-7909-5cdb-9358-127e869f9567")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -43289,13 +43289,13 @@
 		(tags "capacitor")
 		(property "Reference" "C512"
 			(hide no)
-			(at 3.462 -1.95 0)
+			(at -0.1804 -1.24 0)
 			(layer "F.SilkS")
 			(uuid "3b311efa-2161-5a3b-8532-1da2b1b6d661")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -43504,13 +43504,13 @@
 		(tags "resistor")
 		(property "Reference" "R416"
 			(hide no)
-			(at 3.514 1.1735 0)
+			(at 2.9612 0.0588 0)
 			(layer "F.SilkS")
 			(uuid "7336291c-9fd0-59f5-a816-6f36c148792d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -43718,13 +43718,13 @@
 		(tags "capacitor")
 		(property "Reference" "C521"
 			(hide no)
-			(at -5.938 4.35 90)
+			(at -5.5804 4.24 90)
 			(layer "F.SilkS")
 			(uuid "a2dddec8-dac1-547e-b8f0-cbbf889a88db")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -43933,13 +43933,13 @@
 		(tags "mountinghole M3 DIN965")
 		(property "Reference" "H901"
 			(hide no)
-			(at 0.092 -3.67 0)
+			(at 0.0496 -3.56 0)
 			(layer "F.SilkS")
 			(uuid "c9d85fd5-694b-58f9-8253-2f6ae3ad2eb5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -44120,13 +44120,13 @@
 		(tags "resistor")
 		(property "Reference" "R425"
 			(hide no)
-			(at 7.314 -0.4265 0)
+			(at 6.1612 0.8588 0)
 			(layer "F.SilkS")
 			(uuid "5389e75d-790b-51f4-aefc-2d61af0f6313")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -44335,13 +44335,13 @@
 		(tags "resistor")
 		(property "Reference" "R401"
 			(hide no)
-			(at -4.4735 0.036 90)
+			(at 0.0888 -0.8588 0)
 			(layer "F.SilkS")
 			(uuid "71685a19-9f5a-5f21-aced-8ff80e046ed7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -44549,13 +44549,13 @@
 		(tags "capacitor")
 		(property "Reference" "C532"
 			(hide no)
-			(at 4.5 0.012 0)
+			(at 3.99 2.5696 0)
 			(layer "F.SilkS")
 			(uuid "986af259-2200-5f22-a50d-6cb1ddab6311")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -44764,13 +44764,13 @@
 		(tags "DPAK TO-252 DPAK-3 TO-252-3 SOT-428")
 		(property "Reference" "Q102"
 			(hide no)
-			(at -4.008 -0.032 0)
+			(at -3.7704 0.0484 0)
 			(layer "F.SilkS")
 			(uuid "725b55d4-3a5e-5a6a-ac77-482991294649")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -45152,13 +45152,13 @@
 		(tags "resistor")
 		(property "Reference" "R211"
 			(hide no)
-			(at 3.9 6.436 90)
+			(at -0.79 2.9888 90)
 			(layer "F.SilkS")
 			(uuid "b5c81f18-c1a1-5e4e-83c8-eb5605bae158")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -45366,13 +45366,13 @@
 		(tags "resistor")
 		(property "Reference" "R514"
 			(hide no)
-			(at 7.3375 3.9735 0)
+			(at 0.0088 4.03 90)
 			(layer "F.SilkS")
 			(uuid "785f62d8-20d7-5fe1-a9be-4964f71a7ef1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -45580,13 +45580,13 @@
 		(tags "resistor")
 		(property "Reference" "R222"
 			(hide no)
-			(at -5.714 1.85 0)
+			(at 0.0388 -3.44 0)
 			(layer "F.SilkS")
 			(uuid "f50fe397-574a-5c70-a818-3428b7fdb919")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -45794,13 +45794,13 @@
 		(descr "SMD3225/4, Crystal, 3.2x2.5mm package, SMD, http://www.txccrystal.com/images/pdf/7m-accuracy.pdf")
 		(property "Reference" "Y601"
 			(hide no)
-			(at -5.866 4.17 0)
+			(at -0.0188 -2.14 0)
 			(layer "F.SilkS")
 			(uuid "83024636-5376-56b8-92aa-9225675ee743")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -46053,13 +46053,13 @@
 		(tags "resistor")
 		(property "Reference" "R533"
 			(hide no)
-			(at 6.486 -4.75 0)
+			(at 1.0388 -2.64 0)
 			(layer "F.SilkS")
 			(uuid "3c018223-b57a-5cc3-9023-6bc511f17d5f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -46267,13 +46267,13 @@
 		(tags "resistor")
 		(property "Reference" "R902"
 			(hide no)
-			(at -2.1 0.636 0)
+			(at -3.01 -5.8112 0)
 			(layer "F.SilkS")
 			(uuid "9bf4003a-ef0d-528c-9cd5-5ff827fc9eeb")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -46482,13 +46482,13 @@
 		(tags "TSDSON-8 FL MOSFET")
 		(property "Reference" "Q411"
 			(hide no)
-			(at 0.0085 -4.068 0)
+			(at -0.0672 -3.6304 0)
 			(layer "F.SilkS")
 			(uuid "1e7424ba-5aee-5011-92fe-29a128cc7652")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -46842,13 +46842,13 @@
 		(tags "SOD-323")
 		(property "Reference" "D421"
 			(hide no)
-			(at -6.834 0.0065 0)
+			(at -6.4812 -3.0788 0)
 			(layer "F.SilkS")
 			(uuid "d9d159c3-e131-5cc0-a488-14aed331c9c2")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -47177,13 +47177,13 @@
 		(tags "SOD-323")
 		(property "Reference" "D412"
 			(hide no)
-			(at -6.834 3.4065 0)
+			(at -6.4812 -3.0788 0)
 			(layer "F.SilkS")
 			(uuid "149a7be8-0632-52a1-bddb-ac66e161d9fd")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -47511,13 +47511,13 @@
 		(tags "LED")
 		(property "Reference" "D921"
 			(hide no)
-			(at 3.314 1.35 0)
+			(at 2.9612 1.24 0)
 			(layer "F.SilkS")
 			(uuid "5df7d433-17fd-5dfd-9541-1ade16a1a601")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -47776,13 +47776,13 @@
 		(tags "capacitor")
 		(property "Reference" "C605"
 			(hide no)
-			(at 0.062 -1.45 90)
+			(at 2.01 -0.5696 0)
 			(layer "F.SilkS")
 			(uuid "7334e690-7ac4-5688-9546-1296dd075496")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -47991,13 +47991,13 @@
 		(tags "SOD-323")
 		(property "Reference" "D432"
 			(hide no)
-			(at -6.634 -1.5935 0)
+			(at -3.0812 -2.8788 0)
 			(layer "F.SilkS")
 			(uuid "bca6f71b-8320-58fd-b8cb-97182255dd57")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -48325,13 +48325,13 @@
 		(tags "capacitor")
 		(property "Reference" "C721"
 			(hide no)
-			(at 5.7 3.812 0)
+			(at -2.01 0.5696 0)
 			(layer "F.SilkS")
 			(uuid "76b3e58e-fc81-5363-94ad-e38c49c0f957")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -48540,13 +48540,13 @@
 		(tags "capacitor")
 		(property "Reference" "C432"
 			(hide no)
-			(at -2.2765 0.012 0)
+			(at 0.0088 -2.2304 0)
 			(layer "F.SilkS")
 			(uuid "abc6ae10-f114-5b71-ba0c-cb9409fe47a6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -48755,13 +48755,13 @@
 		(tags "SOIC SO")
 		(property "Reference" "U701"
 			(hide no)
-			(at 4.28 -0.958 90)
+			(at 7.19 3.3996 90)
 			(layer "F.SilkS")
 			(uuid "3a52e725-d608-54e2-ab6a-ccbaf59d1df3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -49259,13 +49259,13 @@
 		(tags "resistor")
 		(property "Reference" "R621"
 			(hide no)
-			(at 3.486 -0.95 0)
+			(at 0.0388 -1.24 0)
 			(layer "F.SilkS")
 			(uuid "b1f3cbf1-97dc-50e2-a883-204de745de15")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -49473,13 +49473,13 @@
 		(tags "resistor")
 		(property "Reference" "R502"
 			(hide no)
-			(at 3.314 2.35 0)
+			(at 3.5612 2.24 0)
 			(layer "F.SilkS")
 			(uuid "ace8071f-092e-528a-b596-dae9b6451399")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -49688,13 +49688,13 @@
 		(tags "net tie")
 		(property "Reference" "NT401"
 			(hide no)
-			(at 0.036 2.7315 0)
+			(at -2.6538 -0.0302 90)
 			(layer "F.SilkS")
 			(uuid "913cb650-a026-513b-b3aa-6b7828009285")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -49841,13 +49841,13 @@
 		(tags "resistor")
 		(property "Reference" "R422"
 			(hide no)
-			(at 3.314 -0.0265 0)
+			(at 2.9612 0.0588 0)
 			(layer "F.SilkS")
 			(uuid "7d7b1694-1d56-5b6e-b3fa-045d97cbbd46")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -50055,13 +50055,13 @@
 		(tags "resistor")
 		(property "Reference" "R303"
 			(hide no)
-			(at -6.1 2.836 90)
+			(at -5.5612 1.56 0)
 			(layer "F.SilkS")
 			(uuid "06fe0274-b163-5c36-83f7-413215e08da5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -50269,13 +50269,13 @@
 		(tags "capacitor")
 		(property "Reference" "C511"
 			(hide no)
-			(at 2.462 -4.95 0)
+			(at 2.2196 -1.84 0)
 			(layer "F.SilkS")
 			(uuid "dd21c8a0-78d7-56bf-964f-9d17679b2dea")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -50484,13 +50484,13 @@
 		(tags "capacitor")
 		(property "Reference" "C424"
 			(hide no)
-			(at -1.1235 2.5885 90)
+			(at -0.1992 -1.2588 0)
 			(layer "F.SilkS")
 			(uuid "b56c90fb-ab86-5414-872a-a7f44aa09a9f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -50699,13 +50699,13 @@
 		(tags "net tie")
 		(property "Reference" "NT407"
 			(hide no)
-			(at 4.7875 4.2685 0)
+			(at 2.949 2.5538 0)
 			(layer "F.SilkS")
 			(uuid "efcddf33-cce3-51db-a3f2-ac1e8303a5e0")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -50852,13 +50852,13 @@
 		(tags "TSSOP SO JEDEC-MO-153-AB-1 Texas_PW0014A NXP-SOT402-1 Infineon_PG-TSSOP-14-1")
 		(property "Reference" "U801"
 			(hide no)
-			(at 0.042 0.03 0)
+			(at -0.0004 -1.86 0)
 			(layer "F.SilkS")
 			(uuid "6522022b-357f-5083-94e5-7843f7685b92")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -51471,13 +51471,13 @@
 		(tags "net tie")
 		(property "Reference" "NT402"
 			(hide no)
-			(at -4.436 0.0685 0)
+			(at 4.7302 -2.6462 0)
 			(layer "F.SilkS")
 			(uuid "a25f3581-e5ca-5885-b5ce-ee1a41e79036")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -51623,13 +51623,13 @@
 		(tags "capacitor")
 		(property "Reference" "C102"
 			(hide no)
-			(at 4.042 0.03 0)
+			(at 3.7996 -0.26 0)
 			(layer "F.SilkS")
 			(uuid "5b9aa118-7968-556c-a02e-87dd927a8dd2")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -51837,13 +51837,13 @@
 		(tags "capacitor")
 		(property "Reference" "C523"
 			(hide no)
-			(at 2.262 -4.75 0)
+			(at 3.0196 -0.04 0)
 			(layer "F.SilkS")
 			(uuid "64484ab1-ce49-5a3a-810f-cc9888a809f7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -52051,13 +52051,13 @@
 		(tags "resistor")
 		(property "Reference" "R104"
 			(hide no)
-			(at -0.0625 4.1735 0)
+			(at 1.2088 -2.17 90)
 			(layer "F.SilkS")
 			(uuid "efdc87a6-0479-564e-8243-9fbb70bbf151")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -52265,13 +52265,13 @@
 		(tags "capacitor")
 		(property "Reference" "C301"
 			(hide no)
-			(at 8.042 -5.17 0)
+			(at -0.0004 -1.66 0)
 			(layer "F.SilkS")
 			(uuid "92d19817-5a80-5bd6-b177-bf9872cb0208")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -52479,13 +52479,13 @@
 		(tags "resistor")
 		(property "Reference" "R535"
 			(hide no)
-			(at -5.914 1.55 90)
+			(at -4.59 1.4112 0)
 			(layer "F.SilkS")
 			(uuid "03b44b61-1e4e-5d05-9ee9-ccd0ef297ffb")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -52694,13 +52694,13 @@
 		(tags "capacitor")
 		(property "Reference" "C453"
 			(hide no)
-			(at -4.138 -1.5735 0)
+			(at 0.0196 -1.2588 0)
 			(layer "F.SilkS")
 			(uuid "a40364cd-3a4a-5e53-9828-4bbd18fe1b72")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -52909,13 +52909,13 @@
 		(tags "capacitor")
 		(property "Reference" "C413"
 			(hide no)
-			(at 3.338 -0.0265 0)
+			(at 2.9804 0.0588 0)
 			(layer "F.SilkS")
 			(uuid "77b2d6c0-e947-571c-97ef-cbf563f51881")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -53123,13 +53123,13 @@
 		(tags "resistor")
 		(property "Reference" "R202"
 			(hide no)
-			(at 0.5 6.164 0)
+			(at 0.21 5.6112 0)
 			(layer "F.SilkS")
 			(uuid "64c946fd-d2d2-50b3-954b-8d10d23673ce")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -53338,13 +53338,13 @@
 		(tags "SOD-323")
 		(property "Reference" "D422"
 			(hide no)
-			(at -6.834 0.0065 0)
+			(at -6.4812 -1.2788 0)
 			(layer "F.SilkS")
 			(uuid "bf933d41-4bda-5859-a9bb-d10c888e3eb9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -53673,13 +53673,13 @@
 		(tags "resistor")
 		(property "Reference" "R436"
 			(hide no)
-			(at 3.314 -0.0265 0)
+			(at 2.9612 0.0588 0)
 			(layer "F.SilkS")
 			(uuid "9462e7e1-041d-58d5-8361-4ab24c4a5d78")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -53888,13 +53888,13 @@
 		(tags "resistor")
 		(property "Reference" "R415"
 			(hide no)
-			(at 7.314 -0.4265 0)
+			(at 2.9612 0.0588 0)
 			(layer "F.SilkS")
 			(uuid "0bb444a7-bcf0-5b8a-aece-64ed569befc4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -54102,13 +54102,13 @@
 		(tags "resistor")
 		(property "Reference" "R631"
 			(hide no)
-			(at -0.9 -2.564 90)
+			(at 0.0388 -1.24 0)
 			(layer "F.SilkS")
 			(uuid "910c6e67-df84-5670-af7d-2ba6b85a3759")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -54317,13 +54317,13 @@
 		(tags "resistor")
 		(property "Reference" "R413"
 			(hide no)
-			(at 7.314 -4.0265 0)
+			(at 2.9612 0.0588 0)
 			(layer "F.SilkS")
 			(uuid "5c79776d-f4c4-57f4-9133-cf53a742b554")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -54532,13 +54532,13 @@
 		(tags "resistor")
 		(property "Reference" "R411"
 			(hide no)
-			(at 6.1235 2.164 90)
+			(at 2.9612 0.0588 0)
 			(layer "F.SilkS")
 			(uuid "77c66746-c252-51aa-bca3-464430ea74a2")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -54746,13 +54746,13 @@
 		(tags "resistor")
 		(property "Reference" "R512"
 			(hide no)
-			(at -3.314 0.05 0)
+			(at -2.9612 -0.04 0)
 			(layer "F.SilkS")
 			(uuid "a5caa471-985d-5d49-a6de-06a1fad1d99e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -54960,13 +54960,13 @@
 		(tags "resistor")
 		(property "Reference" "R534"
 			(hide no)
-			(at 2.9375 -4.7735 90)
+			(at 2.0088 0.77 0)
 			(layer "F.SilkS")
 			(uuid "b0d52581-c3fe-5fd1-95c2-42989368c049")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -55175,13 +55175,13 @@
 		(tags "TSDSON-8 FL MOSFET")
 		(property "Reference" "Q431"
 			(hide no)
-			(at 0.0085 -4.068 0)
+			(at -0.0672 -3.6304 0)
 			(layer "F.SilkS")
 			(uuid "0eb24416-b43a-5e91-a1e6-e15c7dd65941")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -55534,13 +55534,13 @@
 		(tags "capacitor")
 		(property "Reference" "C701"
 			(hide no)
-			(at 1.538 4.25 90)
+			(at 1.19 -2.2304 0)
 			(layer "F.SilkS")
 			(uuid "3038c6b5-0cb6-54ec-aa74-3112f00bf466")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -55749,13 +55749,13 @@
 		(tags "TSDSON-8 FL MOSFET")
 		(property "Reference" "Q421"
 			(hide no)
-			(at -0.5915 4.132 0)
+			(at -0.4672 3.7696 0)
 			(layer "F.SilkS")
 			(uuid "77346de1-47ac-53fd-b2df-81df6b45a357")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -56108,13 +56108,13 @@
 		(tags "resistor")
 		(property "Reference" "R525"
 			(hide no)
-			(at 6.686 -3.15 0)
+			(at -0.99 2.1888 90)
 			(layer "F.SilkS")
 			(uuid "f43d8067-6075-5b3a-a74b-43ae2a2f5a11")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -56323,13 +56323,13 @@
 		(tags "TSDSON-8 FL MOSFET")
 		(property "Reference" "Q432"
 			(hide no)
-			(at -0.0085 -4.082 0)
+			(at 0.0672 -3.7196 0)
 			(layer "F.SilkS")
 			(uuid "3db7c3cc-2b5b-53d0-96b3-08e0001d43ea")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -56683,13 +56683,13 @@
 		(tags "resistor")
 		(property "Reference" "R423"
 			(hide no)
-			(at 7.314 -0.0265 0)
+			(at 6.1612 0.8588 0)
 			(layer "F.SilkS")
 			(uuid "bb517aa6-0049-5655-81f9-368ae4ca5044")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -56898,13 +56898,13 @@
 		(tags "LQFP QFP")
 		(property "Reference" "U601"
 			(hide no)
-			(at 0.08 -2.642 0)
+			(at -4.21 0.0004 0)
 			(layer "F.SilkS")
 			(uuid "4e31b77c-4935-58c5-9cc0-dc99f219c093")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -58679,13 +58679,13 @@
 		(tags "resistor")
 		(property "Reference" "R414"
 			(hide no)
-			(at 3.2625 0.0265 0)
+			(at 2.82 -0.0588 0)
 			(layer "F.SilkS")
 			(uuid "b689251e-d420-56e2-a895-2aa14dafb550")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -58893,13 +58893,13 @@
 		(tags "resistor")
 		(property "Reference" "R301"
 			(hide no)
-			(at -5.714 -0.35 0)
+			(at -5.3612 -0.24 0)
 			(layer "F.SilkS")
 			(uuid "e2d647ed-811c-58b0-95b4-25b305c7f7ca")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -59108,13 +59108,13 @@
 		(tags "VSSOP SO JEDEC-MO-187-AA Texas_DGK0008A")
 		(property "Reference" "U502"
 			(hide no)
-			(at -3.8 -0.008 90)
+			(at 1.1196 5.54 0)
 			(layer "F.SilkS")
 			(uuid "b53ae342-760d-55fc-aaa9-dbba57c9e854")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -59610,13 +59610,13 @@
 		(tags "resistor")
 		(property "Reference" "R545"
 			(hide no)
-			(at -5.114 3.8265 0)
+			(at -1.2088 5.5888 90)
 			(layer "F.SilkS")
 			(uuid "e56c58d1-dcf6-526a-8bf2-6d2511ad8118")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -59824,13 +59824,13 @@
 		(tags "capacitor")
 		(property "Reference" "C802"
 			(hide no)
-			(at 0.1 2.612 0)
+			(at -0.01 2.3696 0)
 			(layer "F.SilkS")
 			(uuid "598156e6-77b5-58f0-a0d1-cc121602f193")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -60039,13 +60039,13 @@
 		(tags "resistor")
 		(property "Reference" "R431"
 			(hide no)
-			(at 7.314 -0.0265 0)
+			(at 6.3612 -0.1412 0)
 			(layer "F.SilkS")
 			(uuid "132110b6-892c-52c8-8922-9aca839791a3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -60253,13 +60253,13 @@
 		(tags "resistor")
 		(property "Reference" "R542"
 			(hide no)
-			(at 0.314 -4.6265 0)
+			(at -0.0388 -1.3412 0)
 			(layer "F.SilkS")
 			(uuid "05f0e4d8-61c1-519e-b56f-20111cde741b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -60467,13 +60467,13 @@
 		(tags "resistor")
 		(property "Reference" "R812"
 			(hide no)
-			(at 2.086 -2.95 0)
+			(at 0.0388 -1.24 0)
 			(layer "F.SilkS")
 			(uuid "6f910077-3029-5d80-ba34-c4f61e443fb4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -60682,13 +60682,13 @@
 		(tags "net tie")
 		(property "Reference" "NT404"
 			(hide no)
-			(at -4.4125 -0.1315 0)
+			(at -4.051 -1.2462 0)
 			(layer "F.SilkS")
 			(uuid "93440909-2e31-5bcc-a51d-2c55c45fb3e8")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -60834,13 +60834,13 @@
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U204"
 			(hide no)
-			(at -7.6115 -1.2565 90)
+			(at -7.4492 -0.3712 90)
 			(layer "F.SilkS")
 			(uuid "f3998c07-31c5-5af5-9ebc-563859221ac8")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -61283,13 +61283,13 @@
 		(tags "resistor")
 		(property "Reference" "R712"
 			(hide no)
-			(at -0.114 1.45 0)
+			(at -3.1612 2.56 0)
 			(layer "F.SilkS")
 			(uuid "dc5af7fb-31ec-5188-bdde-761eae6d4c61")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -61497,13 +61497,13 @@
 		(tags "resistor")
 		(property "Reference" "R304"
 			(hide no)
-			(at -5.7375 0.0265 0)
+			(at -5.38 -0.0588 0)
 			(layer "F.SilkS")
 			(uuid "3b935216-69d8-5d8b-80ef-3e4ae6af6883")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -61712,13 +61712,13 @@
 		(tags "CMS SOT")
 		(property "Reference" "U203"
 			(hide no)
-			(at 2.542 -4.22 0)
+			(at -0.5004 0.09 0)
 			(layer "F.SilkS")
 			(uuid "0827f1b8-40af-54f3-8f13-4f7af238df3d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -62061,13 +62061,13 @@
 		(tags "net tie")
 		(property "Reference" "NT406"
 			(hide no)
-			(at 1.7685 -5.736 90)
+			(at 4.7302 -2.6462 0)
 			(layer "F.SilkS")
 			(uuid "3fdf527f-f1d7-518b-b08b-9ec718798d97")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -62213,13 +62213,13 @@
 		(tags "capacitor")
 		(property "Reference" "C311"
 			(hide no)
-			(at 2.3 -2.588 0)
+			(at -1.01 -2.4304 0)
 			(layer "F.SilkS")
 			(uuid "1ab11fda-82d9-5e6b-9763-9aeb9e620d34")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -62427,13 +62427,13 @@
 		(tags "resistor")
 		(property "Reference" "R811"
 			(hide no)
-			(at -3.286 0.15 0)
+			(at -2.8388 0.04 0)
 			(layer "F.SilkS")
 			(uuid "b4ff0a9d-69c1-5bc4-a71b-69ce040a1924")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -62642,13 +62642,13 @@
 		(tags "wirewound power shielded")
 		(property "Reference" "L202"
 			(hide no)
-			(at 6.8615 -6.77 0)
+			(at 4.1952 1.34 0)
 			(layer "F.SilkS")
 			(uuid "2ed70bd1-3e7d-585b-ae3e-f941e2de1bc6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -63007,13 +63007,13 @@
 		(tags "capacitor")
 		(property "Reference" "C612"
 			(hide no)
-			(at 5.662 -3.95 0)
+			(at 6.6196 0.76 0)
 			(layer "F.SilkS")
 			(uuid "d6ab274e-9274-5392-83ce-247a3f5f45eb")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -63221,13 +63221,13 @@
 		(tags "capacitor")
 		(property "Reference" "C211"
 			(hide no)
-			(at 5.158 -0 90)
+			(at 5.01 -0.8804 0)
 			(layer "F.SilkS")
 			(uuid "40b5715a-c169-57ea-9021-d25cd6b82231")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -63435,13 +63435,13 @@
 		(tags "capacitor")
 		(property "Reference" "C531"
 			(hide no)
-			(at 5.138 -1.35 90)
+			(at 6.1804 3.36 90)
 			(layer "F.SilkS")
 			(uuid "cdc55e08-a560-5c2f-96ac-4514cde2a5d3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -63650,13 +63650,13 @@
 		(tags "capacitor")
 		(property "Reference" "C431"
 			(hide no)
-			(at -4.042 1.6065 90)
+			(at -2.7712 -0.0504 0)
 			(layer "F.SilkS")
 			(uuid "fee0e8eb-5e45-5406-81e0-56a80a9c021c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -63864,13 +63864,13 @@
 		(tags "capacitor")
 		(property "Reference" "C205"
 			(hide no)
-			(at 2.3 0.412 90)
+			(at -0.1804 -1.24 0)
 			(layer "F.SilkS")
 			(uuid "f2e8209c-846f-51be-8383-2732919d0e1e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -64079,13 +64079,13 @@
 		(tags "resistor")
 		(property "Reference" "R435"
 			(hide no)
-			(at 3.314 -0.0265 0)
+			(at 2.9612 0.0588 0)
 			(layer "F.SilkS")
 			(uuid "bcf77878-0370-5693-9e2c-019674b75a19")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -64298,8 +64298,8 @@
 			(uuid "6b1add27-db8d-5feb-a567-98c65dbfcffc")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -64507,13 +64507,13 @@
 		(tags "resistor")
 		(property "Reference" "R212"
 			(hide no)
-			(at -4.5 4.836 90)
+			(at 2.0388 -1.24 0)
 			(layer "F.SilkS")
 			(uuid "edfcc054-b1cd-5e3e-9fb2-cfab234a0734")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -64722,13 +64722,13 @@
 		(tags "SOD-323")
 		(property "Reference" "D411"
 			(hide no)
-			(at -6.834 -3.1935 0)
+			(at -3.6812 1.3212 0)
 			(layer "F.SilkS")
 			(uuid "da63e49a-f87d-5e26-a4d8-4c820043d356")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -65056,13 +65056,13 @@
 		(tags "capacitor")
 		(property "Reference" "C216"
 			(hide no)
-			(at -4.68 4.192 0)
+			(at -4.19 0.1496 0)
 			(layer "F.SilkS")
 			(uuid "fb957ddc-0be3-564c-bd2a-2bb550e41629")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 			)
 		)
@@ -65270,13 +65270,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP502"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "d71ed477-3bab-58f5-bca6-17a0a69f55c6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -65431,13 +65431,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP314"
 			(hide no)
-			(at -3.64 0.0935 0)
+			(at -3.088 -0.0212 0)
 			(layer "B.SilkS")
 			(uuid "36144568-865c-5cf3-ab60-ceea3253332a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -65592,13 +65592,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP907"
 			(hide no)
-			(at -0.04 -1.93 0)
+			(at -3.088 -0.04 0)
 			(layer "B.SilkS")
 			(uuid "83dc09b1-dbc8-5449-aeca-665067a3676c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -65753,13 +65753,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP304"
 			(hide no)
-			(at -3.29 0.0435 0)
+			(at 0.062 1.5288 0)
 			(layer "B.SilkS")
 			(uuid "817b16e6-c8fd-5f1e-8b36-1e8bff103144")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -65914,13 +65914,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP106"
 			(hide no)
-			(at -0.0635 -1.93 0)
+			(at -3.1068 -0.04 0)
 			(layer "B.SilkS")
 			(uuid "77bb00d2-d034-56a6-92ee-22af9529f9f2")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -66075,13 +66075,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP606"
 			(hide no)
-			(at -0.0635 -1.93 0)
+			(at -3.1068 -0.04 0)
 			(layer "B.SilkS")
 			(uuid "0f2323f2-3fde-545e-a38b-1b479daf15d7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -66236,13 +66236,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP604"
 			(hide no)
-			(at -3.29 0.0435 0)
+			(at 2.862 -0.0712 0)
 			(layer "B.SilkS")
 			(uuid "5b7616f1-c859-5aaf-b916-b1708aea9d07")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -66397,13 +66397,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP303"
 			(hide no)
-			(at -0.1135 -1.58 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "4d7cf883-2e83-57fe-95dc-00fb1a297529")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -66558,13 +66558,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP310"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "58da8165-012a-5a88-8d0a-f14ca24889a1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -66719,13 +66719,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP409"
 			(hide no)
-			(at 3.5365 -0.1065 0)
+			(at -3.1068 -0.0212 0)
 			(layer "B.SilkS")
 			(uuid "4d542769-56cb-52f9-8f90-2d6eb8e0c74e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -66880,13 +66880,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP207"
 			(hide no)
-			(at -0.04 -1.93 0)
+			(at -3.088 -0.04 0)
 			(layer "B.SilkS")
 			(uuid "8af4d1b6-ffc9-5645-9157-7ed404cc9c0f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -67041,13 +67041,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP302"
 			(hide no)
-			(at 0.0865 -1.58 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "fbfb2310-38b4-5262-82e6-8c2cd820dec4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -67202,13 +67202,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP202"
 			(hide no)
-			(at -0.0635 -1.93 0)
+			(at -3.1068 -0.04 0)
 			(layer "B.SilkS")
 			(uuid "3fe2a90c-6d6b-5b05-b450-2d9575bfddde")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -67363,13 +67363,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP503"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "dfab87c0-06fe-50f9-9d4d-19aebcd4fc07")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -67524,13 +67524,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP105"
 			(hide no)
-			(at -0.0635 -1.93 0)
+			(at -3.1068 -0.04 0)
 			(layer "B.SilkS")
 			(uuid "317af513-93af-5abb-be38-90e2fe0fbd3f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -67685,13 +67685,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP204"
 			(hide no)
-			(at -0.04 -1.9065 0)
+			(at -3.088 -0.0212 0)
 			(layer "B.SilkS")
 			(uuid "c8a2e97f-ac8c-563f-a647-fb46a6155f9a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -67846,13 +67846,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP702"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "93170223-13a6-57cf-8d10-3ad3730da429")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -68007,13 +68007,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP311"
 			(hide no)
-			(at 0.0865 -1.58 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "94d36147-afe1-58fa-a8c1-caf7a377aa43")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -68168,13 +68168,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP209"
 			(hide no)
-			(at 0.0865 -1.58 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "16a537ab-018a-5519-b4d4-330b2e939c70")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -68329,13 +68329,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP306"
 			(hide no)
-			(at 0.0865 -1.58 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "558a6790-6a2e-5f8f-b687-8c77e8ea6f4f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -68490,13 +68490,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP305"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at -0.1568 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "f6c81704-51cb-50d6-a0db-df30b945e56b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -68651,13 +68651,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP309"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "38e95983-55ae-54a1-a468-d752d77e5007")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -68812,13 +68812,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP505"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "7f07cb91-97bc-5a92-a93b-f179d1d7cf93")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -68973,13 +68973,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP208"
 			(hide no)
-			(at -0.0635 -1.93 0)
+			(at -3.1068 -0.04 0)
 			(layer "B.SilkS")
 			(uuid "b873f4e7-a76d-5b8b-a916-d10abd592ea9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -69134,13 +69134,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP905"
 			(hide no)
-			(at 0.0865 -1.58 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "aebdf7a6-6eaa-5d6a-927d-397df81cdb9a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -69295,13 +69295,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP906"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "9e689b37-d7c7-5fee-b67d-493cb65297f3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -69456,13 +69456,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP402"
 			(hide no)
-			(at -3.3135 0.0435 0)
+			(at 2.8432 -0.0712 0)
 			(layer "B.SilkS")
 			(uuid "af51c38d-d137-5035-80ae-8cb0871b594f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -69617,13 +69617,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP701"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "35b6afe1-f101-52c4-9282-240327b272e2")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -69778,13 +69778,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP405"
 			(hide no)
-			(at -3.3135 0.0435 0)
+			(at 2.8432 -0.0712 0)
 			(layer "B.SilkS")
 			(uuid "479394df-e217-5b41-8168-305327d0eebc")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -69939,13 +69939,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP504"
 			(hide no)
-			(at -3.29 0.0435 0)
+			(at 2.862 -0.0712 0)
 			(layer "B.SilkS")
 			(uuid "3169a67f-c336-504f-bac3-98596d54f464")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -70100,13 +70100,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP205"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "1f19ebc5-b1d8-5264-b272-897697dab1a3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -70261,13 +70261,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP407"
 			(hide no)
-			(at -3.29 0.0435 0)
+			(at 2.862 -0.0712 0)
 			(layer "B.SilkS")
 			(uuid "42665462-0dc6-5140-8454-6c8501aac696")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -70422,13 +70422,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP903"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 1.51 0)
 			(layer "B.SilkS")
 			(uuid "96788849-1553-5689-8b17-055905389c3f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -70583,13 +70583,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP605"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 1.51 0)
 			(layer "B.SilkS")
 			(uuid "54b28c7c-65dd-5d14-a447-148d6d9efc6c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -70744,13 +70744,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP408"
 			(hide no)
-			(at 3.5365 0.0935 0)
+			(at 3.0932 -0.0212 0)
 			(layer "B.SilkS")
 			(uuid "5188a063-8a77-59c6-8c51-ddea7ad6349f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -70905,13 +70905,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP404"
 			(hide no)
-			(at -3.29 0.0435 0)
+			(at 2.862 -0.0712 0)
 			(layer "B.SilkS")
 			(uuid "b3837700-9867-5225-8bf0-551fdf56a48c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -71066,13 +71066,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP802"
 			(hide no)
-			(at 3.2865 0.02 0)
+			(at 0.0432 1.51 0)
 			(layer "B.SilkS")
 			(uuid "79d9528a-9b6e-5f5c-90d5-00021690d6ad")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -71227,13 +71227,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP508"
 			(hide no)
-			(at -0.0635 -1.93 0)
+			(at -3.1068 -0.04 0)
 			(layer "B.SilkS")
 			(uuid "ce8dd9b0-ba7a-5036-957d-28f02caea9c7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -71388,13 +71388,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP705"
 			(hide no)
-			(at 0.0865 -1.58 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "e825e28e-f350-5ee5-b4da-6decb84c1188")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -71549,13 +71549,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP313"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 1.51 0)
 			(layer "B.SilkS")
 			(uuid "cb7e9617-c89f-531d-a827-c83c70d19da4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -71710,13 +71710,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP704"
 			(hide no)
-			(at 3.31 0.0435 0)
+			(at 2.862 -0.0712 0)
 			(layer "B.SilkS")
 			(uuid "d1be5032-d44f-589f-bdab-213b639587c8")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -71871,13 +71871,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP603"
 			(hide no)
-			(at 0.0865 -1.58 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "d99d0486-bc09-552f-9c92-e1714d5ded02")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -72032,13 +72032,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP607"
 			(hide no)
-			(at -0.04 -1.93 0)
+			(at 3.112 -0.04 0)
 			(layer "B.SilkS")
 			(uuid "cc5120d1-9986-59a7-aafe-98c6e7726f08")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -72193,13 +72193,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP403"
 			(hide no)
-			(at -3.3135 0.0435 0)
+			(at 2.8432 -0.0712 0)
 			(layer "B.SilkS")
 			(uuid "4b5f2427-eae4-58d3-ad38-519d0a769472")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -72354,13 +72354,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP602"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "c6a80a14-7368-57c2-ae6c-e93417edeb66")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -72515,13 +72515,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP804"
 			(hide no)
-			(at -3.29 0.0435 0)
+			(at 2.862 -0.0712 0)
 			(layer "B.SilkS")
 			(uuid "ac100c5e-10e6-5ac6-9e6e-bf816f62b70f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -72676,13 +72676,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP401"
 			(hide no)
-			(at -3.3135 0.0435 0)
+			(at 2.8432 -0.0712 0)
 			(layer "B.SilkS")
 			(uuid "a2861683-5d61-5a71-8e53-cd9a5b781acc")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -72837,13 +72837,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP706"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 2.8432 -0.29 0)
 			(layer "B.SilkS")
 			(uuid "fc60a272-e7c2-5c28-b74d-2f193bb3f47b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -72998,13 +72998,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP501"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "3082ab0a-0e2c-5c6b-bfe5-07956087fd66")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -73159,13 +73159,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP201"
 			(hide no)
-			(at -0.0635 -1.93 0)
+			(at 3.0932 -0.04 0)
 			(layer "B.SilkS")
 			(uuid "0c9f9c73-e8e7-576e-beb0-9b01be0f8fad")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -73320,13 +73320,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP101"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "843b757d-3abb-515c-b535-90f8a2852603")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -73481,13 +73481,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP104"
 			(hide no)
-			(at -3.29 0.0435 0)
+			(at 2.862 -0.0712 0)
 			(layer "B.SilkS")
 			(uuid "3676e0a5-2594-50ff-b1ae-ec98be280d4d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -73642,13 +73642,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP103"
 			(hide no)
-			(at -0.0635 -1.93 0)
+			(at -3.1068 -0.04 0)
 			(layer "B.SilkS")
 			(uuid "4f4185d5-4714-5cfd-8910-00d497a89e9e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -73803,13 +73803,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP901"
 			(hide no)
-			(at 0.0865 -1.58 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "6c437037-b799-59ce-911f-d17bbf2c4550")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -73964,13 +73964,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP506"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "6619e653-5240-5569-b7cf-1591e16692a8")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -74125,13 +74125,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP301"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "0f7c1546-8c02-5e7b-b556-34f008a396b2")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -74286,13 +74286,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP307"
 			(hide no)
-			(at -0.09 -1.58 0)
+			(at 0.062 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "b61714d3-6d3e-55c1-9d68-d4dfa10ef430")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -74447,13 +74447,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP203"
 			(hide no)
-			(at -0.0635 1.87 0)
+			(at -3.1068 -0.04 0)
 			(layer "B.SilkS")
 			(uuid "3ac65b59-ec97-5335-ba3d-8fbc66c59ea2")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -74608,13 +74608,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP312"
 			(hide no)
-			(at 0.0865 -1.58 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "427ae98b-42f4-5b7b-8ab5-1165546e237d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -74769,13 +74769,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP102"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 1.51 0)
 			(layer "B.SilkS")
 			(uuid "6a4ec1af-5bce-5cf2-a7df-05dfbd96e556")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -74930,13 +74930,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP601"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "91a4df79-7c75-5cad-a50e-54ce0697278d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -75091,13 +75091,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP904"
 			(hide no)
-			(at -3.29 0.4435 0)
+			(at 0.262 1.5288 0)
 			(layer "B.SilkS")
 			(uuid "999a3730-8644-5bb5-aa2f-b5bfc13645f3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -75252,13 +75252,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP707"
 			(hide no)
-			(at -0.04 -1.93 0)
+			(at 3.112 -0.04 0)
 			(layer "B.SilkS")
 			(uuid "ac3d175c-d1bd-549b-a19f-7680a1694dea")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -75413,13 +75413,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP703"
 			(hide no)
-			(at 0.0865 -1.58 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "6f3a2f87-7083-5ccf-a756-cdde1b54bcc6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -75574,13 +75574,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP803"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "6a311eaf-e695-5351-9dac-4f8a67859f69")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -75735,13 +75735,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP801"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "e857b660-09b3-5296-b800-22bd06fa3c6e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -75896,13 +75896,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP206"
 			(hide no)
-			(at -3.3135 0.02 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "fca5f169-d4ce-508e-96e7-011612d293bd")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -76057,13 +76057,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP507"
 			(hide no)
-			(at -3.29 0.02 0)
+			(at 2.862 -0.09 0)
 			(layer "B.SilkS")
 			(uuid "bab6e4bf-7017-5ed4-8511-7e6a6477e35c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -76218,13 +76218,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP406"
 			(hide no)
-			(at -3.3135 0.0435 0)
+			(at 2.8432 -0.0712 0)
 			(layer "B.SilkS")
 			(uuid "7609a327-0f18-50f4-903a-821b83136a1e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -76379,13 +76379,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP308"
 			(hide no)
-			(at 0.0865 -1.58 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "d996dcdc-abf4-5ff5-a507-6b55e533203e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -76540,13 +76540,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP805"
 			(hide no)
-			(at -0.0635 -1.93 0)
+			(at -3.1068 -0.04 0)
 			(layer "B.SilkS")
 			(uuid "77319e96-e9d2-5604-892d-91d51dc3b516")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)
@@ -76701,13 +76701,13 @@
 		(tags "test point SMD pad")
 		(property "Reference" "TP902"
 			(hide no)
-			(at 0.0865 -1.58 0)
+			(at 0.0432 -1.49 0)
 			(layer "B.SilkS")
 			(uuid "69e67b39-9399-5cd2-bf0c-92645af25a7c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
 				)
 				(justify mirror)
 			)

@@ -40,5 +40,5 @@ All other cuts in the bottom ground need a reason.
 |---|---|
 | FET land | Covers every lead of Infineon's outline drawing. Infineon's land drawing could not be downloaded. |
 | Motor current in the ground plane | R407's ground end is at the top left, the input's at the bottom left. The current stays left of the amplifiers. Check it on the routed board. |
-| References | Provisional. Some are under a chip or far from their part; `silk.py check` lists those with no clear spot. Place them after routing. |
+| References | Provisional. Some are under a chip or far from their part; `scripts/silk.py check` lists those with no clear spot. Place them after routing. |
 | Fiducials | None on the board: order edge rails with fiducials, or add three. |
