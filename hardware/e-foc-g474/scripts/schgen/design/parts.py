@@ -50,7 +50,7 @@ def C(sh, ref, key, x, y, n1, n2, purpose, rot=0, dnp=False):
 
 def active(sh, ref, mpn, lib_id, fp, x, y, purpose, rot=0, value=None, unit=1, mirror=None):
     row = ACTIVE[mpn]
-    hand = {"in_bom": False, "Assembly": "hand"} if row["assembly"] == "hand" else {}      # not in the assembler's files (D-045)
+    hand = {"hand": {"in_bom": False, "Assembly": "hand"}, "option": {"dnp": True}}.get(row["assembly"], {})   # D-045, D-047
     return sh.part(lib_id, ref, value or mpn, (x, y), rot, unit=unit, fp=fp, lcsc=row["lcsc"], mpn=row["mpn"],
                    mirror=mirror, Purpose=purpose, **hand)
 

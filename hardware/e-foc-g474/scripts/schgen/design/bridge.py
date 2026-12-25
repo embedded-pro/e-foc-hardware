@@ -90,12 +90,30 @@ def build(project, values):
     sh.label("GND", (drops[0], 193.04), (0, 1))
     sh.note(17.78, 200.66, ["Each phase current crosses its own shunt, then R407. R407 lifts the", "phase amplifiers' common mode by 0.1 V at 5 A."])
 
-    sh.box(124.46, 152.4, 203.2, 213.36, "Motor")
+    sh.box(124.46, 152.4, 251.46, 213.36, "Motor, with optional chokes")
+    for i, phase in enumerate("CBA"):
+        y = 167.64 + 17.78 * i
+        left, right = (142.24, y), (172.72, y)
+        link = active(sh, f"R{406 - i}", "HoT2512D-3W-0R", "Device:R", "Resistor_SMD:R_2512_6332Metric", 157.48, y,
+                      f"Phase {phase} link. Remove it to fit L{403 - i} (D-047)", rot=90, value="0R 70A")
+        link.fpos = (0, 2.54, None)
+        choke = active(sh, f"L{403 - i}", "TMPC1265HP-330MG-D", "Device:L", "e-foc-g474:L_TAI-TECH_TMPC1265_HandSolder", 157.48, y - 5.08,
+                       f"Phase {phase} choke for a motor with a low inductance (D-047)", rot=90, value="33u 8A")
+        choke.fpos = (0, -5.08, None)
+        a, b = (choke["1"], choke["2"]) if choke["1"].x < choke["2"].x else (choke["2"], choke["1"])
+        c, d = (link["1"], link["2"]) if link["1"].x < link["2"].x else (link["2"], link["1"])
+        sh.path(f"PH_{phase}", [left, (147.32, y), c])
+        sh.path(f"PH_{phase}", [(147.32, y), (147.32, y - 5.08), a])
+        sh.path(f"MOT_{phase}", [d, (167.64, y), right])
+        sh.path(f"MOT_{phase}", [b, (167.64, y - 5.08), (167.64, y)])
+        sh.label(f"PH_{phase}", left, (-1, 0))
+        sh.label(f"MOT_{phase}", right, (1, 0))
     j = active(sh, "J401", "DB128V-5.08-3P-GN-S", "Connector:Screw_Terminal_01x03",
-               "TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-03_1x03_P5.08mm_Horizontal", 172.72, 177.8,
+               "TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-03_1x03_P5.08mm_Horizontal", 218.44, 182.88,
                "Motor phases; A is next to the supply terminal (D-046)", value="Motor")
     j.fpos = (-1.27, -8.89, "left")
-    sh.nets(j, {"1": "PH_C", "2": "PH_B", "3": "PH_A"})
+    sh.nets(j, {"1": "MOT_C", "2": "MOT_B", "3": "MOT_A"})
+    sh.note(182.88, 200.66, ["The links are fitted, the chokes are not. To use the", "chokes, remove all three links first. The chokes", "stand on the bottom (D-047)."])
 
     sh.box(12.7, 218.44, 251.46, 284.48, "Notes and test points")
     sh.note(17.78, 226.06, [
@@ -104,6 +122,6 @@ def build(project, values):
         "Layout: at most 8 nH in each leg's loop, without the parts (S2). Its bypass pair closes the loop on SHUNT_COM, not GND: R407 is too far away (D-035). Gate loops return on the PHx or SRCx pin, not on GND."])
     test_points(sh, 27.94, 266.7, 401, ["PH_A", "PH_B", "PH_C", "SRC_A", "SRC_B", "SRC_C", "SHUNT_COM", "GND", "GND"], pitch=22.86)
     classes(sh, 262.89, 160.02, 13, {
-        "PWR_5A_90V": ["PH_A", "PH_B", "PH_C"], "PWR_5A": ["SRC_A", "SRC_B", "SRC_C", "SHUNT_COM"],
+        "PWR_5A_90V": ["PH_A", "PH_B", "PH_C", "MOT_A", "MOT_B", "MOT_C"], "PWR_5A": ["SRC_A", "SRC_B", "SRC_C", "SHUNT_COM"],
         "SIGNAL_90V": ["GHG_A", "GHG_B", "GHG_C", "GHG_A_OFF", "GHG_B_OFF", "GHG_C_OFF", "SNUB_A", "SNUB_B", "SNUB_C"], "SIGNAL": ["GLG_A", "GLG_B", "GLG_C", "GLG_A_OFF", "GLG_B_OFF", "GLG_C_OFF"]})
     return sh

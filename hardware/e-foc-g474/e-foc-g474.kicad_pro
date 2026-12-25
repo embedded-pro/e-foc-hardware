@@ -151,6 +151,15 @@
       "/4 Three-phase bridge and shunts/GLG_C_OFF": [
         "SIGNAL"
       ],
+      "/4 Three-phase bridge and shunts/MOT_A": [
+        "PWR_5A_90V"
+      ],
+      "/4 Three-phase bridge and shunts/MOT_B": [
+        "PWR_5A_90V"
+      ],
+      "/4 Three-phase bridge and shunts/MOT_C": [
+        "PWR_5A_90V"
+      ],
       "/4 Three-phase bridge and shunts/SHUNT_COM": [
         "PWR_5A"
       ],

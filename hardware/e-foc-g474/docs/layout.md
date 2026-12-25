@@ -8,10 +8,10 @@ The board file is the source for positions. This page gives the reasons, the own
 - CAN runs in line from J701 through D701 to U701. D601 stands between J601 and the MCU (D-043).
 - Power runs along the left and the bottom edge. The amplifiers are at the top. The MCU and the logic are on the right.
 - The legs are stacked in the order of the motor terminal, C to A. Leg B is mirrored, so SHUNT_COM and VBUS each join two legs.
-- PHx leaves each leg to the left, straight to its terminal, on the top layer.
+- PHx leaves each leg to the left, through its link to the terminal, on the top layer. The optional choke stands below the link, on the bottom (D-047).
 - U301 is turned so its outputs face the legs in the same order. The MCU is turned so its PWM pins face U301.
 - R407 is at the top, next to its amplifier.
-- Support parts sit at the pin they serve. No other part is in the bridge or under the bars. Test points are on the bottom (D-037).
+- Support parts sit at the pin they serve. No other part is in the bridge or under the bars. Test points and the optional chokes are on the bottom (D-037, D-047).
 
 ## Owner's work
 
@@ -22,6 +22,8 @@ The board file is the source for positions. This page gives the reasons, the own
 | Nets | Rule |
 |---|---|
 | VIN, VIN_F, VBUS, PHx, SRCx, SHUNT_COM | Pours on the top layer. PHx also cools the low-side FET: use the area. |
+| PHx and MOT_x to the chokes | Vias for 5 A next to each choke pad, on both sides. The choke pads end left of the bridge loops: do not enlarge them to the right. |
+| MOT_x | Pours on the top layer, from the links to J401. |
 | SHUNT_COM between the legs | One bar on the top layer, to the right of the bypass capacitors. |
 | VBUS to legs B and C | It must cross the SHUNT_COM bar: one short jump on the bottom layer, vias for 5 A at each end. |
 | GHG_x, GLG_x, PHx to U301 | Short, straight and horizontal on the bottom layer, under the VBUS and SHUNT_COM bars. Each GHG_x next to its PHx. |

@@ -14,6 +14,8 @@ Sources:
                  ASSUMPTION: Infineon's own land drawing could not be downloaded; check the land against it.
     K3-2380S-E1  Land pattern in the switch's drawing (C145837). Pad numbers are ours: 1-2-3 is the left column and
                  4-5-6 the right one, top to bottom; 2 and 5 are the commons, 1 and 4 close at the same end.
+    TMPC1265     Land in TAI-TECH's TMPC1265HP data sheet (C2880059): L 14.2, G 8.0, H 5.0 mm. The pads are longer on the
+                 outside, L 15.2 mm, so that a soldering iron reaches them (D-047).
 """
 import os
 import pathlib
@@ -153,6 +155,14 @@ def slide_switch():
                      [(-2.12, -3.72, 2.12, -3.72), (-2.12, 3.72, 2.12, 3.72), (-2.12, -3.72, -2.12, -2.8)])
 
 
+def choke():
+    pads = [pad(n, x, 0, 3.6, 5.0) for n, x in ((1, -5.8), (2, 5.8))]
+    return footprint(CHOKE, "TAI-TECH TMPC1265HP moulded inductor, 13.5 x 12.5 x 6.2 mm, longer pads for hand soldering; sources in "
+                     "scripts/make_library.py", "power inductor", "", (13.5, 12.5), (-7.85, -6.6, 7.85, 6.6), 7.6, pads,
+                     [(x, y, x, 2.8 if y > 0 else -2.8) for x in (-6.86, 6.86) for y in (-6.36, 6.36)]
+                     + [(-6.86, y, 6.86, y) for y in (-6.36, 6.36)])
+
+
 def hsop():
     """KiCad's HSOP-8 with larger thermal vias."""
     share = pathlib.Path(os.environ.get("KICAD10_FOOTPRINT_DIR", "/usr/share/kicad/footprints"))
@@ -164,6 +174,7 @@ def hsop():
 
 
 HSOP = "HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias0.3mm"
+CHOKE = "L_TAI-TECH_TMPC1265_HandSolder"
 SW_X, SW_PAD = 2.5, (2.0, 0.8)
 SYM_TABLE = f"""(sym_lib_table
 \t(version 7)
@@ -183,6 +194,7 @@ def main():
              pretty / "Infineon_TSDSON-8FL_3.3x3.3mm_P0.65mm.kicad_mod": tsdson(),
              pretty / f"{HSOP}.kicad_mod": hsop(),
              pretty / "SW_DPDT_Slide_K3-2380S-E1.kicad_mod": slide_switch(),
+             pretty / f"{CHOKE}.kicad_mod": choke(),
              OUT / "sym-lib-table": SYM_TABLE, OUT / "fp-lib-table": FP_TABLE}
     stale = [p for p, text in files.items() if not p.exists() or p.read_text(encoding="utf-8") != text]
     if "--check" in sys.argv:

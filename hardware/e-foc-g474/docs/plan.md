@@ -63,6 +63,7 @@ capacitor, L201 and L202 in a short, a shorted encoder cable, and the current am
    - [x] Board file, outline, fab rules and proposed anchors (`docs/layout.md`). The placement led to D-035, accepted by the owner (2026-12-24).
    - [x] Owner locked the anchors as proposed (2026-12-24). The other parts are placed; the driver changed (D-036, accepted by the owner 2026-12-24). U301 moved 2 mm to the right at the owner's request, so the bootstrap capacitors fit at its pins.
    - [x] Board enlarged at the owner's request (2026-12-25, D-041). The anchors moved to fit and are locked again; the bridge moved as one block. The CAN transceiver and the SWD clamp changed (D-042, D-043).
+   - [x] Optional motor chokes and their links added (D-047). No other part on the top moved.
    - [x] Connectors moved to maxon's order and two LEDs removed (D-044 to D-046), after the owner accepted the earlier placement. The owner accepted the change (2026-12-25).
 1. [ ] Owner routes the critical nets (`docs/layout.md`).
 2. Add the board to the CI matrices.
