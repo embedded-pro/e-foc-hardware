@@ -94604,12 +94604,124 @@
 		(uuid "37123550-7f26-4efb-afaf-f70e273f44bd")
 	)
 	(segment
+		(start 182.975 178.7)
+		(end 183.475 178.2)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/1 Power entry and protection/BLK_B")
+		(uuid "3e0cf52d-9819-4a90-809a-6267d6e9b6b0")
+	)
+	(segment
+		(start 197.4 184.4)
+		(end 197.9 184.9)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/1 Power entry and protection/BLK_B")
+		(uuid "4764d56b-a466-482a-bff3-e66c0d7927f2")
+	)
+	(segment
+		(start 185.2 178.2)
+		(end 185.7 178.7)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/1 Power entry and protection/BLK_B")
+		(uuid "54a5461c-7785-4f9d-ac7f-06b3dd6e390c")
+	)
+	(segment
+		(start 182.975 179.4)
+		(end 182.975 178.7)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/1 Power entry and protection/BLK_B")
+		(uuid "586bcf89-6482-4d3c-ba7c-38654cc138bf")
+	)
+	(segment
+		(start 185.7 178.7)
+		(end 185.7 181.5)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/1 Power entry and protection/BLK_B")
+		(uuid "599b1bb0-e3f3-4dc1-a6a7-df1cebb6dc5a")
+	)
+	(segment
+		(start 187.5 184.4)
+		(end 197.4 184.4)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/1 Power entry and protection/BLK_B")
+		(uuid "797bd14e-e3da-4b77-8926-88d4b7d88a71")
+	)
+	(segment
+		(start 185.7 181.5)
+		(end 187 182.8)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/1 Power entry and protection/BLK_B")
+		(uuid "8aaeda52-964f-43fd-a981-213e225e74d1")
+	)
+	(segment
 		(start 182.975 179.4)
 		(end 182.975 180.85)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "/1 Power entry and protection/BLK_B")
 		(uuid "976bf5e3-a762-401d-ab34-3d06eba32d10")
+	)
+	(segment
+		(start 187 182.8)
+		(end 187 183.9)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/1 Power entry and protection/BLK_B")
+		(uuid "980e6149-fc86-4f2b-92ff-57a0fc23577d")
+	)
+	(segment
+		(start 197.9 184.9)
+		(end 197.9 187.2)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/1 Power entry and protection/BLK_B")
+		(uuid "b319edcd-6dd8-4d4b-afd0-3a96fe73ecb8")
+	)
+	(segment
+		(start 187 183.9)
+		(end 187.5 184.4)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/1 Power entry and protection/BLK_B")
+		(uuid "f7d99d6f-2da3-4e1d-a721-4550f3f4ef41")
+	)
+	(segment
+		(start 183.475 178.2)
+		(end 185.2 178.2)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/1 Power entry and protection/BLK_B")
+		(uuid "fbb3abe3-f289-4e4d-b122-2d1ba98963d3")
+	)
+	(segment
+		(start 195.5 185.9)
+		(end 191 185.9)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "VBUS")
+		(uuid "1985dba3-0f02-4dcd-a7fc-9324a924a3d0")
+	)
+	(segment
+		(start 196 186.4)
+		(end 195.5 185.9)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "VBUS")
+		(uuid "784f3c19-07f5-4d1c-ab2d-cc9dbe65ef72")
+	)
+	(segment
+		(start 196 187.2)
+		(end 196 186.4)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "VBUS")
+		(uuid "efbf8b61-c6a6-451b-9929-09559d90053d")
 	)
 	(via
 		(at 192.3 193.9)
@@ -103379,7 +103491,7 @@
 		(net "ISB_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30260)
+		(priority 30261)
 		(attr
 			(teardrop
 				(type padvia)
@@ -103420,7 +103532,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30480)
+		(priority 30483)
 		(attr
 			(teardrop
 				(type padvia)
@@ -103459,7 +103571,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30360)
+		(priority 30363)
 		(attr
 			(teardrop
 				(type padvia)
@@ -103537,7 +103649,7 @@
 		(net "/1 Power entry and protection/PFET_G")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30456)
+		(priority 30459)
 		(attr
 			(teardrop
 				(type padvia)
@@ -103581,7 +103693,7 @@
 		(net "/3 Gate driver/BST_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30323)
+		(priority 30326)
 		(attr
 			(teardrop
 				(type padvia)
@@ -103750,7 +103862,7 @@
 		(net "/4 Three-phase bridge and shunts/SRC_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30380)
+		(priority 30383)
 		(attr
 			(teardrop
 				(type padvia)
@@ -103790,7 +103902,7 @@
 		(net "ISB_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30451)
+		(priority 30454)
 		(attr
 			(teardrop
 				(type padvia)
@@ -103866,7 +103978,7 @@
 		(net "PH_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30341)
+		(priority 30344)
 		(attr
 			(teardrop
 				(type padvia)
@@ -104115,10 +104227,48 @@
 		)
 	)
 	(zone
+		(net "VBUS")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30290)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 195.725997 186.338129) (xy 195.85 186.4) (xy 195.832358 186.434393) (xy 195.801591 186.458766)
+				(xy 195.743934 186.506434) (xy 196 187.201) (xy 196.256066 186.506434) (xy 196.198409 186.458766)
+				(xy 196.16367 186.430385) (xy 196.15 186.4) (xy 196.106066 186.293934) (xy 195.938129 186.125997)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 195.946402 186.13427) (xy 196.10442 186.292288) (xy 196.106956 186.296084) (xy 196.149993 186.399986)
+				(xy 196.163668 186.430382) (xy 196.163671 186.430386) (xy 196.198409 186.458766) (xy 196.198462 186.45881)
+				(xy 196.249674 186.50115) (xy 196.253867 186.509062) (xy 196.253197 186.514214) (xy 196.010978 187.171222)
+				(xy 196.004901 187.177799) (xy 195.995953 187.178153) (xy 195.989376 187.172076) (xy 195.989022 187.171222)
+				(xy 195.746802 186.514214) (xy 195.747156 186.505266) (xy 195.750325 186.50115) (xy 195.801538 186.45881)
+				(xy 195.801652 186.458716) (xy 195.832358 186.434393) (xy 195.840949 186.417643) (xy 195.85 186.400001)
+				(xy 195.849999 186.4) (xy 195.85 186.4) (xy 195.740534 186.345382) (xy 195.734662 186.338622) (xy 195.735289 186.329689)
+				(xy 195.737482 186.326643) (xy 195.929856 186.13427) (xy 195.938129 186.130843)
+			)
+		)
+	)
+	(zone
 		(net "/3 Gate driver/VBOOT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30410)
+		(priority 30413)
 		(attr
 			(teardrop
 				(type padvia)
@@ -104291,7 +104441,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_EN")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30453)
+		(priority 30456)
 		(attr
 			(teardrop
 				(type padvia)
@@ -104371,7 +104521,7 @@
 		(net "PH_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30364)
+		(priority 30367)
 		(attr
 			(teardrop
 				(type padvia)
@@ -104413,7 +104563,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30351)
+		(priority 30354)
 		(attr
 			(teardrop
 				(type padvia)
@@ -104744,7 +104894,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30492)
+		(priority 30495)
 		(attr
 			(teardrop
 				(type padvia)
@@ -104824,7 +104974,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30365)
+		(priority 30368)
 		(attr
 			(teardrop
 				(type padvia)
@@ -104866,7 +105016,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30414)
+		(priority 30417)
 		(attr
 			(teardrop
 				(type padvia)
@@ -105116,7 +105266,7 @@
 		(net "/8 Encoder and Hall input/ENC_5V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30289)
+		(priority 30291)
 		(attr
 			(teardrop
 				(type padvia)
@@ -105155,7 +105305,7 @@
 		(net "/8 Encoder and Hall input/ENC_B_F")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30316)
+		(priority 30319)
 		(attr
 			(teardrop
 				(type padvia)
@@ -105271,7 +105421,7 @@
 		(net "/3 Gate driver/VBOOT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30465)
+		(priority 30468)
 		(attr
 			(teardrop
 				(type padvia)
@@ -105389,7 +105539,7 @@
 		(net "/8 Encoder and Hall input/ENC_B_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30273)
+		(priority 30274)
 		(attr
 			(teardrop
 				(type padvia)
@@ -105427,7 +105577,7 @@
 		(net "PWM_A_H")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30324)
+		(priority 30327)
 		(attr
 			(teardrop
 				(type padvia)
@@ -105468,7 +105618,7 @@
 		(net "/8 Encoder and Hall input/ENC_A_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30279)
+		(priority 30280)
 		(attr
 			(teardrop
 				(type padvia)
@@ -105507,7 +105657,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/VMID")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30466)
+		(priority 30469)
 		(attr
 			(teardrop
 				(type padvia)
@@ -105545,7 +105695,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30352)
+		(priority 30355)
 		(attr
 			(teardrop
 				(type padvia)
@@ -105635,7 +105785,7 @@
 		(net "ISB_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30449)
+		(priority 30452)
 		(attr
 			(teardrop
 				(type padvia)
@@ -105680,7 +105830,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30366)
+		(priority 30369)
 		(attr
 			(teardrop
 				(type padvia)
@@ -105762,7 +105912,7 @@
 		(net "/4 Three-phase bridge and shunts/SRC_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30367)
+		(priority 30370)
 		(attr
 			(teardrop
 				(type padvia)
@@ -105844,7 +105994,7 @@
 		(net "/3 Gate driver/BST_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30484)
+		(priority 30487)
 		(attr
 			(teardrop
 				(type padvia)
@@ -105932,7 +106082,7 @@
 		(net "VDDA")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30407)
+		(priority 30410)
 		(attr
 			(teardrop
 				(type padvia)
@@ -106090,7 +106240,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/VMID_DIV")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30308)
+		(priority 30311)
 		(attr
 			(teardrop
 				(type padvia)
@@ -106129,7 +106279,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30393)
+		(priority 30396)
 		(attr
 			(teardrop
 				(type padvia)
@@ -106167,7 +106317,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30388)
+		(priority 30391)
 		(attr
 			(teardrop
 				(type padvia)
@@ -106204,7 +106354,7 @@
 		(net "GL_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30396)
+		(priority 30399)
 		(attr
 			(teardrop
 				(type padvia)
@@ -106404,7 +106554,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPC_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30346)
+		(priority 30349)
 		(attr
 			(teardrop
 				(type padvia)
@@ -106443,7 +106593,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_EN")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30299)
+		(priority 30302)
 		(attr
 			(teardrop
 				(type padvia)
@@ -106481,7 +106631,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPA_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30281)
+		(priority 30282)
 		(attr
 			(teardrop
 				(type padvia)
@@ -106522,7 +106672,7 @@
 		(net "/8 Encoder and Hall input/ENC_B_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30476)
+		(priority 30479)
 		(attr
 			(teardrop
 				(type padvia)
@@ -106869,7 +107019,7 @@
 		(net "GL_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30394)
+		(priority 30397)
 		(attr
 			(teardrop
 				(type padvia)
@@ -106911,7 +107061,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_EN")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30307)
+		(priority 30310)
 		(attr
 			(teardrop
 				(type padvia)
@@ -107022,7 +107172,7 @@
 		(net "PWM_A_L")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30325)
+		(priority 30328)
 		(attr
 			(teardrop
 				(type padvia)
@@ -107139,7 +107289,7 @@
 		(net "PH_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30356)
+		(priority 30359)
 		(attr
 			(teardrop
 				(type padvia)
@@ -107222,7 +107372,7 @@
 		(net "GH_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30464)
+		(priority 30467)
 		(attr
 			(teardrop
 				(type padvia)
@@ -107260,7 +107410,7 @@
 		(net "+12V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30300)
+		(priority 30303)
 		(attr
 			(teardrop
 				(type padvia)
@@ -107338,7 +107488,7 @@
 		(net "ISB_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30261)
+		(priority 30262)
 		(attr
 			(teardrop
 				(type padvia)
@@ -107511,7 +107661,7 @@
 		(net "/8 Encoder and Hall input/ENC_Z_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30477)
+		(priority 30480)
 		(attr
 			(teardrop
 				(type padvia)
@@ -107550,7 +107700,7 @@
 		(net "/8 Encoder and Hall input/ENC_Z_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30285)
+		(priority 30286)
 		(attr
 			(teardrop
 				(type padvia)
@@ -107676,7 +107826,7 @@
 		(net "/8 Encoder and Hall input/ENC_A_F")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30268)
+		(priority 30269)
 		(attr
 			(teardrop
 				(type padvia)
@@ -107722,7 +107872,7 @@
 		(net "GH_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30383)
+		(priority 30386)
 		(attr
 			(teardrop
 				(type padvia)
@@ -107807,7 +107957,7 @@
 		(net "/8 Encoder and Hall input/ENC_Z_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30347)
+		(priority 30350)
 		(attr
 			(teardrop
 				(type padvia)
@@ -107886,7 +108036,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30493)
+		(priority 30496)
 		(attr
 			(teardrop
 				(type padvia)
@@ -107924,7 +108074,7 @@
 		(net "/8 Encoder and Hall input/ENC_A_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30349)
+		(priority 30352)
 		(attr
 			(teardrop
 				(type padvia)
@@ -107963,7 +108113,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30378)
+		(priority 30381)
 		(attr
 			(teardrop
 				(type padvia)
@@ -108042,7 +108192,7 @@
 		(net "IST_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30253)
+		(priority 30254)
 		(attr
 			(teardrop
 				(type padvia)
@@ -108083,7 +108233,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPB_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30343)
+		(priority 30346)
 		(attr
 			(teardrop
 				(type padvia)
@@ -108162,7 +108312,7 @@
 		(net "/1 Power entry and protection/BLK_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30272)
+		(priority 30273)
 		(attr
 			(teardrop
 				(type padvia)
@@ -108202,7 +108352,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30257)
+		(priority 30258)
 		(attr
 			(teardrop
 				(type padvia)
@@ -108334,7 +108484,7 @@
 		(net "ISB_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30443)
+		(priority 30446)
 		(attr
 			(teardrop
 				(type padvia)
@@ -108373,7 +108523,7 @@
 		(net "/1 Power entry and protection/PFET_G")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30435)
+		(priority 30438)
 		(attr
 			(teardrop
 				(type padvia)
@@ -108412,7 +108562,7 @@
 		(net "VDDA")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30335)
+		(priority 30338)
 		(attr
 			(teardrop
 				(type padvia)
@@ -108450,7 +108600,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/VMID")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30418)
+		(priority 30421)
 		(attr
 			(teardrop
 				(type padvia)
@@ -108555,7 +108705,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30387)
+		(priority 30390)
 		(attr
 			(teardrop
 				(type padvia)
@@ -108601,7 +108751,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPC_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30344)
+		(priority 30347)
 		(attr
 			(teardrop
 				(type padvia)
@@ -108641,7 +108791,7 @@
 		(net "/3 Gate driver/VBOOT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30405)
+		(priority 30408)
 		(attr
 			(teardrop
 				(type padvia)
@@ -108677,7 +108827,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_A_OFF")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30458)
+		(priority 30461)
 		(attr
 			(teardrop
 				(type padvia)
@@ -108798,7 +108948,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_EN")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30439)
+		(priority 30442)
 		(attr
 			(teardrop
 				(type padvia)
@@ -108873,7 +109023,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30368)
+		(priority 30371)
 		(attr
 			(teardrop
 				(type padvia)
@@ -109128,7 +109278,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30481)
+		(priority 30484)
 		(attr
 			(teardrop
 				(type padvia)
@@ -109167,7 +109317,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_SW")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30287)
+		(priority 30288)
 		(attr
 			(teardrop
 				(type padvia)
@@ -109504,7 +109654,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPT_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30286)
+		(priority 30287)
 		(attr
 			(teardrop
 				(type padvia)
@@ -109627,7 +109777,7 @@
 		(net "PWM_B_L")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30326)
+		(priority 30329)
 		(attr
 			(teardrop
 				(type padvia)
@@ -109668,7 +109818,7 @@
 		(net "/3 Gate driver/BST_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30432)
+		(priority 30435)
 		(attr
 			(teardrop
 				(type padvia)
@@ -109706,7 +109856,7 @@
 		(net "/8 Encoder and Hall input/ENC_Z_F")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30317)
+		(priority 30320)
 		(attr
 			(teardrop
 				(type padvia)
@@ -109907,7 +110057,7 @@
 		(net "/8 Encoder and Hall input/ENC_5V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30296)
+		(priority 30299)
 		(attr
 			(teardrop
 				(type padvia)
@@ -109946,7 +110096,7 @@
 		(net "/8 Encoder and Hall input/ENC_Z_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30274)
+		(priority 30275)
 		(attr
 			(teardrop
 				(type padvia)
@@ -109984,7 +110134,7 @@
 		(net "GL_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30483)
+		(priority 30486)
 		(attr
 			(teardrop
 				(type padvia)
@@ -110022,7 +110172,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_B_OFF")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30402)
+		(priority 30405)
 		(attr
 			(teardrop
 				(type padvia)
@@ -110099,7 +110249,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPC_OUT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30468)
+		(priority 30471)
 		(attr
 			(teardrop
 				(type padvia)
@@ -110219,7 +110369,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30494)
+		(priority 30497)
 		(attr
 			(teardrop
 				(type padvia)
@@ -110257,7 +110407,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPB_OUT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30467)
+		(priority 30470)
 		(attr
 			(teardrop
 				(type padvia)
@@ -110294,7 +110444,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30361)
+		(priority 30364)
 		(attr
 			(teardrop
 				(type padvia)
@@ -110374,7 +110524,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/VMID")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30386)
+		(priority 30389)
 		(attr
 			(teardrop
 				(type padvia)
@@ -110580,7 +110730,7 @@
 		(net "/8 Encoder and Hall input/ENC_B_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30318)
+		(priority 30321)
 		(attr
 			(teardrop
 				(type padvia)
@@ -110664,7 +110814,7 @@
 		(net "+3V3")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30415)
+		(priority 30418)
 		(attr
 			(teardrop
 				(type padvia)
@@ -110782,7 +110932,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPC_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30309)
+		(priority 30312)
 		(attr
 			(teardrop
 				(type padvia)
@@ -110943,7 +111093,7 @@
 		(net "/8 Encoder and Hall input/ENC_B_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30334)
+		(priority 30337)
 		(attr
 			(teardrop
 				(type padvia)
@@ -110982,7 +111132,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_C_OFF")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30459)
+		(priority 30462)
 		(attr
 			(teardrop
 				(type padvia)
@@ -111070,7 +111220,7 @@
 		(net "/1 Power entry and protection/BLK_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30339)
+		(priority 30342)
 		(attr
 			(teardrop
 				(type padvia)
@@ -111151,7 +111301,7 @@
 		(net "PH_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30485)
+		(priority 30488)
 		(attr
 			(teardrop
 				(type padvia)
@@ -111192,7 +111342,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30333)
+		(priority 30336)
 		(attr
 			(teardrop
 				(type padvia)
@@ -111229,7 +111379,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30353)
+		(priority 30356)
 		(attr
 			(teardrop
 				(type padvia)
@@ -111267,7 +111417,7 @@
 		(net "ISA_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30436)
+		(priority 30439)
 		(attr
 			(teardrop
 				(type padvia)
@@ -111349,7 +111499,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30369)
+		(priority 30372)
 		(attr
 			(teardrop
 				(type padvia)
@@ -111434,7 +111584,7 @@
 		(net "VDDA")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30350)
+		(priority 30353)
 		(attr
 			(teardrop
 				(type padvia)
@@ -111635,7 +111785,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPT_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30292)
+		(priority 30294)
 		(attr
 			(teardrop
 				(type padvia)
@@ -111676,7 +111826,7 @@
 		(net "/8 Encoder and Hall input/ENC_B_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30482)
+		(priority 30485)
 		(attr
 			(teardrop
 				(type padvia)
@@ -111715,7 +111865,7 @@
 		(net "/8 Encoder and Hall input/ENC_Z_F")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30291)
+		(priority 30293)
 		(attr
 			(teardrop
 				(type padvia)
@@ -111836,7 +111986,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30357)
+		(priority 30360)
 		(attr
 			(teardrop
 				(type padvia)
@@ -111873,7 +112023,7 @@
 		(net "ISA_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30255)
+		(priority 30256)
 		(attr
 			(teardrop
 				(type padvia)
@@ -111916,7 +112066,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPT_OUT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30382)
+		(priority 30385)
 		(attr
 			(teardrop
 				(type padvia)
@@ -111955,7 +112105,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30337)
+		(priority 30340)
 		(attr
 			(teardrop
 				(type padvia)
@@ -111992,7 +112142,7 @@
 		(net "/8 Encoder and Hall input/ENC_Z_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30478)
+		(priority 30481)
 		(attr
 			(teardrop
 				(type padvia)
@@ -112069,7 +112219,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPA_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30310)
+		(priority 30313)
 		(attr
 			(teardrop
 				(type padvia)
@@ -112197,7 +112347,7 @@
 		(net "PH_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30399)
+		(priority 30402)
 		(attr
 			(teardrop
 				(type padvia)
@@ -112237,7 +112387,7 @@
 		(net "ISA_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30256)
+		(priority 30257)
 		(attr
 			(teardrop
 				(type padvia)
@@ -112274,7 +112424,7 @@
 		(net "PH_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30370)
+		(priority 30373)
 		(attr
 			(teardrop
 				(type padvia)
@@ -112311,7 +112461,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/SPARE_OUT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30429)
+		(priority 30432)
 		(attr
 			(teardrop
 				(type padvia)
@@ -112353,7 +112503,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/VMID")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30419)
+		(priority 30422)
 		(attr
 			(teardrop
 				(type padvia)
@@ -112393,7 +112543,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30395)
+		(priority 30398)
 		(attr
 			(teardrop
 				(type padvia)
@@ -112431,7 +112581,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30389)
+		(priority 30392)
 		(attr
 			(teardrop
 				(type padvia)
@@ -112592,7 +112742,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30358)
+		(priority 30361)
 		(attr
 			(teardrop
 				(type padvia)
@@ -112760,6 +112910,46 @@
 		)
 	)
 	(zone
+		(net "/1 Power entry and protection/BLK_B")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30297)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 183.04571 178.523224) (xy 182.921967 178.646967) (xy 182.9 178.7) (xy 182.881414 178.760461)
+				(xy 182.820598 178.824806) (xy 182.770663 178.865106) (xy 182.633579 178.983579) (xy 182.975 179.401)
+				(xy 183.316421 178.983579) (xy 183.179337 178.865106) (xy 183.086405 178.783837) (xy 183.05961 178.743985)
+				(xy 183.05 178.7) (xy 183.151776 178.62929)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 183.053983 178.531497) (xy 183.141879 178.619393) (xy 183.145306 178.627666) (xy 183.141879 178.635939)
+				(xy 183.140282 178.637275) (xy 183.05 178.7) (xy 183.059609 178.743984) (xy 183.059611 178.743987)
+				(xy 183.086403 178.783835) (xy 183.086404 178.783836) (xy 183.086405 178.783837) (xy 183.179337 178.865106)
+				(xy 183.179357 178.865123) (xy 183.307805 178.976133) (xy 183.311824 178.984135) (xy 183.309211 178.992393)
+				(xy 182.984056 179.389928) (xy 182.976166 179.394162) (xy 182.967592 179.391576) (xy 182.965944 179.389928)
+				(xy 182.640788 178.992393) (xy 182.638202 178.983819) (xy 182.642193 178.976134) (xy 182.770532 178.865218)
+				(xy 182.770775 178.865015) (xy 182.820598 178.824806) (xy 182.881414 178.760461) (xy 182.899845 178.700503)
+				(xy 182.900209 178.699494) (xy 182.921077 178.649115) (xy 182.923609 178.645324) (xy 183.037437 178.531497)
+				(xy 183.04571 178.52807)
+			)
+		)
+	)
+	(zone
 		(net "/8 Encoder and Hall input/ENC_5V")
 		(layer "F.Cu")
 		(hatch none 0.1)
@@ -112825,18 +113015,20 @@
 				(xy 184.001324 181.802937) (xy 184.033299 181.810025) (xy 184.045446 181.813376) (xy 184.202292 181.865349)
 				(xy 184.301655 181.8755) (xy 184.898344 181.875499) (xy 184.898394 181.875499) (xy 184.898561 181.875489)
 				(xy 184.899667 181.875363) (xy 184.95276 181.86994) (xy 184.997708 181.865349) (xy 185.154562 181.813372)
-				(xy 185.166694 181.810027) (xy 185.198676 181.802937) (xy 185.225506 181.8) (xy 186.030808 181.8)
-				(xy 186.06574 181.805021) (xy 186.090984 181.812434) (xy 186.14373 181.84373) (xy 186.651073 182.351073)
-				(xy 186.672223 182.379325) (xy 186.684831 182.402414) (xy 186.7 182.461843) (xy 186.7 200.830808)
-				(xy 186.694976 200.865745) (xy 186.687564 200.890986) (xy 186.656269 200.94373) (xy 186.148926 201.451073)
-				(xy 186.120675 201.472222) (xy 186.097587 201.48483) (xy 186.038157 201.5) (xy 180.169192 201.5)
-				(xy 180.134256 201.494977) (xy 180.109014 201.487565) (xy 180.056269 201.456269) (xy 179.348926 200.748926)
-				(xy 179.327774 200.72067) (xy 179.315167 200.697581) (xy 179.3 200.638156) (xy 179.3 188.069191)
-				(xy 179.305022 188.034258) (xy 179.312434 188.009013) (xy 179.343728 187.956271) (xy 179.651076 187.648923)
-				(xy 179.679326 187.627775) (xy 179.702418 187.615167) (xy 179.761843 187.6) (xy 181 187.6) (xy 181.6 187)
-				(xy 181.6 182.369191) (xy 181.605022 182.334258) (xy 181.612434 182.309013) (xy 181.643728 182.256271)
-				(xy 182.051076 181.848923) (xy 182.079326 181.827775) (xy 182.102418 181.815167) (xy 182.161843 181.8)
-				(xy 183.974492 181.8)
+				(xy 185.166694 181.810027) (xy 185.198676 181.802937) (xy 185.225506 181.8) (xy 185.399771 181.8)
+				(xy 185.434703 181.805021) (xy 185.459947 181.812434) (xy 185.512693 181.84373) (xy 186.575573 182.90661)
+				(xy 186.596723 182.934862) (xy 186.609331 182.957951) (xy 186.6245 183.01738) (xy 186.6245 183.94943)
+				(xy 186.624499 183.94943) (xy 186.640148 184.007835) (xy 186.639543 184.033191) (xy 186.647203 184.042766)
+				(xy 186.657762 184.058226) (xy 186.675223 184.088469) (xy 186.68761 184.118373) (xy 186.695774 184.148838)
+				(xy 186.7 184.180935) (xy 186.7 200.830808) (xy 186.694976 200.865745) (xy 186.687564 200.890986)
+				(xy 186.656269 200.94373) (xy 186.148926 201.451073) (xy 186.120675 201.472222) (xy 186.097587 201.48483)
+				(xy 186.038157 201.5) (xy 180.169192 201.5) (xy 180.134256 201.494977) (xy 180.109014 201.487565)
+				(xy 180.056269 201.456269) (xy 179.348926 200.748926) (xy 179.327774 200.72067) (xy 179.315167 200.697581)
+				(xy 179.3 200.638156) (xy 179.3 188.069191) (xy 179.305022 188.034258) (xy 179.312434 188.009013)
+				(xy 179.343728 187.956271) (xy 179.651076 187.648923) (xy 179.679326 187.627775) (xy 179.702418 187.615167)
+				(xy 179.761843 187.6) (xy 181 187.6) (xy 181.6 187) (xy 181.6 182.369191) (xy 181.605022 182.334258)
+				(xy 181.612434 182.309013) (xy 181.643728 182.256271) (xy 182.051076 181.848923) (xy 182.079326 181.827775)
+				(xy 182.102418 181.815167) (xy 182.161843 181.8) (xy 183.974492 181.8)
 			)
 		)
 	)
@@ -112889,7 +113081,7 @@
 		(net "/3 Gate driver/BST_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30486)
+		(priority 30489)
 		(attr
 			(teardrop
 				(type padvia)
@@ -113048,7 +113240,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPA_OUT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30469)
+		(priority 30472)
 		(attr
 			(teardrop
 				(type padvia)
@@ -113200,7 +113392,7 @@
 		(net "VDDA")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30428)
+		(priority 30431)
 		(attr
 			(teardrop
 				(type padvia)
@@ -113277,7 +113469,7 @@
 		(net "PWM_B_H")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30282)
+		(priority 30283)
 		(attr
 			(teardrop
 				(type padvia)
@@ -113322,7 +113514,7 @@
 		(net "PWM_C_L")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30327)
+		(priority 30330)
 		(attr
 			(teardrop
 				(type padvia)
@@ -113363,7 +113555,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30371)
+		(priority 30374)
 		(attr
 			(teardrop
 				(type padvia)
@@ -113405,7 +113597,7 @@
 		(net "IST_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30444)
+		(priority 30447)
 		(attr
 			(teardrop
 				(type padvia)
@@ -113444,7 +113636,7 @@
 		(net "ISC_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30445)
+		(priority 30448)
 		(attr
 			(teardrop
 				(type padvia)
@@ -113483,7 +113675,7 @@
 		(net "ISA_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30437)
+		(priority 30440)
 		(attr
 			(teardrop
 				(type padvia)
@@ -113523,7 +113715,7 @@
 		(net "PH_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30487)
+		(priority 30490)
 		(attr
 			(teardrop
 				(type padvia)
@@ -113603,7 +113795,7 @@
 		(net "/4 Three-phase bridge and shunts/SRC_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30381)
+		(priority 30384)
 		(attr
 			(teardrop
 				(type padvia)
@@ -113723,7 +113915,7 @@
 		(net "ISC_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30446)
+		(priority 30449)
 		(attr
 			(teardrop
 				(type padvia)
@@ -113853,7 +114045,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30411)
+		(priority 30414)
 		(attr
 			(teardrop
 				(type padvia)
@@ -113931,7 +114123,7 @@
 		(net "PWM_B_L")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30298)
+		(priority 30301)
 		(attr
 			(teardrop
 				(type padvia)
@@ -114019,7 +114211,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPT_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30266)
+		(priority 30267)
 		(attr
 			(teardrop
 				(type padvia)
@@ -114066,7 +114258,7 @@
 		(net "GH_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30348)
+		(priority 30351)
 		(attr
 			(teardrop
 				(type padvia)
@@ -114104,7 +114296,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30359)
+		(priority 30362)
 		(attr
 			(teardrop
 				(type padvia)
@@ -114180,7 +114372,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/SPARE_OUT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30430)
+		(priority 30433)
 		(attr
 			(teardrop
 				(type padvia)
@@ -114310,7 +114502,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_EN")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30269)
+		(priority 30270)
 		(attr
 			(teardrop
 				(type padvia)
@@ -114507,7 +114699,7 @@
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 190.86574 184.405021) (xy 190.890984 184.412434) (xy 190.94373 184.44373) (xy 191.751073 185.251073)
+				(xy 191.24124 184.780521) (xy 191.266484 184.787934) (xy 191.31923 184.81923) (xy 191.751073 185.251073)
 				(xy 191.772223 185.279325) (xy 191.784831 185.302414) (xy 191.8 185.361843) (xy 191.8 189.7) (xy 192.3 190.2)
 				(xy 196.380396 190.2) (xy 196.413108 190.204393) (xy 196.444105 190.212872) (xy 196.474502 190.225744)
 				(xy 196.474509 190.225748) (xy 196.539602 190.264244) (xy 196.556709 190.269214) (xy 196.581208 190.276332)
@@ -114601,8 +114793,8 @@
 				(xy 187.78134 191.96479) (xy 187.65729 192.08884) (xy 187.565187 192.238162) (xy 187.565152 192.23827)
 				(xy 187.5203 192.373623) (xy 187.511852 192.386569) (xy 187.510365 192.40113) (xy 187.509542 192.407381)
 				(xy 187.509359 192.410976) (xy 187.4995 192.507473) (xy 187.2 192.507473) (xy 187.2 185.269191)
-				(xy 187.205022 185.234258) (xy 187.212434 185.209013) (xy 187.243728 185.156271) (xy 187.951076 184.448923)
-				(xy 187.979326 184.427775) (xy 188.002418 184.415167) (xy 188.061843 184.4) (xy 190.830808 184.4)
+				(xy 187.205022 185.234258) (xy 187.212434 185.209013) (xy 187.243728 185.156271) (xy 187.575576 184.824423)
+				(xy 187.603826 184.803275) (xy 187.626918 184.790667) (xy 187.686343 184.7755) (xy 191.206308 184.7755)
 			)
 		)
 	)
@@ -114648,7 +114840,7 @@
 		(net "GL_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30390)
+		(priority 30393)
 		(attr
 			(teardrop
 				(type padvia)
@@ -114729,7 +114921,7 @@
 		(net "GL_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30460)
+		(priority 30463)
 		(attr
 			(teardrop
 				(type padvia)
@@ -114768,7 +114960,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPT_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30293)
+		(priority 30295)
 		(attr
 			(teardrop
 				(type padvia)
@@ -114809,7 +115001,7 @@
 		(net "/1 Power entry and protection/PFET_G")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30438)
+		(priority 30441)
 		(attr
 			(teardrop
 				(type padvia)
@@ -114935,7 +115127,7 @@
 		(net "/8 Encoder and Hall input/ENC_A_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30498)
+		(priority 30501)
 		(attr
 			(teardrop
 				(type padvia)
@@ -114972,7 +115164,7 @@
 		(net "/8 Encoder and Hall input/ENC_A_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30499)
+		(priority 30502)
 		(attr
 			(teardrop
 				(type padvia)
@@ -115010,7 +115202,7 @@
 		(net "GL_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30461)
+		(priority 30464)
 		(attr
 			(teardrop
 				(type padvia)
@@ -115049,7 +115241,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30319)
+		(priority 30322)
 		(attr
 			(teardrop
 				(type padvia)
@@ -115127,7 +115319,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/VMID")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30342)
+		(priority 30345)
 		(attr
 			(teardrop
 				(type padvia)
@@ -115166,7 +115358,7 @@
 		(net "GL_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30471)
+		(priority 30474)
 		(attr
 			(teardrop
 				(type padvia)
@@ -115204,7 +115396,7 @@
 		(net "PWM_C_H")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30275)
+		(priority 30276)
 		(attr
 			(teardrop
 				(type padvia)
@@ -115323,7 +115515,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30372)
+		(priority 30375)
 		(attr
 			(teardrop
 				(type padvia)
@@ -115360,7 +115552,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30280)
+		(priority 30281)
 		(attr
 			(teardrop
 				(type padvia)
@@ -115398,7 +115590,7 @@
 		(net "PWM_A_L")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30303)
+		(priority 30306)
 		(attr
 			(teardrop
 				(type padvia)
@@ -115438,7 +115630,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30315)
+		(priority 30318)
 		(attr
 			(teardrop
 				(type padvia)
@@ -115597,7 +115789,7 @@
 		(net "/3 Gate driver/BST_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30470)
+		(priority 30473)
 		(attr
 			(teardrop
 				(type padvia)
@@ -115763,7 +115955,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30336)
+		(priority 30339)
 		(attr
 			(teardrop
 				(type padvia)
@@ -115807,7 +115999,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_RT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30340)
+		(priority 30343)
 		(attr
 			(teardrop
 				(type padvia)
@@ -115890,7 +116082,7 @@
 		(net "ISC_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30262)
+		(priority 30263)
 		(attr
 			(teardrop
 				(type padvia)
@@ -115931,7 +116123,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30420)
+		(priority 30423)
 		(attr
 			(teardrop
 				(type padvia)
@@ -115971,7 +116163,7 @@
 		(net "IST_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30267)
+		(priority 30268)
 		(attr
 			(teardrop
 				(type padvia)
@@ -116054,7 +116246,7 @@
 		(net "/8 Encoder and Hall input/ENC_B_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30320)
+		(priority 30323)
 		(attr
 			(teardrop
 				(type padvia)
@@ -116225,7 +116417,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_SW")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30304)
+		(priority 30307)
 		(attr
 			(teardrop
 				(type padvia)
@@ -116262,7 +116454,7 @@
 		(net "PH_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30258)
+		(priority 30259)
 		(attr
 			(teardrop
 				(type padvia)
@@ -116338,7 +116530,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30270)
+		(priority 30271)
 		(attr
 			(teardrop
 				(type padvia)
@@ -116418,7 +116610,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30332)
+		(priority 30335)
 		(attr
 			(teardrop
 				(type padvia)
@@ -116497,7 +116689,7 @@
 		(net "/3 Gate driver/BST_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30297)
+		(priority 30300)
 		(attr
 			(teardrop
 				(type padvia)
@@ -116535,7 +116727,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30259)
+		(priority 30260)
 		(attr
 			(teardrop
 				(type padvia)
@@ -116620,7 +116812,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30354)
+		(priority 30357)
 		(attr
 			(teardrop
 				(type padvia)
@@ -116703,7 +116895,7 @@
 		(net "GH_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30384)
+		(priority 30387)
 		(attr
 			(teardrop
 				(type padvia)
@@ -116742,7 +116934,7 @@
 		(net "PGOOD_12V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30440)
+		(priority 30443)
 		(attr
 			(teardrop
 				(type padvia)
@@ -116819,7 +117011,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30416)
+		(priority 30419)
 		(attr
 			(teardrop
 				(type padvia)
@@ -116858,7 +117050,7 @@
 		(net "PH_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30379)
+		(priority 30382)
 		(attr
 			(teardrop
 				(type padvia)
@@ -116894,7 +117086,7 @@
 		(net "/3 Gate driver/VBOOT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30421)
+		(priority 30424)
 		(attr
 			(teardrop
 				(type padvia)
@@ -116934,7 +117126,7 @@
 		(net "PGOOD_12V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30479)
+		(priority 30482)
 		(attr
 			(teardrop
 				(type padvia)
@@ -116973,7 +117165,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30422)
+		(priority 30425)
 		(attr
 			(teardrop
 				(type padvia)
@@ -117103,7 +117295,7 @@
 		(net "/3 Gate driver/VBOOT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30412)
+		(priority 30415)
 		(attr
 			(teardrop
 				(type padvia)
@@ -117225,7 +117417,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30290)
+		(priority 30292)
 		(attr
 			(teardrop
 				(type padvia)
@@ -117265,7 +117457,7 @@
 		(net "/8 Encoder and Hall input/ENC_A_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30283)
+		(priority 30284)
 		(attr
 			(teardrop
 				(type padvia)
@@ -117517,7 +117709,7 @@
 		(net "/3 Gate driver/BST_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30472)
+		(priority 30475)
 		(attr
 			(teardrop
 				(type padvia)
@@ -117556,7 +117748,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPB_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30345)
+		(priority 30348)
 		(attr
 			(teardrop
 				(type padvia)
@@ -117713,7 +117905,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/VMID")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30473)
+		(priority 30476)
 		(attr
 			(teardrop
 				(type padvia)
@@ -117752,7 +117944,7 @@
 		(net "ISB_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30447)
+		(priority 30450)
 		(attr
 			(teardrop
 				(type padvia)
@@ -117791,7 +117983,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30355)
+		(priority 30358)
 		(attr
 			(teardrop
 				(type padvia)
@@ -117829,7 +118021,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30263)
+		(priority 30264)
 		(attr
 			(teardrop
 				(type padvia)
@@ -117867,7 +118059,7 @@
 		(net "/3 Gate driver/BST_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30288)
+		(priority 30289)
 		(attr
 			(teardrop
 				(type padvia)
@@ -117913,7 +118105,7 @@
 		(net "/1 Power entry and protection/PFET_G")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30434)
+		(priority 30437)
 		(attr
 			(teardrop
 				(type padvia)
@@ -118053,7 +118245,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30495)
+		(priority 30498)
 		(attr
 			(teardrop
 				(type padvia)
@@ -118135,7 +118327,7 @@
 		(net "ISC_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30264)
+		(priority 30265)
 		(attr
 			(teardrop
 				(type padvia)
@@ -118245,7 +118437,7 @@
 		(net "TEMP_FET")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30276)
+		(priority 30277)
 		(attr
 			(teardrop
 				(type padvia)
@@ -118327,7 +118519,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30301)
+		(priority 30304)
 		(attr
 			(teardrop
 				(type padvia)
@@ -118370,7 +118562,7 @@
 		(net "GH_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30328)
+		(priority 30331)
 		(attr
 			(teardrop
 				(type padvia)
@@ -118412,7 +118604,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/VMID")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30305)
+		(priority 30308)
 		(attr
 			(teardrop
 				(type padvia)
@@ -118492,7 +118684,7 @@
 		(net "ISA_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30454)
+		(priority 30457)
 		(attr
 			(teardrop
 				(type padvia)
@@ -118614,7 +118806,7 @@
 		(net "/3 Gate driver/VBOOT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30423)
+		(priority 30426)
 		(attr
 			(teardrop
 				(type padvia)
@@ -118654,7 +118846,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30338)
+		(priority 30341)
 		(attr
 			(teardrop
 				(type padvia)
@@ -118811,7 +119003,7 @@
 		(net "IST_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30450)
+		(priority 30453)
 		(attr
 			(teardrop
 				(type padvia)
@@ -118856,7 +119048,7 @@
 		(net "ISC_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30441)
+		(priority 30444)
 		(attr
 			(teardrop
 				(type padvia)
@@ -118985,7 +119177,7 @@
 		(net "/4 Three-phase bridge and shunts/SRC_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30373)
+		(priority 30376)
 		(attr
 			(teardrop
 				(type padvia)
@@ -119027,7 +119219,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30265)
+		(priority 30266)
 		(attr
 			(teardrop
 				(type padvia)
@@ -119141,10 +119333,48 @@
 		)
 	)
 	(zone
+		(net "/1 Power entry and protection/BLK_B")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30251)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 197.825 186.1625) (xy 197.807026 186.235162) (xy 197.743215 186.332916) (xy 197.676945 186.428581)
+				(xy 197.611418 186.555097) (xy 197.9 187.201) (xy 198.188582 186.555097) (xy 198.112672 186.412349)
+				(xy 198.056785 186.332916) (xy 197.998571 186.246182) (xy 197.981283 186.205123) (xy 197.975 186.1625)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 197.973171 186.165927) (xy 197.976473 186.172494) (xy 197.981283 186.205122) (xy 197.981285 186.205129)
+				(xy 197.998569 186.246178) (xy 197.998572 186.246184) (xy 198.056791 186.332925) (xy 198.112253 186.411754)
+				(xy 198.113014 186.412993) (xy 198.185898 186.55005) (xy 198.186757 186.558963) (xy 198.18625 186.560316)
+				(xy 197.910682 187.177091) (xy 197.904179 187.183246) (xy 197.895227 187.183) (xy 197.889318 187.177091)
+				(xy 197.806798 186.992395) (xy 197.613716 186.560242) (xy 197.613471 186.551292) (xy 197.614001 186.550108)
+				(xy 197.676601 186.429244) (xy 197.677369 186.427969) (xy 197.688602 186.411754) (xy 197.743215 186.332916)
+				(xy 197.807026 186.235162) (xy 197.822801 186.17139) (xy 197.828115 186.164182) (xy 197.834159 186.1625)
+				(xy 197.964898 186.1625)
+			)
+		)
+	)
+	(zone
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30362)
+		(priority 30365)
 		(attr
 			(teardrop
 				(type padvia)
@@ -119396,7 +119626,7 @@
 		(net "PH_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30295)
+		(priority 30298)
 		(attr
 			(teardrop
 				(type padvia)
@@ -119438,7 +119668,7 @@
 		(net "GH_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30322)
+		(priority 30325)
 		(attr
 			(teardrop
 				(type padvia)
@@ -119560,7 +119790,7 @@
 		(net "IST_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30448)
+		(priority 30451)
 		(attr
 			(teardrop
 				(type padvia)
@@ -119763,7 +119993,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/VMID")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30413)
+		(priority 30416)
 		(attr
 			(teardrop
 				(type padvia)
@@ -119843,7 +120073,7 @@
 		(net "/8 Encoder and Hall input/ENC_A_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30431)
+		(priority 30434)
 		(attr
 			(teardrop
 				(type padvia)
@@ -119925,7 +120155,7 @@
 		(net "/3 Gate driver/VBOOT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30401)
+		(priority 30404)
 		(attr
 			(teardrop
 				(type padvia)
@@ -119962,7 +120192,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_C_OFF")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30403)
+		(priority 30406)
 		(attr
 			(teardrop
 				(type padvia)
@@ -120002,7 +120232,7 @@
 		(net "/8 Encoder and Hall input/ENC_A_F")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30321)
+		(priority 30324)
 		(attr
 			(teardrop
 				(type padvia)
@@ -120165,7 +120395,7 @@
 		(net "PWM_B_H")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30329)
+		(priority 30332)
 		(attr
 			(teardrop
 				(type padvia)
@@ -120206,7 +120436,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30496)
+		(priority 30499)
 		(attr
 			(teardrop
 				(type padvia)
@@ -120296,7 +120526,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/VMID")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30474)
+		(priority 30477)
 		(attr
 			(teardrop
 				(type padvia)
@@ -120335,7 +120565,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30424)
+		(priority 30427)
 		(attr
 			(teardrop
 				(type padvia)
@@ -120415,7 +120645,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_RT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30254)
+		(priority 30255)
 		(attr
 			(teardrop
 				(type padvia)
@@ -120452,7 +120682,7 @@
 		(net "/4 Three-phase bridge and shunts/SRC_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30374)
+		(priority 30377)
 		(attr
 			(teardrop
 				(type padvia)
@@ -120494,7 +120724,7 @@
 		(net "GL_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30397)
+		(priority 30400)
 		(attr
 			(teardrop
 				(type padvia)
@@ -120650,7 +120880,7 @@
 		(net "+12V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30302)
+		(priority 30305)
 		(attr
 			(teardrop
 				(type padvia)
@@ -120685,7 +120915,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/VMID")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30475)
+		(priority 30478)
 		(attr
 			(teardrop
 				(type padvia)
@@ -120809,7 +121039,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/VMID")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30425)
+		(priority 30428)
 		(attr
 			(teardrop
 				(type padvia)
@@ -120849,7 +121079,7 @@
 		(net "PH_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30375)
+		(priority 30378)
 		(attr
 			(teardrop
 				(type padvia)
@@ -120964,7 +121194,7 @@
 		(net "VDDA")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30408)
+		(priority 30411)
 		(attr
 			(teardrop
 				(type padvia)
@@ -121003,7 +121233,7 @@
 		(net "/4 Three-phase bridge and shunts/SRC_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30363)
+		(priority 30366)
 		(attr
 			(teardrop
 				(type padvia)
@@ -121045,7 +121275,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPA_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30252)
+		(priority 30253)
 		(attr
 			(teardrop
 				(type padvia)
@@ -121091,7 +121321,7 @@
 		(net "PWM_C_H")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30330)
+		(priority 30333)
 		(attr
 			(teardrop
 				(type padvia)
@@ -121128,7 +121358,7 @@
 		(net "/8 Encoder and Hall input/ENC_B_F")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30251)
+		(priority 30252)
 		(attr
 			(teardrop
 				(type padvia)
@@ -121206,7 +121436,7 @@
 		(net "/8 Encoder and Hall input/ENC_5V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30409)
+		(priority 30412)
 		(attr
 			(teardrop
 				(type padvia)
@@ -121293,7 +121523,7 @@
 		(net "GH_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30463)
+		(priority 30466)
 		(attr
 			(teardrop
 				(type padvia)
@@ -121622,7 +121852,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPB_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30311)
+		(priority 30314)
 		(attr
 			(teardrop
 				(type padvia)
@@ -121780,7 +122010,7 @@
 		(net "IST_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30452)
+		(priority 30455)
 		(attr
 			(teardrop
 				(type padvia)
@@ -121819,7 +122049,7 @@
 		(net "/8 Encoder and Hall input/ENC_Z_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30490)
+		(priority 30493)
 		(attr
 			(teardrop
 				(type padvia)
@@ -121855,7 +122085,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30391)
+		(priority 30394)
 		(attr
 			(teardrop
 				(type padvia)
@@ -122005,7 +122235,7 @@
 		(net "GL_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30313)
+		(priority 30316)
 		(attr
 			(teardrop
 				(type padvia)
@@ -122090,7 +122320,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_B_OFF")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30462)
+		(priority 30465)
 		(attr
 			(teardrop
 				(type padvia)
@@ -122130,7 +122360,7 @@
 		(net "/5 Current, bus voltage and temperature sensing/AMPA_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30312)
+		(priority 30315)
 		(attr
 			(teardrop
 				(type padvia)
@@ -122288,7 +122518,7 @@
 		(net "PH_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30488)
+		(priority 30491)
 		(attr
 			(teardrop
 				(type padvia)
@@ -122370,7 +122600,7 @@
 		(net "GH_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30406)
+		(priority 30409)
 		(attr
 			(teardrop
 				(type padvia)
@@ -122408,7 +122638,7 @@
 		(net "ISC_P")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30455)
+		(priority 30458)
 		(attr
 			(teardrop
 				(type padvia)
@@ -122489,7 +122719,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30376)
+		(priority 30379)
 		(attr
 			(teardrop
 				(type padvia)
@@ -122559,7 +122789,7 @@
 		(net "/8 Encoder and Hall input/ENC_5V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30271)
+		(priority 30272)
 		(attr
 			(teardrop
 				(type padvia)
@@ -123041,7 +123271,7 @@
 		(net "GH_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30385)
+		(priority 30388)
 		(attr
 			(teardrop
 				(type padvia)
@@ -123080,7 +123310,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_A_OFF")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30404)
+		(priority 30407)
 		(attr
 			(teardrop
 				(type padvia)
@@ -123204,7 +123434,7 @@
 		(net "+3V3")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30306)
+		(priority 30309)
 		(attr
 			(teardrop
 				(type padvia)
@@ -123327,7 +123557,7 @@
 		(net "GL_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30489)
+		(priority 30492)
 		(attr
 			(teardrop
 				(type padvia)
@@ -123365,7 +123595,7 @@
 		(net "PWM_C_L")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30277)
+		(priority 30278)
 		(attr
 			(teardrop
 				(type padvia)
@@ -123447,7 +123677,7 @@
 		(net "/3 Gate driver/VBOOT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30457)
+		(priority 30460)
 		(attr
 			(teardrop
 				(type padvia)
@@ -123570,7 +123800,7 @@
 		(net "/3 Gate driver/VBOOT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30400)
+		(priority 30403)
 		(attr
 			(teardrop
 				(type padvia)
@@ -123647,7 +123877,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30497)
+		(priority 30500)
 		(attr
 			(teardrop
 				(type padvia)
@@ -123685,7 +123915,7 @@
 		(net "/8 Encoder and Hall input/ENC_5V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30427)
+		(priority 30430)
 		(attr
 			(teardrop
 				(type padvia)
@@ -123724,7 +123954,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30377)
+		(priority 30380)
 		(attr
 			(teardrop
 				(type padvia)
@@ -123761,7 +123991,7 @@
 		(net "PGOOD_12V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30278)
+		(priority 30279)
 		(attr
 			(teardrop
 				(type padvia)
@@ -123994,7 +124224,7 @@
 		(net "/8 Encoder and Hall input/ENC_5V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30417)
+		(priority 30420)
 		(attr
 			(teardrop
 				(type padvia)
@@ -124246,7 +124476,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_BOOT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30331)
+		(priority 30334)
 		(attr
 			(teardrop
 				(type padvia)
@@ -124324,7 +124554,7 @@
 		(net "GL_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30433)
+		(priority 30436)
 		(attr
 			(teardrop
 				(type padvia)
@@ -124372,7 +124602,7 @@
 		(net "PWM_A_H")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30294)
+		(priority 30296)
 		(attr
 			(teardrop
 				(type padvia)
@@ -124412,7 +124642,7 @@
 		(net "GL_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30314)
+		(priority 30317)
 		(attr
 			(teardrop
 				(type padvia)
@@ -124451,7 +124681,7 @@
 		(net "ISA_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30442)
+		(priority 30445)
 		(attr
 			(teardrop
 				(type padvia)
@@ -124496,7 +124726,7 @@
 		(net "GL_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30392)
+		(priority 30395)
 		(attr
 			(teardrop
 				(type padvia)
@@ -124614,7 +124844,7 @@
 		(net "/8 Encoder and Hall input/ENC_Z_N")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30491)
+		(priority 30494)
 		(attr
 			(teardrop
 				(type padvia)
@@ -124650,7 +124880,7 @@
 		(net "GL_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30398)
+		(priority 30401)
 		(attr
 			(teardrop
 				(type padvia)
@@ -124690,7 +124920,7 @@
 		(net "/8 Encoder and Hall input/ENC_B_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30284)
+		(priority 30285)
 		(attr
 			(teardrop
 				(type padvia)
@@ -124902,7 +125132,7 @@
 		(net "+3V3")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30426)
+		(priority 30429)
 		(attr
 			(teardrop
 				(type padvia)
