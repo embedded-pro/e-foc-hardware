@@ -27,8 +27,9 @@ The board file is the source for positions. This page gives the reasons, the own
 | VIN, VIN_F, VBUS, PHx, SRCx, SHUNT_COM | Pours on the top layer. PHx also cools the low-side FET: use the area. |
 | SHUNT_COM between the legs | One bar on the top layer, to the right of the bypass capacitors. |
 | VBUS to the legs | One bar on the bottom layer, below the shunts, with vias for 5 A at each high side. Do not make it wider: it cuts the ground. |
-| GHG_x with PHx, GLG_x with SRCx | Pairs to the right of the bridge: over the VBUS bar on the top layer, under the SHUNT_COM bar on the bottom. Keep each pair together to its gate parts and to U301. |
-| ISx_P, ISx_N, IST_P, IST_N | Pairs from the net ties under the shunts. No other current in them. |
+| GHG_x with PHx, GLG_x with SRCx | Pairs to the right of the bridge: over the VBUS bar on the top layer, under the SHUNT_COM bar on the bottom. Keep each pair together to its gate parts. GHG_x and PHx change sides at the right vias: U301 has PHx above GH_x. |
+| GH_x with PHx, GL_x | GH_x and PHx on the top layer from the gate parts to U301. GL_x crosses them on the bottom layer. |
+| ISx_P, ISx_N, IST_P, IST_N | Pairs from the net ties under the shunts, on the bottom layer, to the gain resistors. No other current in them. |
 | BUCK12_SW, BUCK5_SW | Small top-layer areas, away from the amplifiers. |
 | HSE_IN, HSE_XTAL | Short, ground below, nothing across. |
 | CANH, CANL | A pair from J701 through D701 to U701, top layer. |
