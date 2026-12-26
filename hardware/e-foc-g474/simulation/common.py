@@ -29,7 +29,7 @@ ASSUMPTIONS = {
     "l_shunt": (1.5e-9, "2512 shunt with its pads"),
     "l_loop": ((4e-9, 8e-9), "Best case and layout limit (D-031) of the half-bridge loop on two layers, without the FET packages, the shunts and the capacitors"),
     "l_common": (12e-9, "SHUNT_COM from the farthest leg to R407, and its return in the plane (D-035): copper of the Phase 3 placement"),
-    "l_gate": (8e-9, "Gate track and return, about 10 mm"),
+    "l_gate": (20e-9, "Gate track and return from the FET to the gate parts right of SHUNT_COM, up to 18 mm, and on to U301"),
     "esr_c101": (20e-3, "PA80V220M12X17 data sheet, 100 kHz: the maximum"),
     "esl_c101": (10e-9, "12.5 x 17 mm radial capacitor"),
 }

@@ -5,6 +5,7 @@ One cycle at 50 V, from both gates off: high side on, load on, high side off, 0.
 side on. The load is a constant current: +5 A (out of the phase) makes the high side switch hard, -5 A the low side.
 The driver is a 5 ns conductance ramp to its supply and one to its return, each 12 V / peak current.
 U301 is JSMSEMI's DRV8300DPWR-JSM or TI's DRV8300DPWR (D-036): the corners cover both.
+The gate capacitors stand with the gate parts, at the driver's end of the gate track.
 The low side's return is U301's GND pin, so both shunts are in that gate loop. Bootstrap supply: 11.3 V.
 RLOOP and R?GD are for convergence: far above the inductors' impedance at the ringing frequency.
 Phase slew: 30 % to 70 % of 50 V, against TI's 2 V/ns (SLVSFG5D 7.3); JSMSEMI's allows 50 V/ns (its section 2). 10 % to 90 % hides the fast part: the loop
@@ -55,7 +56,7 @@ def netlist(loop, driver, die, current, temp, r_on, r_off, snubber, vbus, option
     extra = snubber or {}
     snub = f"RSN PH SN {extra['rs']}\nCSN SN SRC {extra['cs']}\n" if "cs" in extra else ""
     if "cgs" in extra:
-        snub += f"CGSH GH PH {extra['cgs']}\nCGSL GL SRC {extra['cgs']}\n"
+        snub += f"CGSH HG1 PH {extra['cgs']}\nCGSL LG1 SRC {extra['cgs']}\n"
     if "cgd" in extra:
         snub += f"CGDH GH DH {extra['cgd']}\nCGDL GL PH {extra['cgd']}\n"
     return common.include("infineon/bsz084n08ns5.lib") + f"""

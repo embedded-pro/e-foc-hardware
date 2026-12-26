@@ -19,10 +19,10 @@
       "FET": "low Vth",
       "I A": "+5",
       "\u00b0C": 25,
-      "fall V/ns": "1.54",
-      "rise V/ns": "1.31",
+      "fall V/ns": "1.60",
+      "rise V/ns": "1.54",
       "V_DS peak V": "54.8",
-      "held-off gate V": "1.48",
+      "held-off gate V": "1.47",
       "E_HS \u00b5J": "14.3",
       "E_LS \u00b5J": "5.6"
     },
@@ -32,11 +32,11 @@
       "FET": "low Vth",
       "I A": "+5",
       "\u00b0C": 100,
-      "fall V/ns": "1.54",
-      "rise V/ns": "1.54",
-      "V_DS peak V": "54.6",
+      "fall V/ns": "1.57",
+      "rise V/ns": "1.67",
+      "V_DS peak V": "54.7",
       "held-off gate V": "1.33",
-      "E_HS \u00b5J": "13.9",
+      "E_HS \u00b5J": "14.0",
       "E_LS \u00b5J": "4.9"
     },
     {
@@ -45,12 +45,12 @@
       "FET": "low Vth",
       "I A": "-5",
       "\u00b0C": 25,
-      "fall V/ns": "1.48",
-      "rise V/ns": "1.54",
-      "V_DS peak V": "54.9",
-      "held-off gate V": "1.45",
+      "fall V/ns": "1.63",
+      "rise V/ns": "1.60",
+      "V_DS peak V": "55.0",
+      "held-off gate V": "1.42",
       "E_HS \u00b5J": "5.8",
-      "E_LS \u00b5J": "13.9"
+      "E_LS \u00b5J": "14.0"
     },
     {
       "loop nH": "4",
@@ -58,12 +58,12 @@
       "FET": "low Vth",
       "I A": "-5",
       "\u00b0C": 100,
-      "fall V/ns": "1.67",
-      "rise V/ns": "1.54",
-      "V_DS peak V": "54.7",
-      "held-off gate V": "1.34",
+      "fall V/ns": "1.78",
+      "rise V/ns": "1.57",
+      "V_DS peak V": "54.9",
+      "held-off gate V": "1.36",
       "E_HS \u00b5J": "5.1",
-      "E_LS \u00b5J": "13.6"
+      "E_LS \u00b5J": "13.7"
     },
     {
       "loop nH": "4",
@@ -71,8 +71,8 @@
       "FET": "high Vth, high C",
       "I A": "+5",
       "\u00b0C": 100,
-      "fall V/ns": "1.31",
-      "rise V/ns": "0.67",
+      "fall V/ns": "1.33",
+      "rise V/ns": "0.68",
       "V_DS peak V": "54.3",
       "held-off gate V": "1.36",
       "E_HS \u00b5J": "21.0",
@@ -84,10 +84,10 @@
       "FET": "high Vth, high C",
       "I A": "-5",
       "\u00b0C": 100,
-      "fall V/ns": "0.76",
-      "rise V/ns": "1.31",
-      "V_DS peak V": "54.3",
-      "held-off gate V": "1.30",
+      "fall V/ns": "0.78",
+      "rise V/ns": "1.33",
+      "V_DS peak V": "54.4",
+      "held-off gate V": "1.29",
       "E_HS \u00b5J": "5.9",
       "E_LS \u00b5J": "20.1"
     },
@@ -97,12 +97,12 @@
       "FET": "low Vth",
       "I A": "+5",
       "\u00b0C": 25,
-      "fall V/ns": "1.54",
-      "rise V/ns": "1.31",
-      "V_DS peak V": "55.8",
-      "held-off gate V": "1.51",
+      "fall V/ns": "1.57",
+      "rise V/ns": "1.54",
+      "V_DS peak V": "55.0",
+      "held-off gate V": "1.57",
       "E_HS \u00b5J": "14.1",
-      "E_LS \u00b5J": "5.7"
+      "E_LS \u00b5J": "5.6"
     },
     {
       "loop nH": "8",
@@ -110,10 +110,10 @@
       "FET": "low Vth",
       "I A": "+5",
       "\u00b0C": 100,
-      "fall V/ns": "1.54",
-      "rise V/ns": "1.57",
-      "V_DS peak V": "55.7",
-      "held-off gate V": "1.35",
+      "fall V/ns": "1.57",
+      "rise V/ns": "1.86",
+      "V_DS peak V": "55.1",
+      "held-off gate V": "1.44",
       "E_HS \u00b5J": "13.8",
       "E_LS \u00b5J": "4.9"
     },
@@ -123,10 +123,10 @@
       "FET": "low Vth",
       "I A": "-5",
       "\u00b0C": 25,
-      "fall V/ns": "1.45",
-      "rise V/ns": "1.57",
-      "V_DS peak V": "56.3",
-      "held-off gate V": "1.50",
+      "fall V/ns": "1.78",
+      "rise V/ns": "1.60",
+      "V_DS peak V": "56.1",
+      "held-off gate V": "1.66",
       "E_HS \u00b5J": "5.8",
       "E_LS \u00b5J": "13.7"
     },
@@ -136,12 +136,12 @@
       "FET": "low Vth",
       "I A": "-5",
       "\u00b0C": 100,
-      "fall V/ns": "1.63",
-      "rise V/ns": "1.57",
-      "V_DS peak V": "56.1",
-      "held-off gate V": "1.39",
+      "fall V/ns": "1.90",
+      "rise V/ns": "1.60",
+      "V_DS peak V": "56.0",
+      "held-off gate V": "1.53",
       "E_HS \u00b5J": "5.1",
-      "E_LS \u00b5J": "13.4"
+      "E_LS \u00b5J": "13.5"
     },
     {
       "loop nH": "8",
@@ -149,10 +149,10 @@
       "FET": "high Vth, high C",
       "I A": "+5",
       "\u00b0C": 100,
-      "fall V/ns": "1.29",
-      "rise V/ns": "0.67",
-      "V_DS peak V": "55.1",
-      "held-off gate V": "1.37",
+      "fall V/ns": "1.33",
+      "rise V/ns": "0.68",
+      "V_DS peak V": "55.0",
+      "held-off gate V": "1.36",
       "E_HS \u00b5J": "20.8",
       "E_LS \u00b5J": "5.7"
     },
@@ -163,9 +163,9 @@
       "I A": "-5",
       "\u00b0C": 100,
       "fall V/ns": "0.77",
-      "rise V/ns": "1.31",
+      "rise V/ns": "1.33",
       "V_DS peak V": "55.5",
-      "held-off gate V": "1.31",
+      "held-off gate V": "1.30",
       "E_HS \u00b5J": "5.9",
       "E_LS \u00b5J": "20.0"
     }
@@ -174,22 +174,22 @@
     {
       "check": "PHx slew within TI's 2 V/ns, the lower limit of the two drivers (D-031)",
       "pass": true,
-      "detail": "1.67 V/ns at worst; with 47 \u03a9 (D-027) 11.4 V/ns"
+      "detail": "1.90 V/ns at worst; with 47 \u03a9 (D-027) 10.0 V/ns"
     },
     {
       "check": "Drain-source peak at 50 V, 5 A below 64 V (HW-DRV-005)",
       "pass": true,
-      "detail": "56.3 V; with 47 \u03a9 78.9 V"
+      "detail": "56.1 V; with 47 \u03a9 79.2 V"
     },
     {
       "check": "The held-off FET stays below its lowest threshold",
       "pass": true,
-      "detail": "0.55 V of margin at worst"
+      "detail": "0.41 V of margin at worst"
     },
     {
       "check": "Gate voltage on the die within \u00b120 V",
       "pass": true,
-      "detail": "-1.5 V to 12.1 V"
+      "detail": "-1.6 V to 12.1 V"
     },
     {
       "check": "High-side gate supply at 95 % duty above 6 V, where the FET's on-resistance is specified",

@@ -108,25 +108,25 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 
 | loop nH | driver | FET | I A | °C | fall V/ns | rise V/ns | V_DS peak V | held-off gate V | E_HS µJ | E_LS µJ |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 4 | strong | low Vth | +5 | 25 | 1.54 | 1.31 | 54.8 | 1.48 | 14.3 | 5.6 |
-| 4 | strong | low Vth | +5 | 100 | 1.54 | 1.54 | 54.6 | 1.33 | 13.9 | 4.9 |
-| 4 | strong | low Vth | -5 | 25 | 1.48 | 1.54 | 54.9 | 1.45 | 5.8 | 13.9 |
-| 4 | strong | low Vth | -5 | 100 | 1.67 | 1.54 | 54.7 | 1.34 | 5.1 | 13.6 |
-| 4 | weak | high Vth, high C | +5 | 100 | 1.31 | 0.67 | 54.3 | 1.36 | 21.0 | 5.7 |
-| 4 | weak | high Vth, high C | -5 | 100 | 0.76 | 1.31 | 54.3 | 1.30 | 5.9 | 20.1 |
-| 8 | strong | low Vth | +5 | 25 | 1.54 | 1.31 | 55.8 | 1.51 | 14.1 | 5.7 |
-| 8 | strong | low Vth | +5 | 100 | 1.54 | 1.57 | 55.7 | 1.35 | 13.8 | 4.9 |
-| 8 | strong | low Vth | -5 | 25 | 1.45 | 1.57 | 56.3 | 1.50 | 5.8 | 13.7 |
-| 8 | strong | low Vth | -5 | 100 | 1.63 | 1.57 | 56.1 | 1.39 | 5.1 | 13.4 |
-| 8 | weak | high Vth, high C | +5 | 100 | 1.29 | 0.67 | 55.1 | 1.37 | 20.8 | 5.7 |
-| 8 | weak | high Vth, high C | -5 | 100 | 0.77 | 1.31 | 55.5 | 1.31 | 5.9 | 20.0 |
+| 4 | strong | low Vth | +5 | 25 | 1.60 | 1.54 | 54.8 | 1.47 | 14.3 | 5.6 |
+| 4 | strong | low Vth | +5 | 100 | 1.57 | 1.67 | 54.7 | 1.33 | 14.0 | 4.9 |
+| 4 | strong | low Vth | -5 | 25 | 1.63 | 1.60 | 55.0 | 1.42 | 5.8 | 14.0 |
+| 4 | strong | low Vth | -5 | 100 | 1.78 | 1.57 | 54.9 | 1.36 | 5.1 | 13.7 |
+| 4 | weak | high Vth, high C | +5 | 100 | 1.33 | 0.68 | 54.3 | 1.36 | 21.0 | 5.7 |
+| 4 | weak | high Vth, high C | -5 | 100 | 0.78 | 1.33 | 54.4 | 1.29 | 5.9 | 20.1 |
+| 8 | strong | low Vth | +5 | 25 | 1.57 | 1.54 | 55.0 | 1.57 | 14.1 | 5.6 |
+| 8 | strong | low Vth | +5 | 100 | 1.57 | 1.86 | 55.1 | 1.44 | 13.8 | 4.9 |
+| 8 | strong | low Vth | -5 | 25 | 1.78 | 1.60 | 56.1 | 1.66 | 5.8 | 13.7 |
+| 8 | strong | low Vth | -5 | 100 | 1.90 | 1.60 | 56.0 | 1.53 | 5.1 | 13.5 |
+| 8 | weak | high Vth, high C | +5 | 100 | 1.33 | 0.68 | 55.0 | 1.36 | 20.8 | 5.7 |
+| 8 | weak | high Vth, high C | -5 | 100 | 0.77 | 1.33 | 55.5 | 1.30 | 5.9 | 20.0 |
 
 | Check | Result | |
 |---|---|---|
-| PHx slew within TI's 2 V/ns, the lower limit of the two drivers (D-031) | 1.67 V/ns at worst; with 47 Ω (D-027) 11.4 V/ns | PASS |
-| Drain-source peak at 50 V, 5 A below 64 V (HW-DRV-005) | 56.3 V; with 47 Ω 78.9 V | PASS |
-| The held-off FET stays below its lowest threshold | 0.55 V of margin at worst | PASS |
-| Gate voltage on the die within ±20 V | -1.5 V to 12.1 V | PASS |
+| PHx slew within TI's 2 V/ns, the lower limit of the two drivers (D-031) | 1.90 V/ns at worst; with 47 Ω (D-027) 10.0 V/ns | PASS |
+| Drain-source peak at 50 V, 5 A below 64 V (HW-DRV-005) | 56.1 V; with 47 Ω 79.2 V | PASS |
+| The held-off FET stays below its lowest threshold | 0.41 V of margin at worst | PASS |
+| Gate voltage on the die within ±20 V | -1.6 V to 12.1 V | PASS |
 | High-side gate supply at 95 % duty above 6 V, where the FET's on-resistance is specified | 10.0 V at 20 kHz, 7.4 V at 50 kHz; without D311 to D313 at most 4.8 V and 0.0 V | PASS |
 | FET T_J at 50 V, 5 A, 50 kHz, 40 °C at or below 125 °C (HW-DRV-003) | 122 °C; 84 °C at 20 kHz; 21 µJ a cycle in the worst FET | PASS |
 
@@ -198,13 +198,13 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 
 | leg | loop nH | with the bypass on GND |
 |---|---|---|
-| A | 6.8 | 18.4 |
-| B | 6.6 | 15.0 |
-| C | 6.7 | 11.9 |
+| A | 8.2 | 21.1 |
+| B | 8.1 | 17.2 |
+| C | 8.1 | 13.5 |
 
 | Check | Result | |
 |---|---|---|
-| Each loop within S2's 8 nH plus one shunt and the 100 nF (D-031, D-035) | 6.8 nH; limit 10.1 nH | PASS |
+| Each loop within S2's 8 nH plus one shunt and the 100 nF (D-031, D-035) | 8.2 nH; limit 10.1 nH | PASS |
 
 - With the bypass on GND, R407 is in the loop too: the limit was 11.6 nH. This is the reason for D-035.
 - Strips over a plane, from the pads alone: about 20 % accurate. Run it again after a move in the power stage.
