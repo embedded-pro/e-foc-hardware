@@ -7565,7 +7565,7 @@
 			(justify left bottom)
 		)
 		(uuid "0201957b-f5e1-59ec-9997-f0d225e1318a")
-		(property "Net Class" "CLK"
+		(property "Netclass" "CLK"
 			(at 328.93 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7589,7 +7589,7 @@
 			(justify left bottom)
 		)
 		(uuid "047d330c-4d90-5eda-92ac-ac591964a4b6")
-		(property "Net Class" "SIGNAL"
+		(property "Netclass" "SIGNAL"
 			(at 328.93 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7613,7 +7613,7 @@
 			(justify left bottom)
 		)
 		(uuid "79b7e604-ca08-50ea-b2d2-c8d37b3645c4")
-		(property "Net Class" "CLK"
+		(property "Netclass" "CLK"
 			(at 328.93 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7637,7 +7637,7 @@
 			(justify left bottom)
 		)
 		(uuid "8ecce6ec-4f4f-57cb-90cb-09d40cf7d541")
-		(property "Net Class" "SIGNAL"
+		(property "Netclass" "SIGNAL"
 			(at 328.93 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7661,7 +7661,7 @@
 			(justify left bottom)
 		)
 		(uuid "944510e0-8ede-587c-a86e-c06485a2266e")
-		(property "Net Class" "SIGNAL"
+		(property "Netclass" "SIGNAL"
 			(at 328.93 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7685,7 +7685,7 @@
 			(justify left bottom)
 		)
 		(uuid "b1105225-041b-5091-a52f-8a71ba595a6d")
-		(property "Net Class" "SIGNAL"
+		(property "Netclass" "SIGNAL"
 			(at 328.93 198.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7709,7 +7709,7 @@
 			(justify left bottom)
 		)
 		(uuid "d314565a-e259-5142-b4d2-36ac47c14983")
-		(property "Net Class" "CLK"
+		(property "Netclass" "CLK"
 			(at 328.93 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7733,7 +7733,7 @@
 			(justify left bottom)
 		)
 		(uuid "d7fbf3fe-0c1d-5496-9e64-dc63c91bcec2")
-		(property "Net Class" "SIGNAL"
+		(property "Netclass" "SIGNAL"
 			(at 328.93 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)

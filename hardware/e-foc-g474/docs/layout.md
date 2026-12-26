@@ -35,6 +35,7 @@ The board file is the source for positions. This page gives the reasons, the own
 | HSE_IN, HSE_XTAL | Short, ground below, nothing across. |
 | CANH, CANL | A pair from J701 through D701 to U701, top layer. |
 | AI1_P, AI1_N, AI2_P, AI2_N | Pairs from J1002 through D1051 and D1052 to the gain resistors, top layer. |
+| Encoder cable: ENC_x_C, ENC_5V | The signals run on the top layer from J801 to D801 with no via, then to the pull-up and filter. They stay off the phase copper. ENC_5V goes from F801 through each part in turn. |
 | CAN_TX, CAN_RX, ENC_A, ENC_B, ENC_Z | Top layer, in the free lane between the amplifiers and the top edge. |
 
 All other cuts in the bottom ground need a reason.
