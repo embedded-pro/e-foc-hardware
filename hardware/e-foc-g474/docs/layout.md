@@ -10,7 +10,8 @@ The board file is the source for positions. This page gives the reasons, the own
 - The legs are stacked in the order of the motor terminal, A to C (D-052). All three have the same arrangement: low side, snubber, high side. The snubber stands between the FETs, so both gates can leave to the right.
 - PHx leaves each leg to the left and goes straight to its terminal pin, on the top layer (D-051).
 - Each leg's bypass pair stands between two shunts, from the high side's drain to SHUNT_COM.
-- U301 is turned so its outputs face the legs in the same order (D-054). The MCU is turned so its PWM pins face U301.
+- U301 is turned so its outputs face the legs in the same order (D-054). The MCU stands above and to the right of U301 and is turned 180° (D-055).
+- The ADC filters, the crystal and the reference U204 stand at the MCU's pins. R551 stands at the VBUS copper, so no 50 V track crosses the logic.
 - All terminals are on the left edge (D-050). The parts of each one stand next to it, clamps first.
 - The LEDs are on the short edge, at its terminal end, as on maxon's ESCON 50/5 (rel9042, Fig. 3-21).
 - R407 is at the bottom of the bridge, next to the supply input. Its ground end faces the input.

@@ -69,6 +69,7 @@ capacitor, L201 and L202 in a short, a shorted encoder cable, and the current am
    - [x] Connectors moved to maxon's order and two LEDs removed (D-044 to D-046), after the owner accepted the earlier placement. The owner accepted the change (2026-12-25).
    - [ ] The owner places the unlocked parts by hand (2026-12-25). They stand outside the outline, in groups by sheet; the bridge (4xx) stands left as one block, in its accepted arrangement. Only the connectors and the LEDs are on the board, locked. Commit `25ca753` holds the accepted placement.
    - [x] Motor chokes and links removed (D-051), J401's pins in the order of the legs (D-052), JLCPCB's smallest values (D-053), at the owner's request (2026-12-26). The bridge parts that the owner placed stand farther apart; each leg's snubber and bypass pair moved into the gaps.
+   - [x] MCU, its support parts, U204 and J601 placed (D-055). The owner accepted the placement (2026-12-26). J601 is locked again.
 1. [ ] Owner routes the critical nets (`docs/layout.md`).
 2. Add the board to the CI matrices.
 3. `pcb_rules.py apply --fab jlcpcb`, then `scripts/net_rules.py`; placement and routing of the rest, with renders at each step.
