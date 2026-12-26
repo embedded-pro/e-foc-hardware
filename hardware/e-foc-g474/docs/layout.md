@@ -6,11 +6,11 @@ The board file is the source for positions. This page gives the reasons, the own
 
 - The outline is larger than v1's (D-050). The connectors follow maxon's ESCON 50/5 (D-046). The two controller headers of v1 are gone.
 - CAN runs in line from J701 through D701 to U701. D601 stands between J601 and the MCU (D-043).
-- Power runs along the left and the bottom edge. The amplifiers are above the bridge. The MCU and the logic are on the right. The area above the amplifiers is free.
+- Power runs along the left and the bottom edge. The gate parts stand between the bridge and the driver. The amplifiers are below the driver, each with its gain resistors at its pins. The MCU and the logic are on the right.
 - The legs are stacked in the order of the motor terminal, A to C (D-052). All three have the same arrangement: low side, snubber, high side. The snubber stands between the FETs, so both gates can leave to the right.
 - PHx leaves each leg to the left and goes straight to its terminal pin, on the top layer (D-051).
 - Each leg's bypass pair stands between two shunts, from the high side's drain to SHUNT_COM.
-- U301 is turned so its outputs face the legs in the same order. The MCU is turned so its PWM pins face U301.
+- U301 is turned so its outputs face the legs in the same order (D-054). The MCU is turned so its PWM pins face U301.
 - All terminals are on the left edge (D-050). The parts of each one stand next to it, clamps first.
 - The LEDs are on the short edge, at its terminal end, as on maxon's ESCON 50/5 (rel9042, Fig. 3-21).
 - R407 is at the bottom of the bridge, next to the supply input. Its ground end faces the input.
