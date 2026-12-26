@@ -1,0 +1,137 @@
+{
+  "title": "S3: rails and current sensing",
+  "values": {
+    "C206": 2.2e-05,
+    "C207": 2.2e-05,
+    "C211": 9.999999999999999e-06,
+    "C215": 2.2e-05,
+    "C216": 2.2e-05,
+    "C223": 9.999999999999999e-06,
+    "C224": 9.999999999999999e-06,
+    "C301": 2.2e-05,
+    "C502": 1.0000000000000001e-07,
+    "C503": 1.0000000000000001e-07,
+    "C511": 3.3e-11,
+    "C512": 3.3e-11,
+    "C513": 4.7e-10,
+    "C541": 1.5e-10,
+    "C542": 1.5e-10,
+    "C543": 4.7e-10,
+    "C611": 1e-06,
+    "C612": 1e-08,
+    "C613": 1e-06,
+    "C614": 1.0000000000000001e-07,
+    "L201": 6.8e-05,
+    "L202": 1.4999999999999999e-05,
+    "R204": 100000.0,
+    "R205": 9100.0,
+    "R211": 75000.0,
+    "R212": 10000.0,
+    "R221": 10.0,
+    "R222": 10.0,
+    "R511": 1000.0,
+    "R512": 1000.0,
+    "R513": 10000.0,
+    "R514": 10000.0,
+    "R515": 100.0,
+    "R541": 1000.0,
+    "R542": 1000.0,
+    "R543": 10000.0,
+    "R544": 10000.0,
+    "R545": 100.0
+  },
+  "rows": [
+    {
+      "PWM": "20 kHz, 70 %",
+      "time to settle": "6.55 \u00b5s",
+      "error at the sample": "0.00 %"
+    },
+    {
+      "PWM": "50 kHz, 47 %",
+      "time to settle": "4.35 \u00b5s",
+      "error at the sample": "0.01 %"
+    },
+    {
+      "PWM": "50 kHz, 70 %",
+      "time to settle": "2.05 \u00b5s",
+      "error at the sample": "1.48 %"
+    }
+  ],
+  "checks": [
+    {
+      "check": "Phase current settled to 0.5 % at the sample, 20 kHz and 70 % duty (D-028)",
+      "pass": true,
+      "detail": "0.00 %"
+    },
+    {
+      "check": "The same at 50 kHz and 47 % duty",
+      "pass": true,
+      "detail": "0.01 %"
+    },
+    {
+      "check": "Sensing slope 0.2 V/A within 1 % (HW-SNS-001)",
+      "pass": true,
+      "detail": "0.1999 V/A"
+    },
+    {
+      "check": "Total-current signal reaches 90 % within 5 \u00b5s, for the COMP3 trip",
+      "pass": true,
+      "detail": "3.9 \u00b5s"
+    },
+    {
+      "check": "Amplifiers' phase margin at least 45\u00b0",
+      "pass": true,
+      "detail": "106\u00b0 on the phases, 67\u00b0 on the total"
+    },
+    {
+      "check": "12 V rail within the driver's 5 V to 20 V, and above 11 V (HW-PWR-006)",
+      "pass": true,
+      "detail": "11.59 / 11.99 / 12.39 V"
+    },
+    {
+      "check": "5 V rail within 4.75 V to 5.5 V",
+      "pass": true,
+      "detail": "4.85 / 5.07 / 5.29 V"
+    },
+    {
+      "check": "U201's output capacitance: 15 \u00b5F at 60 % loss, at most 220 \u00b5F (SNVSC73B 9.2.2.5)",
+      "pass": true,
+      "detail": "76 \u00b5F nominal, all parts on +12V"
+    },
+    {
+      "check": "U201 charges +12V in its 4 ms soft start within its 1 A",
+      "pass": true,
+      "detail": "228 mA and 154 mA of load (S0)"
+    },
+    {
+      "check": "U202's crossover below 40 kHz (SLVSD26A equation 14)",
+      "pass": true,
+      "detail": "18 kHz, 30 kHz with 40 % of the capacitance lost"
+    },
+    {
+      "check": "+12V shorted: L201's peak within 1.5 times the highest limit",
+      "pass": true,
+      "detail": "2.25 A; limit 1.3 A to 1.9 A, L201 at 30 % of its value"
+    },
+    {
+      "check": "+5V shorted: L202's peak within 1.5 times the highest limit",
+      "pass": true,
+      "detail": "4.20 A; limit 2.5 A to 3.9 A, L202 at 30 % of its value"
+    },
+    {
+      "check": "VDDA rings no more than U204's own 1 \u00b5F test (SBVS032F)",
+      "pass": true,
+      "detail": "damping 0.46 against 0.28; 0.08 without R222"
+    },
+    {
+      "check": "U202's ripple on VDDA below 1 LSB at 500 kHz",
+      "pass": true,
+      "detail": "20 \u00b5V from 3.7 mV; 1 LSB is 806 \u00b5V"
+    },
+    {
+      "check": "The same when U202 skips pulses: 50 mV at 20 kHz (ASSUMPTION), below 2 LSB",
+      "pass": true,
+      "detail": "739 \u00b5V"
+    }
+  ]
+}

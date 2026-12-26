@@ -1,0 +1,96 @@
+# Plan: e-foc-g474
+
+The v1 power board with an STM32G474 on it, on two layers. Firmware: `embedded-pro/e-foc`. Each phase ends at a gate the
+**owner** signs off; the next phase does not start before.
+
+The scripts named here come from hardware-agent-kit (`.claude/skills/`, D-019) unless they are in this folder.
+
+## Phase 0: requirements, sizing, mechanics
+
+- [x] `docs/requirements.md` and `docs/decisions.md`; `trace.py --root hardware/e-foc-g474 --firmware <e-foc>` passes.
+- [x] `simulation/sizing.py`: every check passes; `simulation/REPORT.md` is current.
+- [x] `scripts/check_pinmap.py --firmware <e-foc>` passes.
+- [x] `jlc_stock.py bom/key-parts.csv --boards 5`: every key part in stock (2026-12-24).
+- [x] **Gate: owner sign-off** (2026-12-24), with every proposal below accepted.
+
+| Open item | Proposed |
+|---|---|
+| O1: Ambient temperature (HW-ENV-001) | 0 °C to 40 °C, no fan |
+| O2: Connectors (HW-MEC-002) | v1's types and positions |
+| O3: Encoder supply current (HW-SNS-003) | 100 mA |
+| O4: Brake chopper (D-018) | none; the supply takes the braking energy |
+
+## Phase 1: schematic
+
+- [x] Kit in the repo; schematic as code, one sheet per block (`scripts/schgen/`).
+- [x] `scripts/check.sh` passes: library, schematic build, netlist, ERC, pin map, footprints, sizing, traceability.
+- [x] `jlc_stock.py` on the schematic's BOM: every line in stock for 5 boards (2026-12-24).
+- [ ] CI runs `scripts/check.sh` (`e-foc-g474.yml`): written, first run on the pull request.
+- [x] `board-reviewer` (2026-12-24): NO-GO on F801, from a misread table column (its I_max is 40 A, not 1 A). The four MAJOR
+  findings are closed: D-027, D-028, the bootloader note on sheet 6, and S1's P-FET criterion. The smaller ones: D-029, D-030, S1, S3.
+- [x] **Gate: owner sign-off** (2026-12-24), after the review.
+
+Moved to Phase 3: this board joins the matrices in `kicad-bot.yml`, `kicad-diff.yml` and `release.yml` when it has a
+layout, because those jobs need a `.kicad_pcb`.
+
+| Open item | State |
+|---|---|
+| FET second source | BSZ075N08NS5 (C534679), same package, by its listing. Read its data sheet before the order. |
+| P-FET second source | None. The data sheets of C41408089 and C41408040 are not available. KIA35P10AD's stock is enough for 5 boards. |
+| FET land pattern | From EasyEDA, consistent with Infineon's package outline. It covers every lead (`docs/layout.md`). Check it against an Infineon land drawing before Phase 3's gate. |
+| Firmware changes | 54 V trip on COMP4 (D-009), 12 V fault on PB12 (D-029), NTC (D-015), flash on SPI1 (D-011): see `firmware-interface.md`. |
+
+## Phase 2: simulation
+
+| ID | Question | Pass criterion |
+|---|---|---|
+| S1 | Power entry: hot plug; reversed supply, also soon after switch-off; surge | bus below 80 V; P-FET gate within ±20 V and current within I_DM (100 A each); fuse intact |
+| S2 | Half-bridge: ringing, edges, losses, bootstrap; ripple current in the bus capacitors | HW-DRV-003, HW-DRV-005, HW-PWR-007; PHx at or below 2 V/ns (D-031); the held-off FET stays off |
+| S3 | Rails and current sensing: start-up, stability, settling | rails within tolerance; sense settled at the sampling instant |
+| S4 | Braking and the over-voltage trip | bus below 80 V with the firmware's thresholds |
+
+S1 also checks the hot-plug surge of C101 against the fuse's melting I²t. S3 also checks U203 with a ceramic output
+capacitor, L201 and L202 in a short, a shorted encoder cable, and the current amplifiers with their output filters.
+
+- [x] S1 to S4 pass (`simulation/REPORT.md`). They changed the schematic: D-031, D-032 and D-034.
+- [x] **Gate: owner sign-off** (2026-12-24), with two points accepted:
+  - D-031 fits the snubbers. HW-DRV-005 said "provided, not fitted" when Phase 0 was signed off.
+  - D-033 leaves out a soft start. A live supply then needs 0.25 Ω in its path, or its switch closed last (HW-PWR-009).
+
+## Phase 3: layout
+
+0. Keep each half-bridge's loop at or below 8 nH (D-031). S2 found 3 V/ns to 5 V/ns, not 2 V/ns, with longer loops.
+   - [x] Board file, outline, fab rules and proposed anchors (`docs/layout.md`). The placement led to D-035, accepted by the owner (2026-12-24).
+   - [x] Owner locked the anchors as proposed (2026-12-24). The other parts are placed; the driver changed (D-036, accepted by the owner 2026-12-24). U301 moved 2 mm to the right at the owner's request, so the bootstrap capacitors fit at its pins.
+   - [x] Board enlarged at the owner's request (2026-12-25, D-041). The anchors moved to fit and are locked again; the bridge moved as one block. The CAN transceiver and the SWD clamp changed (D-042, D-043).
+   - [x] Connectors flush with the edge and locked, encoder on a screw terminal, supply order reversed (D-048), as the owner asked (2026-12-25). The outline stays. The owner accepted the placement (2026-12-25).
+   - [x] Digital and analog I/O (D-049), at the owner's request (2026-12-25). The outline is 85 × 115 mm with all terminals on the long edge, as the owner asked (D-050, 2026-12-25). The bridge, the supplies and the driver moved as one block. The owner accepted the placement (2026-12-25).
+   - [x] Optional motor chokes and their links added (D-047). No other part on the top moved.
+   - [x] Connectors moved to maxon's order and two LEDs removed (D-044 to D-046), after the owner accepted the earlier placement. The owner accepted the change (2026-12-25).
+   - [ ] The owner places the unlocked parts by hand (2026-12-25). They stand outside the outline, in groups by sheet; the bridge (4xx) stands left as one block, in its accepted arrangement. Only the connectors and the LEDs are on the board, locked. Commit `25ca753` holds the accepted placement.
+   - [x] Motor chokes and links removed (D-051), J401's pins in the order of the legs (D-052), JLCPCB's smallest values (D-053), at the owner's request (2026-12-26). The bridge parts that the owner placed stand farther apart; each leg's snubber and bypass pair moved into the gaps.
+   - [x] MCU, its support parts, U204 and J601 placed (D-055). The owner accepted the placement (2026-12-26). J601 is locked again.
+   - [x] The MCU's lines routed at the owner's request (2026-12-26): PWM, current, encoder, debug, UART, supplies. J601 is now the STDC14 with the UART (D-056); it moved 0.8 mm and is locked. TEMP_FET and R561's VDDA stay open: they cross the area kept for the CAN, flash and EEPROM parts.
+   - [x] CAN parts placed at J701, flash U901 above the MCU, EEPROM U911 to its left, at the owner's request (2026-12-26). Accepted and routed at the owner's request (2026-12-26). Space is kept for H901 and SW901 at the top edge, and for the I/O parts at J1001 and J1002.
+   - [ ] I/O parts placed at J1001 and J1002, at the owner's request (2026-12-26). The owner has not accepted the placement yet. The test points stay off the board until the layout is routed.
+1. [ ] Owner routes the critical nets (`docs/layout.md`).
+2. Add the board to the CI matrices.
+3. `pcb_rules.py apply --fab jlcpcb`, then `scripts/net_rules.py`; placement and routing of the rest, with renders at each step.
+
+Main risk: a nearly unbroken bottom ground on two layers. If it cannot be held, stop and show the evidence; do not cut it.
+
+Gate: `pcb_rules.py check`, DRC, `place.py gate`; the reviewer's verdict; owner review.
+
+## Phase 4: fab and bring-up
+
+`export_jlcpcb.py`, `jlc_cost.py`, JLCPCB's DFM report, `docs/bringup.md`, order.
+
+Bring-up also measures +3V3 with 24 V on the four digital inputs and no supply: their clamps feed that rail (D-049).
+
+## Sign-offs
+
+| Gate | Date | Conditions |
+|---|---|---|
+| Phase 0 | 2026-12-24 | O1 to O4 accepted as proposed. 5 A is the phase current's amplitude. |
+| Phase 1 | 2026-12-24 | Review first, then Phase 2. D-028 and D-029 are the owner's choices. |
+| Phase 2 | 2026-12-24 | Snubbers fitted (D-031) and no soft start (D-033) accepted. |

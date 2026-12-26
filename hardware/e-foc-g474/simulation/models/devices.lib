@@ -1,0 +1,21 @@
+* Models made from data sheet values, not vendor models. Each lists its source.
+
+* KIA35P10AD (Rev 1.0): V_GS(th) -1.8 V typ, 42 mOhm typ at -10 V, g_FS 32 S at 10 A (Kp = gfs^2 / 2 I), C_iss 4920 pF,
+* C_oss 223 pF, C_rss 125 pF at 25 V, 100 V. Body diode: 1.2 V max at 1 A, 0.75 V taken as typical; 12 mOhm ASSUMPTION
+.model KIA35P10 VDMOS (pchan Vto=-1.8 Kp=51 Rd=20m Rs=20m Rg=3 Cgdmax=2n Cgdmin=125p a=0.6 Cgs=4.8n Cjo=400p m=0.5 Vj=0.7 Is=1e-12 N=1.05 Rb=12m Tt=20n BV=100)
+
+* The same at 125 degC and the maximum: 55 mOhm x 1.6
+.model KIA35P10HOT VDMOS (pchan Vto=-1.8 Kp=51 Rd=43m Rs=43m Rg=3 Cgdmax=2n Cgdmin=125p a=0.6 Cgs=4.8n Cjo=400p m=0.5 Vj=0.7 Is=1e-12 N=1.05 Rb=12m Tt=20n BV=100)
+
+* SMDJ51A: V_BR 56.7 V to 62.7 V at 1 mA, 82.4 V at 36.4 A. The highest part: straight line from 62.7 V to 82.4 V
+.model SMDJ51HI D (Is=1e-10 N=1.05 Rs=0.54 BV=62.7 IBV=1m Cjo=2n)
+.model SMDJ51LO D (Is=1e-10 N=1.05 Rs=0.54 BV=56.7 IBV=1m Cjo=2n)
+
+* BZT52C12: 11.4 V to 12.7 V at 5 mA, 25 Ohm
+.model BZT52C12 D (Is=1e-14 N=1 Rs=5 BV=11.9 IBV=5m Cjo=60p)
+
+* Two body diodes of a bridge leg in series: BSZ084N08NS5, 0.86 V at 20 A
+.model DLEG D (Is=1e-12 N=1.05 Rs=5m Cjo=240p Tt=10n)
+
+* MMBT5401 (C8326), PNP: h_FE 60 minimum at 10 mA, 50 at 50 mA (JEDEC type values; bin 200-300 in the BOM), f_T 100 MHz
+.model MMBT5401 PNP (Is=1e-14 Bf=80 Vaf=100 Ikf=0.15 Rb=20 Rc=1 Re=0.3 Cje=60p Cjc=15p Tf=1.2n Tr=50n)

@@ -1,0 +1,38 @@
+name: e-foc-g474
+
+# The scripted checks of the e-foc-g474 schematic: the same script people run (hardware/e-foc-g474/scripts/check.sh).
+# The board joins kicad-bot.yml, kicad-diff.yml and release.yml when it has a layout.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - "hardware/e-foc-g474/**"
+      - ".claude/skills/**"
+      - ".github/workflows/e-foc-g474.yml"
+      - "scripts/install_kicad.sh"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  schematic:
+    name: Schematic checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+
+      - name: Install KiCad CLI
+        # The recommended packages hold KiCad's symbol and footprint libraries, which the checks read.
+        run: bash scripts/install_kicad.sh 10 --no-install-recommends kicad kicad-symbols kicad-footprints
+
+      - name: Install the Python packages
+        run: pip install -r .claude/skills/requirements.txt
+
+      - name: Run every check
+        run: hardware/e-foc-g474/scripts/check.sh

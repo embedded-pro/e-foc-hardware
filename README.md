@@ -17,6 +17,9 @@ current sensing, protection and peripheral connectivity around it.
 > transforms, Space Vector Modulation, current/velocity PID loops, auto-tuning),
 > see the [firmware repository](https://github.com/embedded-pro/e-foc).
 
+> **Next version:** [`hardware/e-foc-g474/`](hardware/e-foc-g474/docs/plan.md) puts an STM32G474 on the board. Its layout is
+> not finished. The rest of this page describes v1.
+
 ---
 
 ## Highlights
@@ -120,6 +123,7 @@ e-foc/
 │   │       ├── driver.kicad_sch
 │   │       └── … adc-conditioner, can-bus, encoder, eeprom-mem,
 │   │             flash-mem, microcontroller-connector, serial-com
+│   ├── e-foc-g474/                      #   next version, STM32G474 on board (schematic as code)
 │   └── tiva-80pin-adapter/              #   EK-TM4C1294XL ↔ e-foc adapter board
 │       ├── tiva-80pin-adapter.kicad_pro
 │       ├── tiva-80pin-adapter.kicad_sch
