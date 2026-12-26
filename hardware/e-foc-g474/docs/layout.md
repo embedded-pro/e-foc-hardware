@@ -13,6 +13,8 @@ The board file is the source for positions. This page gives the reasons, the own
 - U301 is turned so its outputs face the legs in the same order (D-054). The MCU stands above and to the right of U301 and is turned 180° (D-055).
 - The ADC filters, the crystal and the reference U204 stand at the MCU's pins. R551 stands at the VBUS copper, so no 50 V track crosses the logic.
 - All terminals are on the left edge (D-050). The parts of each one stand next to it, clamps first.
+- The digital inputs stand in one row for each channel, between J1001 and U1001. Q1001 stands at J1001's output pins.
+- U1001 stands between the terminals and the MCU: the low-impedance AIx pairs cover the distance, and the gain resistors stay at its pins. Channel 1 is above it, channel 2 below. C1063 and C1073 stand at the MCU.
 - The LEDs are on the short edge, at its terminal end, as on maxon's ESCON 50/5 (rel9042, Fig. 3-21).
 - R407 is at the bottom of the bridge, next to the supply input. Its ground end faces the input.
 - Support parts sit at the pin they serve. No other part is in the bridge or under the bars. Test points are on the bottom (D-037).
