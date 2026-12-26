@@ -26,6 +26,7 @@ The board file is the source for positions. This page gives the reasons, the own
 |---|---|
 | VIN, VIN_F, VBUS, PHx, SRCx, SHUNT_COM | Pours on the top layer. PHx also cools the low-side FET: use the area. |
 | SHUNT_COM between the legs | One bar on the top layer, to the right of the bypass capacitors. |
+| GND | One plane on the bottom layer, the whole board (D-025). Each ground pad on the top has its own via, or shares the via next to it. R407's ground end has vias for 5 A. |
 | VBUS to the legs | One bar on the bottom layer, below the shunts, with vias for 5 A at each high side. Do not make it wider: it cuts the ground. |
 | GHG_x with PHx, GLG_x with SRCx | Pairs to the right of the bridge: over the VBUS bar on the top layer, under the SHUNT_COM bar on the bottom. Keep each pair together to its gate parts. GHG_x and PHx change sides at the right vias: U301 has PHx above GH_x. |
 | GH_x with PHx, GL_x | GH_x and PHx on the top layer from the gate parts to U301. GL_x crosses them on the bottom layer. |
@@ -48,6 +49,6 @@ All other cuts in the bottom ground need a reason.
 | Item | State |
 |---|---|
 | FET land | Covers every lead of Infineon's outline drawing. Infineon's land drawing could not be downloaded. |
-| Motor current in the ground plane | R407's ground end is above the input's, both at the left. The current stays away from the amplifiers if they are above or right of the bridge. Check it on the routed board. |
+| Motor current in the ground plane | R407's ground end is above the input's, both at the left. The current stays there: little of it reaches the amplifiers (copper resistance of the plane, 2026-12-26). Check it again on the finished board. |
 | References | Provisional. Some are under a chip or far from their part. Place them after routing. |
 | Fiducials | None on the board: order edge rails with fiducials, or add three. |
