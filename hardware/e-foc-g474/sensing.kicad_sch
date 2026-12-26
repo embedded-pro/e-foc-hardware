@@ -5395,7 +5395,7 @@
 			(justify left bottom)
 		)
 		(uuid "02002c54-a0fa-5c35-9114-7462cbb8ebd2")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 368.3 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5419,7 +5419,7 @@
 			(justify left bottom)
 		)
 		(uuid "051c3020-0c02-5b1a-9fdd-ba8f426db58e")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 307.34 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5443,7 +5443,7 @@
 			(justify left bottom)
 		)
 		(uuid "064ec432-5ab7-586d-94ac-9ce67901c0eb")
-		(property "Netclass" "SENSE"
+		(property "Net Class" "SENSE"
 			(at 307.34 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5467,7 +5467,7 @@
 			(justify left bottom)
 		)
 		(uuid "0706b89b-5b8c-5276-99d6-47d2e105de68")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 368.3 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5491,7 +5491,7 @@
 			(justify left bottom)
 		)
 		(uuid "137a3e5d-def4-5e95-aa3d-ade40f940d32")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 368.3 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5515,7 +5515,7 @@
 			(justify left bottom)
 		)
 		(uuid "37219703-ae2d-55e7-9ae4-73b24c4d53a6")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 307.34 198.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5539,7 +5539,7 @@
 			(justify left bottom)
 		)
 		(uuid "3efed73b-2d9b-5179-8b47-d1a88d7f2c07")
-		(property "Netclass" "SENSE"
+		(property "Net Class" "SENSE"
 			(at 307.34 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5563,7 +5563,7 @@
 			(justify left bottom)
 		)
 		(uuid "45094d25-0555-52df-858f-0afb0ab517d7")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 368.3 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5587,7 +5587,7 @@
 			(justify left bottom)
 		)
 		(uuid "454c3dc7-848f-5285-bf74-767e41cdc350")
-		(property "Netclass" "SENSE"
+		(property "Net Class" "SENSE"
 			(at 307.34 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5611,7 +5611,7 @@
 			(justify left bottom)
 		)
 		(uuid "4b7529ff-eea4-5c2e-b410-7fa29174e36b")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 368.3 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5635,7 +5635,7 @@
 			(justify left bottom)
 		)
 		(uuid "51f0d29d-acdb-5607-8404-39a696f99006")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 307.34 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5659,7 +5659,7 @@
 			(justify left bottom)
 		)
 		(uuid "68fe6df3-d817-535a-8a5e-d984ce817aba")
-		(property "Netclass" "SENSE"
+		(property "Net Class" "SENSE"
 			(at 307.34 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5683,7 +5683,7 @@
 			(justify left bottom)
 		)
 		(uuid "8608d159-08e4-54e2-807d-d98ef4d040ff")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 307.34 208.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5707,7 +5707,7 @@
 			(justify left bottom)
 		)
 		(uuid "89b98451-3834-5ec9-8f68-ba858468ac67")
-		(property "Netclass" "SENSE"
+		(property "Net Class" "SENSE"
 			(at 307.34 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5731,7 +5731,7 @@
 			(justify left bottom)
 		)
 		(uuid "8b3b7874-eed4-5960-8952-089358e25f4f")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 368.3 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5755,7 +5755,7 @@
 			(justify left bottom)
 		)
 		(uuid "91aea300-5554-5448-b261-a9a073200763")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 368.3 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5779,7 +5779,7 @@
 			(justify left bottom)
 		)
 		(uuid "a0fb2ac9-0d40-5ed5-a15c-0df8fa92aff5")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 368.3 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5803,7 +5803,7 @@
 			(justify left bottom)
 		)
 		(uuid "a3c3bde1-1393-5889-8633-2d893898ed45")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 307.34 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5827,7 +5827,7 @@
 			(justify left bottom)
 		)
 		(uuid "a5f2eee5-ef19-5d75-ba14-5de4e9c50342")
-		(property "Netclass" "SENSE"
+		(property "Net Class" "SENSE"
 			(at 307.34 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5851,7 +5851,7 @@
 			(justify left bottom)
 		)
 		(uuid "aea509e4-20ea-506d-8d55-74ca0d102265")
-		(property "Netclass" "SENSE"
+		(property "Net Class" "SENSE"
 			(at 307.34 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5875,7 +5875,7 @@
 			(justify left bottom)
 		)
 		(uuid "b67fce23-c1c1-54a3-8dd0-d09a2c2d7ab0")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 368.3 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5899,7 +5899,7 @@
 			(justify left bottom)
 		)
 		(uuid "c4a38c46-d137-5ffe-b348-292966af070c")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 307.34 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5923,7 +5923,7 @@
 			(justify left bottom)
 		)
 		(uuid "cdc0cc61-9261-58e7-8512-0f9ede386a46")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 307.34 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5947,7 +5947,7 @@
 			(justify left bottom)
 		)
 		(uuid "d56e4fb1-30da-53fa-b951-169d1ba6d14b")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 368.3 198.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5971,7 +5971,7 @@
 			(justify left bottom)
 		)
 		(uuid "d8a0f21e-2089-5627-8cb2-94affe1bd9eb")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 368.3 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5995,7 +5995,7 @@
 			(justify left bottom)
 		)
 		(uuid "e6ec0fa5-f275-5fad-af0a-db884fcc0f7e")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 368.3 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6019,7 +6019,7 @@
 			(justify left bottom)
 		)
 		(uuid "e83b9f60-7ae7-5263-a2cf-4b12b0379533")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 368.3 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6043,7 +6043,7 @@
 			(justify left bottom)
 		)
 		(uuid "ee71e9ea-afe5-55a8-8a4b-68c9a2c88585")
-		(property "Netclass" "SENSE"
+		(property "Net Class" "SENSE"
 			(at 307.34 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6067,7 +6067,7 @@
 			(justify left bottom)
 		)
 		(uuid "f91053a8-bc4a-5faf-8c74-0831d8738004")
-		(property "Netclass" "ANALOG"
+		(property "Net Class" "ANALOG"
 			(at 368.3 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
