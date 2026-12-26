@@ -4,25 +4,25 @@
   "rows": [
     {
       "leg": "A",
-      "loop nH": "7.9",
-      "with the bypass on GND": "19.9"
+      "loop nH": "6.8",
+      "with the bypass on GND": "18.4"
     },
     {
       "leg": "B",
-      "loop nH": "8.3",
-      "with the bypass on GND": "17.6"
+      "loop nH": "6.6",
+      "with the bypass on GND": "15.0"
     },
     {
       "leg": "C",
-      "loop nH": "7.9",
-      "with the bypass on GND": "12.2"
+      "loop nH": "6.7",
+      "with the bypass on GND": "11.9"
     }
   ],
   "checks": [
     {
       "check": "Each loop within S2's 8 nH plus one shunt and the 100 nF (D-031, D-035)",
       "pass": true,
-      "detail": "8.3 nH; limit 10.1 nH"
+      "detail": "6.8 nH; limit 10.1 nH"
     }
   ]
 }

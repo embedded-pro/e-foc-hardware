@@ -16,11 +16,17 @@
 (rule "fab: NPTH minimum drill"
   (condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'")
   (constraint hole_size (min 0.5mm)))
+(rule "fab: pad to pad (net classes below 0.15 mm)"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && (A.NetClass == 'Default' || A.NetClass == 'ANALOG' || A.NetClass == 'CLK' || A.NetClass == 'GND' || A.NetClass == 'PWR_0p5A' || A.NetClass == 'PWR_1A' || A.NetClass == 'PWR_5A' || A.NetClass == 'SENSE' || A.NetClass == 'SIGNAL') && (B.NetClass == 'Default' || B.NetClass == 'ANALOG' || B.NetClass == 'CLK' || B.NetClass == 'GND' || B.NetClass == 'PWR_0p5A' || B.NetClass == 'PWR_1A' || B.NetClass == 'PWR_5A' || B.NetClass == 'SENSE' || B.NetClass == 'SIGNAL')")
+  (constraint clearance (min 0.15mm)))
 (rule "quality: 45-degree corners only (no 90-degree or acute corners, no mid-track branches)"
   (constraint track_angle (min 134)))
 # END pcb_rules managed block
 
-# This board's rules. Net classes take their clearance from the voltage to GND (IPC-2221C, uncoated). These pairs need less.
+# This board's rules. scripts/net_rules.py sets the net classes: 0.5 mm for the 90 V nets, for bare pads. These pairs need less.
+(rule "90 V nets, copper under solder mask: 0.30 mm (IPC-2221C B4, 51 V to 100 V, D-053)"
+  (condition "A.Type != 'Pad' && B.Type != 'Pad' && (A.NetClass == '*_90V' || B.NetClass == '*_90V')")
+  (constraint clearance (min 0.3mm)))
 (rule "nets that float on a phase: at most 20 V to it (IPC-2221C A7, 16 V to 30 V)"
   (condition "(A.NetName == '*GHG_A*' || A.NetName == '*GH_A' || A.NetName == '*BST_A') && (B.NetName == '*PH_A' || B.NetName == '*GHG_A*' || B.NetName == '*GH_A' || B.NetName == '*BST_A')")
   (constraint clearance (min 0.25mm)))

@@ -42,6 +42,7 @@ python3 "$skills/pcb-copper/scripts/netclasses.py" assign "$name.kicad_pro" >"$t
 report netclasses $?
 
 start library python3 scripts/make_library.py --check
+start net-rules python3 scripts/net_rules.py --check
 start netlist python3 "$skills/schematic-capture/scripts/schgen.py" check scripts/schgen/config.py
 start erc kicad-cli sch erc --severity-all --exit-code-violations -o "$tmp/erc.rpt" "$name.kicad_sch"
 start pinmap python3 scripts/check_pinmap.py --schematic ${firmware:+--firmware "$firmware"}
@@ -50,7 +51,7 @@ start sizing python3 simulation/sizing.py --check
 start board python3 "$skills/pcb-placement/scripts/sync.py" "$name.kicad_pcb" --check
 start loop python3 simulation/loop.py --check
 start trace python3 "$skills/hardware-project/scripts/trace.py" --root . ${firmware:+--firmware "$firmware"}
-for id in library netlist erc pinmap footprints sizing board loop trace; do
+for id in library net-rules netlist erc pinmap footprints sizing board loop trace; do
     wait "${pids[$id]}"
     report "$id" $?
 done

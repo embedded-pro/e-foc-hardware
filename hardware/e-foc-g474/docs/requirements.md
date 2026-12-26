@@ -30,7 +30,6 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 | HW-DRV-003 | FET junctions shall stay at or below 125 °C at 50 V, 5 A, 50 kHz and the maximum ambient. | guide §8 | S0, S2, B |
 | HW-DRV-004 | With the MCU in reset, unpowered or not programmed, all six FETs shall be off: pull-downs on the six PWM inputs and on the six gates. | REQ-PLT-001, REQ-PLT-002, guide §7.5 | R, B |
 | HW-DRV-005 | Drain-source ringing shall stay below 80 % of the FET rating at 50 V and 5 A. Each phase shall have an RC snubber. | guide §2.1, §7.1; D-031 | S2, B |
-| HW-DRV-006 | Each phase shall have a place for an optional 33 µH choke in series with the motor. Without the chokes, a link shall connect the phase. | D-047 | R |
 
 ## Sensing and protection
 
@@ -65,7 +64,6 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 |---|---|---|---|
 | HW-MEC-001 | The outline shall be 85 × 115 mm. Four M3 holes shall stand 5 mm from the edges, 75 × 105 mm apart. | D-050 | R |
 | HW-MEC-002 | The supply, motor, encoder, digital I/O, analog I/O and CAN connectors shall stand on one 115 mm edge in this order, with their openings outwards and level with the edge. The LEDs, UART and node ID switch shall stand on the next edge. | D-046, D-048, D-050 | R |
-| HW-MEC-003 | The standoffs shall be at least 8 mm high when the motor chokes are fitted. | D-047 | R |
 
 ## Indicators
 

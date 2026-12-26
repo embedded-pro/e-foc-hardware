@@ -36,7 +36,6 @@ ROOT_NOTES = [
         "",
         "Grounding: one net, GND, on the bottom copper. Motor current returns through R407 only. No split and no net tie (D-025).",
         "",
-        "Not fitted: L401 to L403, the optional motor chokes (D-047).",
         "Numbering: sheet n holds references n01 to n99.",
     ]), 30.48, 246.38, 1.27, False),
 ]

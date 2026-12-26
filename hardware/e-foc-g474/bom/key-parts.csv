@@ -39,8 +39,6 @@ LED yellow-green,KT-0603YG,C2289,1,LED_0603_1608Metric,C2986030,,D-021; D-044
 Gate turn-off diode,1N5819WS,C191023,7,SOD-323,C22624,,D-027; 40 V 1 A Schottky; basic part; D-049
 Reverse-current blocker PNP,MMBT5401(RANGE:200-300),C8326,1,SOT-23,C21488 C81569,,D-032; 150 V 0.6 A; basic part
 3V3 output capacitor 22 uF tantalum,TAJA226K010RNJ,C11366,1,CP_EIA-3216-18_Kemet-A,C122643,,D-034; 10 V 3 ohm
-Motor choke 33 uH 8 A,TMPC1265HP-330MG-D,C2880059,3,e-foc-g474:L_TAI-TECH_TMPC1265_HandSolder,,option,D-047; not fitted; bottom side
-Choke link 0 ohm 70 A,HoT2512D-3W-0R,C556651,3,R_2512_6332Metric,,,D-047; remove it to fit the choke
 Digital I/O terminal,XY308-2.54-6P,C915915,1,TerminalBlock_Xinya_XY308-2.54-6P,,hand,D-049
 Dual digital output switch 42 V,NCV8402ADDR2G,C109030,1,SOIC-8_3.9x4.9mm_P1.27mm,,,D-049
 Digital I/O TVS 36 V,SMF36A,C2857287,4,D_SOD-123F,C5261928 C5353365,,D-049
