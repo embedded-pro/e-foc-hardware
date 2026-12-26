@@ -28,12 +28,11 @@ P-FET gate Zener 12 V,BZT52C12,C43491,1,D_SOD-123,,,D-008
 Analog supply reference 3.3 V,REF3033AIDBZR,C36658,1,SOT-23,,,D-039
 CAN termination switch,K3-2380S-E1,C145837,1,e-foc-g474:SW_DPDT_Slide_K3-2380S-E1,,,D-023
 Node ID switch,DSHP03TSGER,C3293143,1,SW_DIP_SPSTx03_Slide_KingTek_DSHP03TS_W7.62mm_P1.27mm,,hand,HW-IF-002
-SWD header 2x5 1.27 mm,HX PZ1.27-2x5P TP,C41376037,1,PinHeader_2x05_P1.27mm_Vertical_SMD,,hand,HW-IF-004
+ST-LINK header 2x7 1.27 mm (STDC14),HX PZ1.27-2x7P TP,C41376039,1,PinHeader_2x07_P1.27mm_Vertical_SMD,C5307809,hand,D-056
 Bus terminal,DB128V-5.08-2P-GN-S,C2915639,1,TerminalBlock_CUI_TB007-508-02,C3816270,hand,D-022
 Motor terminal,DB128V-5.08-3P-GN-S,C2915640,1,TerminalBlock_CUI_TB007-508-03,,hand,D-022
 CAN terminal,XY308-2.54-3P,C557686,1,TerminalBlock_Xinya_XY308-2.54-3P,,hand,D-022
 Encoder and analog input terminal,XY308-2.54-5P,C915914,2,TerminalBlock_Xinya_XY308-2.54-5P,,hand,D-048; D-049
-UART header,2.54-1*3PPin,C49257,1,PinHeader_1x03_P2.54mm_Vertical,C42431836,hand,D-022
 LED red,KT-0603R,C2286,1,LED_0603_1608Metric,,,D-021; D-044
 LED yellow-green,KT-0603YG,C2289,1,LED_0603_1608Metric,C2986030,,D-021; D-044
 Gate turn-off diode,1N5819WS,C191023,7,SOD-323,C22624,,D-027; 40 V 1 A Schottky; basic part; D-049

@@ -48,8 +48,8 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 |---|---|---|---|
 | HW-IF-001 | CAN at up to 1 Mbps, with GND in the connector and ESD protection. The bus pins shall survive 24 V. The split termination shall be switchable, both halves together. | R7, D-013, D-042 | R, B |
 | HW-IF-002 | Three switches shall set the CAN node ID offset, read as in the firmware. | `PlatformFactoryImpl.cpp` `ReadBoardIdPins` | R, B |
-| HW-IF-003 | The UART shall have ESD protection and series resistors. | guide §7.4, D-014 | R, B |
-| HW-IF-004 | An SWD connector shall allow programming and debugging, with reset and SWO, and with ESD protection. | D-002, D-043 | R, B |
+| HW-IF-003 | The UART shall leave through the ST-LINK connector, with ESD protection and series resistors. | guide §7.4, D-014, D-056 | R, B |
+| HW-IF-004 | An STDC14 connector shall allow programming and debugging with an ST-LINK V3, with reset and SWO, and with ESD protection. | D-002, D-043, D-056 | R, B |
 | HW-IF-005 | An EEPROM of at least 512 bytes on I2C3 shall hold parameters, calibration and faults. | R5, REQ-CMS-004, REQ-PRO-006 | R, B |
 | HW-IF-006 | A serial NOR flash of at least 328 KB shall hold the staged firmware pack and its journal. | R6, REQ-FWU-002, `bootloader.md` Part A | R, S0, B |
 | HW-IF-007 | A 24 MHz crystal shall clock the MCU, within the CAN bit-timing tolerance. | `PinsAndPeripherals.cpp` (`hse_value`), R7 | R, B |
@@ -63,7 +63,7 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 | ID | Requirement | Source | Verify |
 |---|---|---|---|
 | HW-MEC-001 | The outline shall be 85 × 115 mm. Four M3 holes shall stand 5 mm from the edges, 75 × 105 mm apart. | D-050 | R |
-| HW-MEC-002 | The supply, motor, encoder, digital I/O, analog I/O and CAN connectors shall stand on one 115 mm edge in this order, with their openings outwards and level with the edge. The LEDs, UART and node ID switch shall stand on the next edge. | D-046, D-048, D-050 | R |
+| HW-MEC-002 | The supply, motor, encoder, digital I/O, analog I/O and CAN connectors shall stand on one 115 mm edge in this order, with their openings outwards and level with the edge. The LEDs and the node ID switch shall stand on the next edge. | D-046, D-048, D-050, D-056 | R |
 
 ## Indicators
 

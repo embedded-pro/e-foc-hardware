@@ -894,12 +894,6 @@
       "/7 CAN and UART/TERM_MID": [
         "SIGNAL"
       ],
-      "/7 CAN and UART/UART_RX_C": [
-        "SIGNAL"
-      ],
-      "/7 CAN and UART/UART_TX_C": [
-        "SIGNAL"
-      ],
       "/8 Encoder and Hall input/ENC_5V": [
         "PWR_0p5A"
       ],
@@ -1134,7 +1128,13 @@
       "UART_RX": [
         "SIGNAL"
       ],
+      "UART_RX_C": [
+        "SIGNAL"
+      ],
       "UART_TX": [
+        "SIGNAL"
+      ],
+      "UART_TX_C": [
         "SIGNAL"
       ],
       "VBUS": [

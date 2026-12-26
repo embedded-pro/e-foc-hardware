@@ -1,4 +1,4 @@
-"""Sheet 7: CAN and UART with their protection (D-013, D-014, D-023, D-042)."""
+"""Sheet 7: CAN and UART with their protection (D-013, D-014, D-023, D-042, D-056)."""
 from parts import C, R, active, classes, test_points
 from sch import Sheet
 
@@ -68,30 +68,24 @@ def build(project, values):
         "Set SW701 on at the two ends of the bus only. The same slider moves both halves, so the bus stays balanced.",
         "Four 120 ohm basic parts replace two 60.4 ohm ones: same value, twice the power, no extended-part fee."])
 
-    sh.box(15.24, 134.62, 205.74, 228.6, "UART, 3.3 V only (HW-IF-003)")
-    j2 = active(sh, "J702", "2.54-1*3PPin", "Connector_Generic:Conn_01x03", "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
-                185.42, 165.1, "UART: 1 GND, 2 RX (into the board), 3 TX (out of the board), v1's order", value="UART")
-    j2.fpos = (-1.27, -8.89, "left")
+    sh.box(15.24, 134.62, 205.74, 228.6, "UART on J601, 3.3 V only (HW-IF-003, D-056)")
     ra = R(sh, "R721", "100", 68.58, 160.02, "UART_TX", "UART_TX_C", "Series protection", rot=90)
     rb = R(sh, "R722", "100", 68.58, 175.26, "UART_RX", "UART_RX_C", "Series protection", rot=90)
     rc = R(sh, "R723", "10k", 38.1, 162.56, "+3V3", "UART_RX", "Idle level with nothing connected", rot=0)
     sh.rail("UART_RX", 175.26, [rc["2"], rb["1"]], label="left", ext=2.54)
     sh.net(ra["1"], "UART_TX")
     e = active(sh, "D721", "SRV05-4-P-T7", "Power_Protection:SRV05-4", "Package_TO_SOT_SMD:SOT-23-6", 114.3, 167.64,
-               "UART ESD clamp (D-014)", value="SRV05-4")
+               "UART ESD clamp, two channels per line (D-014, D-056)", value="SRV05-4")
     e.fpos = (2.54, -16.51, "left")
-    sh.path("UART_TX_C", [ra["2"], (91.44, 160.02), (91.44, 165.1), e["1"]])
-    sh.path("UART_RX_C", [rb["2"], (91.44, 175.26), (91.44, 170.18), e["3"]])
-    sh.label("UART_TX_C", (76.2, 160.02), (1, 0))
-    sh.label("UART_RX_C", (76.2, 175.26), (1, 0))
-    sh.nets(e, {"4": None, "6": None, "5": "+3V3", "2": "GND"})
-    sh.path("GND", [j2["1"], (160.02, 162.56), (160.02, 175.26)])
-    sh.label("GND", (160.02, 175.26), (0, 1))
-    sh.nets(j2, {"2": "UART_RX_C", "3": "UART_TX_C"})
+    sh.path("UART_TX_C", [ra["2"], (86.36, 160.02), (86.36, 165.1), e["1"]])
+    sh.path("UART_RX_C", [rb["2"], (86.36, 175.26), (86.36, 170.18), e["3"]])
+    sh.label("UART_TX_C", (86.36, 160.02), (1, 0))
+    sh.label("UART_RX_C", (86.36, 175.26), (1, 0))
+    sh.nets(e, {"6": "UART_TX_C", "4": "UART_RX_C", "5": "+3V3", "2": "GND"})
     C(sh, "C721", "100n_0603_50V_X7R", 152.4, 195.58, "+3V3", "GND", "D721 clamp rail bypass")
     sh.note(20.32, 212.09, [
-        "D721 clamps to +3V3, because PA3 is a 3.3 V-only pin. It also feeds +3V3 from the adapter: connect a 3.3 V one only, after VBUS.",
-        "J702 keeps v1's order: pin 2 goes into the MCU, pin 3 comes out of it (v1 J5 to the TM4C's PC4 U7RX and PC5 U7TX)."])
+        "D721 clamps to +3V3, because PA3 is a 3.3 V-only pin.",
+        "J601 (sheet 6): pin 13 goes into the MCU, pin 14 comes out of it (UM2448 Table 6, named from the target)."])
 
     sh.box(15.24, 233.68, 205.74, 276.86, "Test points")
     test_points(sh, 27.94, 261.62, 701, ["CAN_TX", "CAN_RX", "CANH", "CANL", "UART_TX", "UART_RX", "GND"], pitch=22.86)

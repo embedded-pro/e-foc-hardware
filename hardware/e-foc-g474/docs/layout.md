@@ -5,7 +5,7 @@ The board file is the source for positions. This page gives the reasons, the own
 ## Floorplan
 
 - The outline is larger than v1's (D-050). The connectors follow maxon's ESCON 50/5 (D-046). The two controller headers of v1 are gone.
-- CAN runs in line from J701 through D701 to U701. D601 stands between J601 and the MCU (D-043).
+- CAN runs in line from J701 through D701 to U701. D601 stands between J601 and the MCU (D-043). D721 stands at J601's UART pins (D-056).
 - Power runs along the left and the bottom edge. The gate parts stand between the bridge and the driver. The amplifiers are below the driver, each with its gain resistors at its pins. The MCU and the logic are on the right.
 - The legs are stacked in the order of the motor terminal, A to C (D-052). All three have the same arrangement: low side, snubber, high side. The snubber stands between the FETs, so both gates can leave to the right.
 - PHx leaves each leg to the left and goes straight to its terminal pin, on the top layer (D-051).

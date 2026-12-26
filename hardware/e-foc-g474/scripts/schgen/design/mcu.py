@@ -58,13 +58,13 @@ def build(project, values):
         "Load: 12 pF each and about 4 pF of copper give 10 pF, the crystal's CL.",
         "Start-up: 0.77 mA/V needed, 1.5 mA/V allowed (DS12288 Table 41)."])
 
-    sh.box(292.1, 86.36, 405.13, 147.32, "Debug: SWD, 1.27 mm, 10 pins, ESD array (D-043)")
-    j = active(sh, "J601", "HX PZ1.27-2x5P TP", "Connector:Conn_ARM_JTAG_SWD_10",
-               "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD", 317.5, 116.84,
-               "SWD and SWO, Arm Cortex 10-pin (HW-IF-004)", value="SWD")
-    j.fpos = (12.7, -13.97, "left")
-    sh.nets(j, {"1": "+3V3", "2": "SWDIO", "3": "GND", "4": "SWCLK", "5": "GND", "6": "SWO", "7": None, "8": None, "9": "GND",
-                "10": "NRST"})
+    sh.box(292.1, 86.36, 405.13, 147.32, "Debug and UART: ST-LINK, STDC14 (D-043, D-056)")
+    j = active(sh, "J601", "HX PZ1.27-2x7P TP", "Connector:Conn_ST_STDC14",
+               "Connector_PinHeader_1.27mm:PinHeader_2x07_P1.27mm_Vertical_SMD", 317.5, 116.84,
+               "SWD, SWO and UART for an ST-LINK V3 (HW-IF-003, HW-IF-004)", value="STDC14")
+    j.fpos = (-10.16, -19.05, "left")
+    sh.nets(j, {"1": None, "2": None, "3": "+3V3", "4": "SWDIO", "5": "GND", "6": "SWCLK", "7": "GND", "8": "SWO", "9": None,
+                "10": None, "11": "GND", "12": "NRST", "13": "UART_RX_C", "14": "UART_TX_C"})
     d = active(sh, "D601", "SRV05-4-P-T7", "Power_Protection:SRV05-4", "Package_TO_SOT_SMD:SOT-23-6", 372.11, 116.84,
                "SWD ESD clamp (D-043)", value="SRV05-4")
     d.fpos = (2.54, -16.51, "left")
