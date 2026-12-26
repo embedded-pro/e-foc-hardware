@@ -300,7 +300,7 @@
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q103"
-			(at 2.625 0.000001 0)
+			(at -2.4395 -0.021 0)
 			(layer "F.SilkS")
 			(uuid "a8343423-162d-570f-bee8-943984803fb6")
 			(effects
@@ -2239,7 +2239,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R103"
-			(at 3.1 0 0)
+			(at 2.94 -0.037 0)
 			(layer "F.SilkS")
 			(uuid "5ca05f5a-7333-5784-8e6c-c8caa3e77969")
 			(effects
@@ -3730,7 +3730,7 @@
 		(descr "Infineon PG-TSDSON-8 FL, 3.3 x 3.3 mm, P0.65 mm; sources in scripts/make_library.py")
 		(tags "TSDSON-8 FL MOSFET")
 		(property "Reference" "Q422"
-			(at 1.325 -3.8 0)
+			(at 0.009 -3.679 0)
 			(layer "F.SilkS")
 			(uuid "c39a8907-f833-580a-924b-a1321e9369ac")
 			(effects
@@ -5799,7 +5799,7 @@
 		(descr "Inductor, Changjiang, FNR8040S, 8.0x8.0x4.0mm, (https://datasheet.lcsc.com/lcsc/1806131217_cjiang-Changjiang-Microelectronics-Tech-FNR5040S3R3NT_C167960.pdf)")
 		(tags "wirewound power shielded")
 		(property "Reference" "L201"
-			(at -5.6 5.2 0)
+			(at -5.729 0.017 0)
 			(layer "F.SilkS")
 			(uuid "1fb5acfb-ebb4-58b3-9b2c-4f2f9e934e6e")
 			(effects
@@ -6709,7 +6709,7 @@
 		(descr "Fuse SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "fuse")
 		(property "Reference" "F101"
-			(at 4.3 -0.1 0)
+			(at 3.622 0.037 0)
 			(layer "F.SilkS")
 			(uuid "e6f56c0c-7bbb-5f8d-91a8-d1f8b75cfd6f")
 			(effects
@@ -7348,7 +7348,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R453"
-			(at 0 -1.5 180)
+			(at -2.94 0.037 0)
 			(layer "F.SilkS")
 			(uuid "a7a9df0d-f983-5c10-a7b9-b9faaf03d521")
 			(effects
@@ -9513,7 +9513,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C412"
-			(at 0.0088 -2.2304 270)
+			(at 2.96 0.037 0)
 			(layer "F.SilkS")
 			(uuid "33390f50-0965-5692-bc85-b70450fe3420")
 			(effects
@@ -9939,7 +9939,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R205"
-			(at 2.3 0.7 0)
+			(at 1.987 -0.01 0)
 			(layer "F.SilkS")
 			(uuid "2be15430-39ff-5a52-992e-b8b338d0fc19")
 			(effects
@@ -10912,7 +10912,7 @@
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J702"
-			(at -2.08 2.474 0)
+			(at -2.203 2.515 0)
 			(layer "F.SilkS")
 			(uuid "969985f4-6e9d-5af3-a29a-373202284472")
 			(effects
@@ -11881,7 +11881,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C214"
-			(at 3.4 0 90)
+			(at 2.94 0.037 90)
 			(layer "F.SilkS")
 			(uuid "8f70b929-7467-5fae-b4f4-4e65c1b4cb7a")
 			(effects
@@ -13394,7 +13394,7 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U202"
-			(at -0.000001 2.45 0)
+			(at -0.029 2.367 0)
 			(layer "F.SilkS")
 			(uuid "94c75df9-4acd-5ac5-b0c9-ce5876c8ff70")
 			(effects
@@ -14068,7 +14068,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R102"
-			(at 0 -1.425 90)
+			(at -0.987 -2.19 0)
 			(layer "F.SilkS")
 			(uuid "2bd2c79a-0b60-5ace-874b-1e3819565881")
 			(effects
@@ -15002,7 +15002,7 @@
 		(descr "Resistor SMD 2512 (6332 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R407"
-			(at -0.07 0.8588 0)
+			(at 5.329 -0.037 0)
 			(layer "F.SilkS")
 			(uuid "5dd6fdfc-3a64-527c-8369-9c2a8e587899")
 			(effects
@@ -15215,7 +15215,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R206"
-			(at 0 1.5 0)
+			(at -2.94 0.037 0)
 			(layer "F.SilkS")
 			(uuid "d4f5ad14-1aac-599e-99a7-a3c9a0f96555")
 			(effects
@@ -15428,7 +15428,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C422"
-			(at -0.4088 2.2304 90)
+			(at 2.96 0.037 0)
 			(layer "F.SilkS")
 			(uuid "18f0b96c-e53f-5871-ab34-e45dd3d4616e")
 			(effects
@@ -15641,7 +15641,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C213"
-			(at 0 1.425001 0)
+			(at -1.46 1.863 0)
 			(layer "F.SilkS")
 			(uuid "08c84377-f29e-5bd0-bde6-ee833b37b134")
 			(effects
@@ -15855,7 +15855,7 @@
 		(descr "surface-mounted straight pin header, 2x05, 1.27mm pitch, double rows")
 		(tags "Surface mounted pin header SMD 2x05 1.27mm double row")
 		(property "Reference" "J601"
-			(at 0 -1.504 0)
+			(at -0.077 -5.04 0)
 			(layer "F.SilkS")
 			(uuid "10475c92-4737-5e49-b20f-64b81db32590")
 			(effects
@@ -20997,7 +20997,7 @@
 		(descr "Terminal Block Xinya XY308-2.54-6P, 6 pins, pitch 2.54mm, size 15.7x6.5mm, drill diameter 1.2mm, pad diameter 2mm, http://www.xinyaelectronic.com/product/xy308-254")
 		(tags "THT Terminal Block Xinya XY308-2.54-6P pitch 2.54mm size 15.7x6.5mm drill 1.2mm pad 2mm")
 		(property "Reference" "J1001"
-			(at -2.33 0.1048 0)
+			(at 6.347 -5.359 0)
 			(layer "F.SilkS")
 			(uuid "4ee34512-0aca-5915-ad19-29fca77b3a5c")
 			(effects
@@ -22282,7 +22282,7 @@
 		(descr "Terminal Block Xinya XY308-2.54-5P, 5 pins, pitch 2.54mm, size 13.2x6.5mm, drill diameter 1.2mm, pad diameter 2mm, http://www.xinyaelectronic.com/product/xy308-254")
 		(tags "THT Terminal Block Xinya XY308-2.54-5P pitch 2.54mm size 13.2x6.5mm drill 1.2mm pad 2mm")
 		(property "Reference" "J801"
-			(at -2.33 0.924 0)
+			(at 5.147 -4.94 0)
 			(layer "F.SilkS")
 			(uuid "767f5bd2-98a6-5edf-b503-1ae6737780f6")
 			(effects
@@ -24641,7 +24641,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R451"
-			(at -0.1 -1.4 180)
+			(at -2.935 0.037 0)
 			(layer "F.SilkS")
 			(uuid "a9904859-914a-5f60-a87e-59da46263ef0")
 			(effects
@@ -25783,7 +25783,7 @@
 		(descr "CP, Radial series, Radial, pin pitch=5.00mm, diameter=12.5mm, height=20mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 5.00mm diameter 12.5mm height 20mm Electrolytic Capacitor")
 		(property "Reference" "C101"
-			(at 8.823959 4.7 180)
+			(at 9.668959 -0.047 0)
 			(layer "F.SilkS")
 			(uuid "6195d191-0785-595e-8272-9f1ac4687180")
 			(effects
@@ -29387,7 +29387,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R101"
-			(at 2.4 -0.1 0)
+			(at 2.903 -0.037 90)
 			(layer "F.SilkS")
 			(uuid "f458b177-4ea1-5ce3-84c3-19c7843b5bad")
 			(effects
@@ -32055,7 +32055,7 @@
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C411"
-			(at -2.7712 -0.0504 270)
+			(at 3.745 0.017 0)
 			(layer "F.SilkS")
 			(uuid "65f4315c-ad2f-5d9c-a1d0-33dfc672cde0")
 			(effects
@@ -32268,7 +32268,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R452"
-			(at 0.125 -1.3 180)
+			(at -2.94 0.037 0)
 			(layer "F.SilkS")
 			(uuid "dde3d0bb-7879-5266-8afd-f613202ef83c")
 			(effects
@@ -32481,7 +32481,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C452"
-			(at 0 -1.3 0)
+			(at 2.96 0.037 0)
 			(layer "F.SilkS")
 			(uuid "18bf15e9-f907-5a82-9d07-037711789e90")
 			(effects
@@ -32694,7 +32694,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C212"
-			(at -0.1 -2.9 180)
+			(at -0.34 -2.363 0)
 			(layer "F.SilkS")
 			(uuid "e9ca2127-94a2-54ed-9aed-f8c6cf8edeb1")
 			(effects
@@ -33120,7 +33120,7 @@
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C203"
-			(at 3 0.1 180)
+			(at -2.733 -0.49 0)
 			(layer "F.SilkS")
 			(uuid "620e796b-6362-57dc-8f72-08b4338e0008")
 			(effects
@@ -34185,7 +34185,7 @@
 		(descr "Resistor SMD 2512 (6332 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R402"
-			(at 2.5 2.7 0)
+			(at 5.21 0.037 0)
 			(layer "F.SilkS")
 			(uuid "f2640d2e-8698-5b0f-8f93-44e20c578f95")
 			(effects
@@ -34398,7 +34398,7 @@
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C201"
-			(at 2.995 -0.000001 0)
+			(at 2.767 0.005 0)
 			(layer "F.SilkS")
 			(uuid "3f1542de-85a4-58b9-a66b-a93df2d3456f")
 			(effects
@@ -35037,7 +35037,7 @@
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C421"
-			(at -2.8288 0.0504 90)
+			(at 3.745 0.017 0)
 			(layer "F.SilkS")
 			(uuid "1156c07c-ea66-405e-950a-300fb60a97a1")
 			(effects
@@ -35698,7 +35698,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C103"
-			(at 0 1.425 90)
+			(at 0.713 2.21 0)
 			(layer "F.SilkS")
 			(uuid "7f2d0236-f14b-5656-a0c8-22f02c768bc2")
 			(effects
@@ -37402,7 +37402,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C451"
-			(at -0.2 -1.2304 180)
+			(at 2.865 0.037 0)
 			(layer "F.SilkS")
 			(uuid "084dca4d-c350-59a2-a453-199c087ccf5e")
 			(effects
@@ -39305,7 +39305,7 @@
 		(descr "Tantalum Capacitor SMD Kemet-A (3216-18 Metric), IPC-7352 nominal, (Body size from: http://www.kemet.com/Lists/ProductCatalog/Attachments/253/KEM_TC101_STD.pdf)")
 		(tags "capacitor tantalum")
 		(property "Reference" "C222"
-			(at -1.8 2.8 180)
+			(at -0.443 2.71 0)
 			(layer "F.SilkS")
 			(uuid "9e969e46-b46e-5ea8-8e7a-030312c3e430")
 			(effects
@@ -40667,7 +40667,7 @@
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "D102"
-			(at 3.4 -1.1 0)
+			(at 3.833 -0.017 90)
 			(layer "F.SilkS")
 			(uuid "baa6bc53-1036-541f-9d11-413a2e9a89be")
 			(effects
@@ -41769,7 +41769,7 @@
 		(descr "Diode SMC (DO-214AB)")
 		(tags "Diode SMC (DO-214AB)")
 		(property "Reference" "D101"
-			(at 5.7 -2 0)
+			(at 5.367 0.005 0)
 			(layer "F.SilkS")
 			(uuid "50463556-fb2c-5443-b6c2-bc60dd1e49b4")
 			(effects
@@ -42102,7 +42102,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C221"
-			(at -0.3 -1.6 270)
+			(at 2.167 -0.865 0)
 			(layer "F.SilkS")
 			(uuid "74514626-6f49-55f7-a872-480ab309478b")
 			(effects
@@ -42315,7 +42315,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R204"
-			(at -0.1 -1.4 90)
+			(at 0.003 -1.337 90)
 			(layer "F.SilkS")
 			(uuid "09e6c060-62aa-5b7a-ab93-7f106324e204")
 			(effects
@@ -42528,7 +42528,7 @@
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C202"
-			(at 2.995001 0 0)
+			(at 2.767 0.01 0)
 			(layer "F.SilkS")
 			(uuid "5c4798d4-3459-5d80-b3f9-684a323946cc")
 			(effects
@@ -42742,7 +42742,7 @@
 		(descr "Terminal Block Xinya XY308-2.54-3P, 3 pins, pitch 2.54mm, size 8.12x6.5mm, drill diameter 1.2mm, pad diameter 2mm, http://www.xinyaelectronic.com/product/xy308-254")
 		(tags "THT Terminal Block Xinya XY308-2.54-3P pitch 2.54mm size 8.12x6.5mm drill 1.2mm pad 2mm")
 		(property "Reference" "J701"
-			(at 7.47 0.124 0)
+			(at -2.453 0.16 0)
 			(layer "F.SilkS")
 			(uuid "6a753396-6e99-5fbb-aa9a-d27f4ebb2ae1")
 			(effects
@@ -43229,7 +43229,7 @@
 		(descr "Terminal Block CUI TB007-508-03, 3 pins, pitch 5.08mm, size 15.8x10.2mm, drill diameter 1.6mm, pad diameter 2.4mm, https://www.cuidevices.com/product/resource/tb007-508.pdf")
 		(tags "THT Terminal Block CUI TB007-508-03 pitch 5.08mm size 15.8x10.2mm drill 1.6mm pad 2.4mm")
 		(property "Reference" "J401"
-			(at 2.0312 0.274 0)
+			(at 5.427 -6.79 0)
 			(layer "F.SilkS")
 			(uuid "409e1e25-9358-5ae9-8926-7cdf2559cb05")
 			(effects
@@ -43908,7 +43908,7 @@
 		(descr "TO-252/DPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO252/PG-TO252-3-1/")
 		(tags "DPAK TO-252 DPAK-3 TO-252-3 SOT-428")
 		(property "Reference" "Q101"
-			(at -1.84 4.195 0)
+			(at -6.881 -0.8215 90)
 			(layer "F.SilkS")
 			(uuid "a142ef50-cb66-573e-93e3-b93f21f322b6")
 			(effects
@@ -45938,7 +45938,7 @@
 		(descr "Terminal Block CUI TB007-508-02, 2 pins, pitch 5.08mm, size 10.8x10.2mm, drill diameter 1.6mm, pad diameter 2.4mm, https://www.cuidevices.com/product/resource/tb007-508.pdf")
 		(tags "THT Terminal Block CUI TB007-508-02 pitch 5.08mm size 10.8x10.2mm drill 1.6mm pad 2.4mm")
 		(property "Reference" "J101"
-			(at 2.85 2.674 0)
+			(at -3.473 0.21 0)
 			(layer "F.SilkS")
 			(uuid "a743f053-294e-5126-87fd-3298fcab5ee8")
 			(effects
@@ -46503,7 +46503,7 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D923"
-			(at 1.59 2.1888 0)
+			(at 1.513 2.11 0)
 			(layer "F.SilkS")
 			(uuid "f4020cab-be48-5112-99c2-ffb1858d52b2")
 			(effects
@@ -47832,7 +47832,7 @@
 		(descr "HSOP, 8 Pin (https://www.st.com/resource/en/datasheet/l5973d.pdf)")
 		(tags "HSOP SO")
 		(property "Reference" "U201"
-			(at 2.245 3.5 0)
+			(at 0.125 3.367 0)
 			(layer "F.SilkS")
 			(uuid "25d3dd55-6065-59ef-a573-607bb25bc562")
 			(effects
@@ -48971,7 +48971,7 @@
 		(descr "Resistor SMD 2512 (6332 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R403"
-			(at 2.4 2.4 0)
+			(at 5.21 0.037 0)
 			(layer "F.SilkS")
 			(uuid "a75f04e0-bdec-5340-b4a5-8c00c9fd9a20")
 			(effects
@@ -49823,7 +49823,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R201"
-			(at -2.2 1.8 180)
+			(at -2.897 0.063 90)
 			(layer "F.SilkS")
 			(uuid "b4deef52-01b7-54b8-aacf-d1a36422fc65")
 			(effects
@@ -51838,7 +51838,7 @@
 		(descr "Infineon PG-TSDSON-8 FL, 3.3 x 3.3 mm, P0.65 mm; sources in scripts/make_library.py")
 		(tags "TSDSON-8 FL MOSFET")
 		(property "Reference" "Q412"
-			(at 1.225 -3.9 0)
+			(at 0.009 -3.679 0)
 			(layer "F.SilkS")
 			(uuid "944705ba-b78e-5a97-b4d9-fc374a01ed8c")
 			(effects
@@ -53659,7 +53659,7 @@
 		(descr "Resistor SMD 2512 (6332 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R401"
-			(at 2.4 2.4 0)
+			(at 5.215 0.037 0)
 			(layer "F.SilkS")
 			(uuid "71685a19-9f5a-5f21-aced-8ff80e046ed7")
 			(effects
@@ -54085,7 +54085,7 @@
 		(descr "TO-252/DPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO252/PG-TO252-3-1/")
 		(tags "DPAK TO-252 DPAK-3 TO-252-3 SOT-428")
 		(property "Reference" "Q102"
-			(at 3.26 -4.2725 0)
+			(at 6.189 0.0095 0)
 			(layer "F.SilkS")
 			(uuid "725b55d4-3a5e-5a6a-ac77-482991294649")
 			(effects
@@ -54472,7 +54472,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R211"
-			(at -3.3 0.9 90)
+			(at -2.903 0.638 90)
 			(layer "F.SilkS")
 			(uuid "b5c81f18-c1a1-5e4e-83c8-eb5605bae158")
 			(effects
@@ -55794,7 +55794,7 @@
 		(descr "Infineon PG-TSDSON-8 FL, 3.3 x 3.3 mm, P0.65 mm; sources in scripts/make_library.py")
 		(tags "TSDSON-8 FL MOSFET")
 		(property "Reference" "Q411"
-			(at -1.325 -3.8 0)
+			(at -0.009 3.725 0)
 			(layer "F.SilkS")
 			(uuid "1e7424ba-5aee-5011-92fe-29a128cc7652")
 			(effects
@@ -56819,7 +56819,7 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D921"
-			(at -0.0388 1.56 90)
+			(at 1.513 -2.185 0)
 			(layer "F.SilkS")
 			(uuid "5df7d433-17fd-5dfd-9541-1ade16a1a601")
 			(effects
@@ -58055,7 +58055,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C432"
-			(at 0.0088 -2.2304 270)
+			(at 2.96 0.037 0)
 			(layer "F.SilkS")
 			(uuid "abc6ae10-f114-5b71-ba0c-cb9409fe47a6")
 			(effects
@@ -62006,7 +62006,7 @@
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C102"
-			(at 0 3 180)
+			(at 1.333 2.59 0)
 			(layer "F.SilkS")
 			(uuid "5b9aa118-7968-556c-a02e-87dd927a8dd2")
 			(effects
@@ -62432,7 +62432,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R104"
-			(at -2 -0.4 180)
+			(at -1.913 0.024 0)
 			(layer "F.SilkS")
 			(uuid "efdc87a6-0479-564e-8243-9fbb70bbf151")
 			(effects
@@ -63071,7 +63071,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C453"
-			(at 0.0196 -1.2588 0)
+			(at 2.96 0.037 0)
 			(layer "F.SilkS")
 			(uuid "a40364cd-3a4a-5e53-9828-4bbd18fe1b72")
 			(effects
@@ -63497,7 +63497,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R202"
-			(at 2.3 -0.7 180)
+			(at -2.897 -0.337 90)
 			(layer "F.SilkS")
 			(uuid "64c946fd-d2d2-50b3-954b-8d10d23673ce")
 			(effects
@@ -65960,7 +65960,7 @@
 		(descr "Infineon PG-TSDSON-8 FL, 3.3 x 3.3 mm, P0.65 mm; sources in scripts/make_library.py")
 		(tags "TSDSON-8 FL MOSFET")
 		(property "Reference" "Q431"
-			(at -1.325 -3.9 0)
+			(at -0.009 3.725 0)
 			(layer "F.SilkS")
 			(uuid "0eb24416-b43a-5e91-a1e6-e15c7dd65941")
 			(effects
@@ -66531,7 +66531,7 @@
 		(descr "Infineon PG-TSDSON-8 FL, 3.3 x 3.3 mm, P0.65 mm; sources in scripts/make_library.py")
 		(tags "TSDSON-8 FL MOSFET")
 		(property "Reference" "Q421"
-			(at -1.375 -3.9 0)
+			(at -0.009 3.725 0)
 			(layer "F.SilkS")
 			(uuid "77346de1-47ac-53fd-b2df-81df6b45a357")
 			(effects
@@ -67102,7 +67102,7 @@
 		(descr "Infineon PG-TSDSON-8 FL, 3.3 x 3.3 mm, P0.65 mm; sources in scripts/make_library.py")
 		(tags "TSDSON-8 FL MOSFET")
 		(property "Reference" "Q432"
-			(at 1.325 -3.7196 0)
+			(at 0.009 -3.679 0)
 			(layer "F.SilkS")
 			(uuid "3db7c3cc-2b5b-53d0-96b3-08e0001d43ea")
 			(effects
@@ -70806,7 +70806,7 @@
 		(descr "Terminal Block Xinya XY308-2.54-5P, 5 pins, pitch 2.54mm, size 13.2x6.5mm, drill diameter 1.2mm, pad diameter 2mm, http://www.xinyaelectronic.com/product/xy308-254")
 		(tags "THT Terminal Block Xinya XY308-2.54-5P pitch 2.54mm size 13.2x6.5mm drill 1.2mm pad 2mm")
 		(property "Reference" "J1002"
-			(at 5.1752 -2.39 90)
+			(at 5.147 -5.354 0)
 			(layer "F.SilkS")
 			(uuid "b742d510-2558-56fd-be19-79079550f316")
 			(effects
@@ -73914,7 +73914,7 @@
 		(descr "module CMS SOT223 4 pins")
 		(tags "CMS SOT")
 		(property "Reference" "U203"
-			(at 0 4.4 90)
+			(at 4.833 0.021 0)
 			(layer "F.SilkS")
 			(uuid "0827f1b8-40af-54f3-8f13-4f7af238df3d")
 			(effects
@@ -75181,7 +75181,7 @@
 		(descr "Inductor, Changjiang, FNR5040S, 5.0x5.0x4.0mm, (https://datasheet.lcsc.com/lcsc/1806131217_cjiang-Changjiang-Microelectronics-Tech-FNR5040S3R3NT_C167960.pdf)")
 		(tags "wirewound power shielded")
 		(property "Reference" "L202"
-			(at -0.000001 3.6 0)
+			(at -3.233 0.009 90)
 			(layer "F.SilkS")
 			(uuid "2ed70bd1-3e7d-585b-ae3e-f941e2de1bc6")
 			(effects
@@ -76870,7 +76870,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C211"
-			(at -0.1 -3.4 0)
+			(at 0.045 -3.213 0)
 			(layer "F.SilkS")
 			(uuid "40b5715a-c169-57ea-9021-d25cd6b82231")
 			(effects
@@ -77296,7 +77296,7 @@
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C431"
-			(at -2.7712 -0.0504 270)
+			(at 3.745 0.017 0)
 			(layer "F.SilkS")
 			(uuid "fee0e8eb-5e45-5406-81e0-56a80a9c021c")
 			(effects
@@ -77509,7 +77509,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C205"
-			(at -3.5 0.1 90)
+			(at -2.96 0.037 90)
 			(layer "F.SilkS")
 			(uuid "f2e8209c-846f-51be-8383-2732919d0e1e")
 			(effects
@@ -77935,7 +77935,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R203"
-			(at 0.6 1.425001 90)
+			(at 1.987 -0.01 0)
 			(layer "F.SilkS")
 			(uuid "6b1add27-db8d-5feb-a567-98c65dbfcffc")
 			(effects
@@ -78148,7 +78148,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R212"
-			(at 3.2 0 90)
+			(at 2.897 0.638 90)
 			(layer "F.SilkS")
 			(uuid "edfcc054-b1cd-5e3e-9fb2-cfab234a0734")
 			(effects
@@ -97740,7 +97740,7 @@
 		(net "/1 Power entry and protection/PFET_G")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30067)
+		(priority 30064)
 		(attr
 			(teardrop
 				(type padvia)
@@ -97869,7 +97869,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_EN")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30066)
+		(priority 30063)
 		(attr
 			(teardrop
 				(type padvia)
@@ -97909,7 +97909,7 @@
 		(net "/4 Three-phase bridge and shunts/SNUB_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30025)
+		(priority 30022)
 		(attr
 			(teardrop
 				(type padvia)
@@ -97949,7 +97949,7 @@
 		(net "PH_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30050)
+		(priority 30047)
 		(attr
 			(teardrop
 				(type padvia)
@@ -97991,7 +97991,7 @@
 		(net "+3V3")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30015)
+		(priority 30012)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98034,7 +98034,7 @@
 		(net "PGOOD_12V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30028)
+		(priority 30025)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98078,7 +98078,7 @@
 		(net "PGOOD_12V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30068)
+		(priority 30065)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98116,7 +98116,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30069)
+		(priority 30066)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98154,7 +98154,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30051)
+		(priority 30048)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98230,7 +98230,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30052)
+		(priority 30049)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98272,7 +98272,7 @@
 		(net "/4 Three-phase bridge and shunts/SRC_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30053)
+		(priority 30050)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98351,7 +98351,7 @@
 		(net "/1 Power entry and protection/BLK_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30048)
+		(priority 30045)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98391,7 +98391,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_EN")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30042)
+		(priority 30039)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98426,49 +98426,10 @@
 		)
 	)
 	(zone
-		(net "/4 Three-phase bridge and shunts/SRC_C")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30009)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 191.317106 166.6) (xy 191.075991 166.616931) (xy 190.74589 166.661134) (xy 190.388246 166.708637)
-				(xy 190.227857 166.722726) (xy 190.091106 166.725) (xy 190.091106 166.75) (xy 190.85 167.3625) (xy 190.841353 167.305169)
-				(xy 190.842813 167.251585) (xy 190.873151 167.153069) (xy 190.939601 167.063433) (xy 191.044208 166.983939)
-				(xy 191.181817 166.9236) (xy 191.254652 166.905909) (xy 191.317106 166.9)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 191.313079 166.603718) (xy 191.317077 166.61173) (xy 191.317106 166.61255) (xy 191.317106 166.889354)
-				(xy 191.313679 166.897627) (xy 191.306508 166.901002) (xy 191.254652 166.905909) (xy 191.254637 166.905911)
-				(xy 191.18182 166.923598) (xy 191.181819 166.923598) (xy 191.04421 166.983937) (xy 191 167.017533)
-				(xy 190.939601 167.063433) (xy 190.873151 167.153069) (xy 190.842813 167.251585) (xy 190.841353 167.305169)
-				(xy 190.85 167.3625) (xy 190.153057 166.8) (xy 190.095458 166.753512) (xy 190.091172 166.745649)
-				(xy 190.091106 166.744407) (xy 190.091106 166.736506) (xy 190.094533 166.728233) (xy 190.10261 166.724808)
-				(xy 190.227857 166.722726) (xy 190.388246 166.708637) (xy 190.74589 166.661134) (xy 191.075638 166.616978)
-				(xy 191.076338 166.616906) (xy 191.304586 166.600879)
-			)
-		)
-	)
-	(zone
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_EN")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30044)
+		(priority 30041)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98505,7 +98466,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_EN")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30024)
+		(priority 30021)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98584,7 +98545,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30070)
+		(priority 30067)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98619,49 +98580,10 @@
 		)
 	)
 	(zone
-		(net "/4 Three-phase bridge and shunts/SRC_B")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30010)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 191.317106 154.6) (xy 191.075991 154.616931) (xy 190.74589 154.661134) (xy 190.388246 154.708637)
-				(xy 190.227857 154.722726) (xy 190.091106 154.725) (xy 190.091106 154.75) (xy 190.85 155.3625) (xy 190.841353 155.305169)
-				(xy 190.842813 155.251585) (xy 190.873151 155.153069) (xy 190.939601 155.063433) (xy 191.044208 154.983939)
-				(xy 191.181817 154.9236) (xy 191.254652 154.905909) (xy 191.317106 154.9)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 191.313079 154.603718) (xy 191.317077 154.61173) (xy 191.317106 154.61255) (xy 191.317106 154.889354)
-				(xy 191.313679 154.897627) (xy 191.306508 154.901002) (xy 191.254652 154.905909) (xy 191.254637 154.905911)
-				(xy 191.18182 154.923598) (xy 191.181819 154.923598) (xy 191.04421 154.983937) (xy 191 155.017533)
-				(xy 190.939601 155.063433) (xy 190.873151 155.153069) (xy 190.842813 155.251585) (xy 190.841353 155.305169)
-				(xy 190.85 155.3625) (xy 190.153057 154.8) (xy 190.095458 154.753512) (xy 190.091172 154.745649)
-				(xy 190.091106 154.744407) (xy 190.091106 154.736506) (xy 190.094533 154.728233) (xy 190.10261 154.724808)
-				(xy 190.227857 154.722726) (xy 190.388246 154.708637) (xy 190.74589 154.661134) (xy 191.075638 154.616978)
-				(xy 191.076338 154.616906) (xy 191.304586 154.600879)
-			)
-		)
-	)
-	(zone
 		(net "/1 Power entry and protection/PFET_G")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30017)
+		(priority 30014)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98700,7 +98622,7 @@
 		(net "/1 Power entry and protection/BLK_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30039)
+		(priority 30036)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98740,7 +98662,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30034)
+		(priority 30031)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98842,7 +98764,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_EN")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30064)
+		(priority 30061)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98881,7 +98803,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30054)
+		(priority 30051)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98918,7 +98840,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_SW")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30041)
+		(priority 30038)
 		(attr
 			(teardrop
 				(type padvia)
@@ -98999,7 +98921,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30071)
+		(priority 30068)
 		(attr
 			(teardrop
 				(type padvia)
@@ -99037,7 +98959,7 @@
 		(net "/1 Power entry and protection/BLK_S")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30018)
+		(priority 30015)
 		(attr
 			(teardrop
 				(type padvia)
@@ -99209,7 +99131,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30055)
+		(priority 30052)
 		(attr
 			(teardrop
 				(type padvia)
@@ -99369,7 +99291,7 @@
 		(net "PH_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30056)
+		(priority 30053)
 		(attr
 			(teardrop
 				(type padvia)
@@ -99601,7 +99523,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30032)
+		(priority 30029)
 		(attr
 			(teardrop
 				(type padvia)
@@ -99639,7 +99561,7 @@
 		(net "/4 Three-phase bridge and shunts/GHG_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30057)
+		(priority 30054)
 		(attr
 			(teardrop
 				(type padvia)
@@ -99761,7 +99683,7 @@
 		(net "PGOOD_12V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30019)
+		(priority 30016)
 		(attr
 			(teardrop
 				(type padvia)
@@ -99800,7 +99722,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30012)
+		(priority 30009)
 		(attr
 			(teardrop
 				(type padvia)
@@ -99839,7 +99761,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_EN")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30038)
+		(priority 30035)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100081,7 +100003,7 @@
 		(net "/1 Power entry and protection/BLK_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30020)
+		(priority 30017)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100128,7 +100050,7 @@
 		(net "/1 Power entry and protection/PFET_G")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30063)
+		(priority 30060)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100168,7 +100090,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30040)
+		(priority 30037)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100206,7 +100128,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30045)
+		(priority 30042)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100247,7 +100169,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_RT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30049)
+		(priority 30046)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100330,7 +100252,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_BOOT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30029)
+		(priority 30026)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100368,7 +100290,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_SW")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30043)
+		(priority 30040)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100405,7 +100327,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_BOOT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30016)
+		(priority 30013)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100444,7 +100366,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30047)
+		(priority 30044)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100483,7 +100405,7 @@
 		(net "/4 Three-phase bridge and shunts/SNUB_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30026)
+		(priority 30023)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100523,7 +100445,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30035)
+		(priority 30032)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100560,7 +100482,7 @@
 		(net "PGOOD_12V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30065)
+		(priority 30062)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100716,7 +100638,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30036)
+		(priority 30033)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100754,7 +100676,7 @@
 		(net "/1 Power entry and protection/PFET_G")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30062)
+		(priority 30059)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100851,7 +100773,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30072)
+		(priority 30069)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100889,7 +100811,7 @@
 		(net "/1 Power entry and protection/BLK_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30021)
+		(priority 30018)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100928,7 +100850,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_BOOT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30013)
+		(priority 30010)
 		(attr
 			(teardrop
 				(type padvia)
@@ -100968,7 +100890,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30030)
+		(priority 30027)
 		(attr
 			(teardrop
 				(type padvia)
@@ -101012,7 +100934,7 @@
 		(net "/4 Three-phase bridge and shunts/SRC_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30058)
+		(priority 30055)
 		(attr
 			(teardrop
 				(type padvia)
@@ -101054,7 +100976,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_FB")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30037)
+		(priority 30034)
 		(attr
 			(teardrop
 				(type padvia)
@@ -101207,7 +101129,7 @@
 		(net "/4 Three-phase bridge and shunts/SNUB_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30027)
+		(priority 30024)
 		(attr
 			(teardrop
 				(type padvia)
@@ -101288,7 +101210,7 @@
 		(net "/1 Power entry and protection/PFET_G")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30022)
+		(priority 30019)
 		(attr
 			(teardrop
 				(type padvia)
@@ -101367,7 +101289,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30073)
+		(priority 30070)
 		(attr
 			(teardrop
 				(type padvia)
@@ -101454,7 +101376,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_RT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30033)
+		(priority 30030)
 		(attr
 			(teardrop
 				(type padvia)
@@ -101491,7 +101413,7 @@
 		(net "/4 Three-phase bridge and shunts/SRC_B")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30059)
+		(priority 30056)
 		(attr
 			(teardrop
 				(type padvia)
@@ -101533,7 +101455,7 @@
 		(net "PH_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30060)
+		(priority 30057)
 		(attr
 			(teardrop
 				(type padvia)
@@ -101570,7 +101492,7 @@
 		(net "/4 Three-phase bridge and shunts/GLG_C")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30061)
+		(priority 30058)
 		(attr
 			(teardrop
 				(type padvia)
@@ -101637,51 +101559,10 @@
 		)
 	)
 	(zone
-		(net "/4 Three-phase bridge and shunts/SRC_A")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30011)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 191.517106 142.6) (xy 191.275991 142.616931) (xy 190.94589 142.661134) (xy 190.588246 142.708637)
-				(xy 190.427857 142.722726) (xy 190.291106 142.725) (xy 190.291106 142.75) (xy 191.05 143.3625) (xy 191.041353 143.305169)
-				(xy 191.042813 143.251585) (xy 191.073151 143.153069) (xy 191.139601 143.063433) (xy 191.244208 142.983939)
-				(xy 191.381817 142.9236) (xy 191.454652 142.905909) (xy 191.517106 142.9)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 191.513079 142.603718) (xy 191.517077 142.61173) (xy 191.517106 142.61255) (xy 191.517106 142.889354)
-				(xy 191.513679 142.897627) (xy 191.506508 142.901002) (xy 191.454652 142.905909) (xy 191.454637 142.905911)
-				(xy 191.38182 142.923598) (xy 191.381819 142.923598) (xy 191.24421 142.983937) (xy 191.244204 142.98394)
-				(xy 191.139603 143.06343) (xy 191.139602 143.063431) (xy 191.073151 143.153069) (xy 191.07315 143.153069)
-				(xy 191.042813 143.251583) (xy 191.041353 143.305165) (xy 191.041353 143.305171) (xy 191.045514 143.332762)
-				(xy 191.043359 143.341454) (xy 191.03569 143.346076) (xy 191.026998 143.343921) (xy 191.026597 143.343611)
-				(xy 191 143.322144) (xy 191 143.322145) (xy 190.353057 142.8) (xy 190.295458 142.753512) (xy 190.291172 142.745649)
-				(xy 190.291106 142.744407) (xy 190.291106 142.736506) (xy 190.294533 142.728233) (xy 190.30261 142.724808)
-				(xy 190.427857 142.722726) (xy 190.588246 142.708637) (xy 190.94589 142.661134) (xy 191.275638 142.616978)
-				(xy 191.276338 142.616906) (xy 191.504586 142.600879)
-			)
-		)
-	)
-	(zone
 		(net "/4 Three-phase bridge and shunts/GHG_A")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30074)
+		(priority 30071)
 		(attr
 			(teardrop
 				(type padvia)
@@ -101719,7 +101600,7 @@
 		(net "/1 Power entry and protection/PFET_G")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30023)
+		(priority 30020)
 		(attr
 			(teardrop
 				(type padvia)
@@ -101792,7 +101673,7 @@
 		(net "/1 Power entry and protection/PFET_G")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30031)
+		(priority 30028)
 		(attr
 			(teardrop
 				(type padvia)
@@ -101833,7 +101714,7 @@
 		(net "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_BOOT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30046)
+		(priority 30043)
 		(attr
 			(teardrop
 				(type padvia)
@@ -101873,7 +101754,7 @@
 		(net "/1 Power entry and protection/BLK_S")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30014)
+		(priority 30011)
 		(attr
 			(teardrop
 				(type padvia)
