@@ -81,6 +81,7 @@ capacitor, L201 and L202 in a short, a shorted encoder cable, and the current am
    - [x] Test points placed on the bottom. Accepted and connected at the owner's request (2026-12-27). TP304, TP705, TP803 and TP905 moved up to 2.3 mm after the acceptance, to meet the corner rule. The board has no open connection.
    - [x] 40 kHz and the heatsink HS401 with its two holes (D-059), at the owner's request (2026-12-27). No other part or track moved.
    - [x] Findings of the layout review fixed (D-061, D-063) and pin names on the silkscreen (D-062), at the owner's request (2026-12-27).
+   - [x] Second `board-reviewer` round (2026-12-27): no BLOCKER, one MAJOR on F801. Its findings are fixed (D-065, D-066); fiducials added.
    - [x] Ground pour on the top (D-058) and title block with a logo (D-057), at the owner's request (2026-12-27).
 1. [ ] Owner routes the critical nets (`docs/layout.md`).
 2. Add the board to the CI matrices.
@@ -95,6 +96,7 @@ Gate: `pcb_rules.py check`, DRC, `place.py gate`; the reviewer's verdict; owner 
 `export_jlcpcb.py`, `jlc_cost.py`, JLCPCB's DFM report, `docs/bringup.md`, order.
 
 Bring-up also measures +3V3 with 24 V on the four digital inputs and no supply: their clamps feed that rail (D-049).
+It measures VDDA and +3V3 at power-up (D-066), the voltage at J801 with the encoder (D-065), and which end of SW701 opens the termination.
 
 ## Sign-offs
 

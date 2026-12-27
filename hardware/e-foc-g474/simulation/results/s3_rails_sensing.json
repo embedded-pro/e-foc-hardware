@@ -27,7 +27,7 @@
     "R205": 9100.0,
     "R211": 75000.0,
     "R212": 10000.0,
-    "R221": 10.0,
+    "R221": 68.0,
     "R222": 10.0,
     "R511": 1000.0,
     "R512": 1000.0,
@@ -124,14 +124,19 @@
       "detail": "damping 0.46 against 0.28; 0.08 without R222"
     },
     {
+      "check": "Power-up: VDDA at most 0.3 V above VDD while VDD is below 1 V (RM0440 6.1)",
+      "pass": true,
+      "detail": "0.22 V at the most, if U204 starts at 1.2 V (ASSUMPTION)"
+    },
+    {
       "check": "U202's ripple on VDDA below 1 LSB at 500 kHz",
       "pass": true,
-      "detail": "20 \u00b5V from 3.7 mV; 1 LSB is 806 \u00b5V"
+      "detail": "3 \u00b5V from 3.7 mV; 1 LSB is 806 \u00b5V"
     },
     {
       "check": "The same when U202 skips pulses: 50 mV at 20 kHz (ASSUMPTION), below 2 LSB",
       "pass": true,
-      "detail": "739 \u00b5V"
+      "detail": "110 \u00b5V"
     }
   ]
 }

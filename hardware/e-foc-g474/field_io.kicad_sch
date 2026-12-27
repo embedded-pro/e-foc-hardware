@@ -17030,7 +17030,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "200 mA"
+		(property "Value" "350 mA"
 			(at 304.8 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17073,7 +17073,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C20785"
+		(property "LCSC" "C20787"
 			(at 309.88 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -17084,7 +17084,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMD0603P020TF"
+		(property "MPN" "SMD0603P035TF"
 			(at 309.88 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -17095,7 +17095,7 @@
 				)
 			)
 		)
-		(property "Purpose" "Limits a short in the cable"
+		(property "Purpose" "Opens on a short in the cable (D-065)"
 			(at 309.88 78.74 0)
 			(hide yes)
 			(show_name no)

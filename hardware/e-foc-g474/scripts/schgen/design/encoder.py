@@ -16,8 +16,8 @@ def build(project, values):
     sh.label("GND", (50.8, 99.06), (0, 1))
     sh.nets(j, {"4": "ENC_5V", "3": "ENC_A_C", "2": "ENC_B_C", "1": "ENC_Z_C"})
 
-    f = active(sh, "F801", "SMD0603P020TF", "Device:Polyfuse", "Fuse:Fuse_0603_1608Metric", 60.96, 43.18,
-               "Encoder supply: holds 200 mA, trips at 500 mA (D-014)", rot=90, value="200 mA")
+    f = active(sh, "F801", "SMD0603P035TF", "Device:Polyfuse", "Fuse:Fuse_0603_1608Metric", 60.96, 43.18,
+               "Encoder supply: holds 350 mA at 25 C, 200 mA at 70 C beside the bridge (D-065)", rot=90, value="350 mA")
     f.fpos = (-5.08, -6.35, "left")
     c1 = C(sh, "C801", "10u_0805_25V_X5R", 81.28, 53.34, "ENC_5V", "GND", "Encoder supply bulk")
     c2 = C(sh, "C802", "100n_0603_50V_X7R", 99.06, 53.34, "ENC_5V", "GND", "D801 clamp rail bypass")
@@ -54,7 +54,7 @@ def build(project, values):
     sh.rail("GND", 119.38, [p["7"], c3["2"]], tap=(360.68, (0, 1)))
     sh.flag("ENC_5V", (124.46, 43.18))
     sh.note(20.32, 148.59, [
-        "F801: limits a short in the cable after about 0.6 s at 1 A. A hard short still dips +5V, so the MCU resets and the FETs go off.",
+        "F801: S0 checks its hold current and drop when hot (D-065). A hard short still dips +5V, so the MCU resets and the FETs go off.",
         "D801 clamps to ENC_5V, after the fuse, so a surge cannot reach +5V.",
         "Two inversions per channel keep the signal's polarity. U801 runs from +3V3 and takes 5 V inputs. Hall sensors use the same three inputs."])
     sh.box(15.24, 170.18, 205.74, 213.36, "Test points")

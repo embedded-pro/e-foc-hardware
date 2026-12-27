@@ -2650,7 +2650,7 @@
 		)
 		(uuid "e8ef2c94-7c9b-53cc-a92b-bf2e6d68235e")
 	)
-	(text "U203: loss in S0. C222 is tantalum, as its data sheet asks (D-034).\nVDDA is also VREF+ and the reference of the current sensing, so ADC readings track it. U204 sets both.\nU204 gives 25 mA at most (SBVS032F); S0 adds up the load. VDDA and +3V3 may rise in any order (DS12288 3.11.1).\nCeramics straight on VDDA: 2.3 uF. More of them need R222's damping again (S3)."
+	(text "U203: loss in S0. C222 is tantalum, as its data sheet asks (D-034).\nVDDA is also VREF+ and the reference of the current sensing, so ADC readings track it. U204 sets both.\nU204 gives 25 mA at most (SBVS032F); S0 adds up the load. R221 delays VDDA (D-066).\nCeramics straight on VDDA: 2.3 uF. More of them need R222's damping again (S3)."
 		(exclude_from_sim no)
 		(at 20.32 199.39 0)
 		(effects
@@ -7925,7 +7925,7 @@
 				)
 			)
 		)
-		(property "Value" "10"
+		(property "Value" "68"
 			(at 121.92 163.236 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7967,7 +7967,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22859"
+		(property "LCSC" "C27592"
 			(at 121.92 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -7978,7 +7978,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF100JT5E"
+		(property "MPN" "0603WAF680JT5E"
 			(at 121.92 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -7989,7 +7989,7 @@
 				)
 			)
 		)
-		(property "Purpose" "With C224, keeps U202's ripple out of U204, which passes it (D-039)"
+		(property "Purpose" "With C224, keeps U202's ripple out of U204 and delays VDDA behind +3V3 (D-066)"
 			(at 121.92 160.02 0)
 			(hide yes)
 			(show_name no)

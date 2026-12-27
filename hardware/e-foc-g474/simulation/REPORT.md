@@ -40,7 +40,10 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 | Bus capacitor's ripple current within its rating (HW-PWR-007) | 2.30 A at a modulation index of 0.61, against 2.87 A at 20 kHz and 40 kHz; the ceramics' share is not counted | PASS |
 | 50 V buck starts before the firmware's 18 V under-voltage limit | starts at 13.3 / 15.1 / 17.0 V, stops at 11.5 / 13.3 / 14.8 V | PASS |
 | 12 V buck load within 1 A, 5 V buck within 2 A | 173 mA and 339 mA | PASS |
-| U204's load within its 25 mA, and its input above 3.35 V (SBVS032F) | 17.0 mA; at least 4.58 V behind R221 | PASS |
+| F801 holds the encoder's current at 70 °C with 25 % margin (HW-SNS-003) | 200 mA against 115 mA | PASS |
+| Encoder supply at J801 at least 4.5 V at 100 mA | 4.63 V | PASS |
+| I/O terminal's 5 V at least 4.3 V at 50 mA (HW-IF-010) | 4.42 V | PASS |
+| U204's load within its 25 mA, and its input above 3.35 V (SBVS032F) | 17.0 mA; at least 3.59 V behind R221 | PASS |
 | VDDA at most 0.3 V above +3V3, for the MCU's 3.3 V-only pins (DS12288 Table 17) | 134 mV | PASS |
 | Current sense covers the 6.6 A trip | ±8.25 A | PASS |
 | Current sense, worst case of the resistors and the shunt: gain within 2 %, zero within 50 mA (limits: ASSUMPTION) | 1.2 % and 30 mA; with 1 % resistors 3.0 % and 306 mA. The 3.3 V reference adds up to 1.1 % to the gain | PASS |
@@ -152,8 +155,9 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 | +12V shorted: L201's peak within 1.5 times the highest limit | 2.25 A; limit 1.3 A to 1.9 A, L201 at 30 % of its value | PASS |
 | +5V shorted: L202's peak within 1.5 times the highest limit | 4.20 A; limit 2.5 A to 3.9 A, L202 at 30 % of its value | PASS |
 | VDDA rings no more than U204's own 1 µF test (SBVS032F) | damping 0.46 against 0.28; 0.08 without R222 | PASS |
-| U202's ripple on VDDA below 1 LSB at 500 kHz | 20 µV from 3.7 mV; 1 LSB is 806 µV | PASS |
-| The same when U202 skips pulses: 50 mV at 20 kHz (ASSUMPTION), below 2 LSB | 739 µV | PASS |
+| Power-up: VDDA at most 0.3 V above VDD while VDD is below 1 V (RM0440 6.1) | 0.22 V at the most, if U204 starts at 1.2 V (ASSUMPTION) | PASS |
+| U202's ripple on VDDA below 1 LSB at 500 kHz | 3 µV from 3.7 mV; 1 LSB is 806 µV | PASS |
+| The same when U202 skips pulses: 50 mV at 20 kHz (ASSUMPTION), below 2 LSB | 110 µV | PASS |
 
 - At 40 kHz and 70 % duty the first phase needs two ADCs sampling in parallel, whatever the filter.
 - A shorted encoder cable takes U202 into its current limit until F801 opens. The MCU resets and the FETs go off (D-030).

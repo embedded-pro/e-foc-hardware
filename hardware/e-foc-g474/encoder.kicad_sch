@@ -2779,7 +2779,7 @@
 		)
 		(uuid "4569c034-7ae1-5c55-a21f-aefea4e3fb32")
 	)
-	(text "F801: limits a short in the cable after about 0.6 s at 1 A. A hard short still dips +5V, so the MCU resets and the FETs go off.\nD801 clamps to ENC_5V, after the fuse, so a surge cannot reach +5V.\nTwo inversions per channel keep the signal's polarity. U801 runs from +3V3 and takes 5 V inputs. Hall sensors use the same three inputs."
+	(text "F801: S0 checks its hold current and drop when hot (D-065). A hard short still dips +5V, so the MCU resets and the FETs go off.\nD801 clamps to ENC_5V, after the fuse, so a surge cannot reach +5V.\nTwo inversions per channel keep the signal's polarity. U801 runs from +3V3 and takes 5 V inputs. Hall sensors use the same three inputs."
 		(exclude_from_sim no)
 		(at 20.32 153.67 0)
 		(effects
@@ -5217,7 +5217,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "200 mA"
+		(property "Value" "350 mA"
 			(at 55.88 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5260,7 +5260,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C20785"
+		(property "LCSC" "C20787"
 			(at 60.96 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5271,7 +5271,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMD0603P020TF"
+		(property "MPN" "SMD0603P035TF"
 			(at 60.96 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5282,7 +5282,7 @@
 				)
 			)
 		)
-		(property "Purpose" "Encoder supply: holds 200 mA, trips at 500 mA (D-014)"
+		(property "Purpose" "Encoder supply: holds 350 mA at 25 C, 200 mA at 70 C beside the bridge (D-065)"
 			(at 60.96 43.18 0)
 			(hide yes)
 			(show_name no)

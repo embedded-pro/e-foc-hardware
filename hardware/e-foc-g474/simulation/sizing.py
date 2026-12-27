@@ -118,6 +118,7 @@ I_VDDA = {"5 ADCs at 4 MSPS, VDDA and VREF+ (DS12288 Table 66)": 5 * (730e-6 + 1
           "Analog inputs: 4 op-amps (SBOS839), divider and gains (D-049)": 4 * 800e-6 + 3.3 / 20e3 + 0.2e-3,
           "NTC and mid-supply divider": 3.3 / 10e3 + 3.3 / 200e3}
 i_vdda = sum(I_VDDA.values())
+R_REF = 68.0         # R221 (D-066)
 REF_TOL = 0.002 + 65e-6 * 125 + 100e-6 + 100e-6 * i_vdda * 1e3 / 3.3
 LDO_TOL = 0.03       # +3V3: AMS1117-3.3 over temperature, 3.201 to 3.399 V
 R_TOL = 0.001        # current-sense gain and bus divider resistors (D-038)
@@ -142,6 +143,13 @@ I3V3 = {"MCU, 170 MHz from flash, peripherals off, 125 C max (DS12288 Table 21)"
         "SPI flash": 5e-3,
         "EEPROM, buffers, pull-ups, LEDs (ASSUMPTION)": 25e-3}
 i3v3 = sum(I3V3.values())
+# F801 and F1001 (SMD0603P035TF, SP-PTC-004): R1max, hold current at 70 C (S6 puts F801's copper below that)
+PTC_R, PTC_HOLD_70 = 1.4, 0.20
+V5_LOW = 0.581 * (1 + 75e3 * 0.99 / (10e3 * 1.01))       # as S3
+V_COPPER = 0.06                                          # +5V and ENC_5V tracks: ASSUMPTION, above a copper solve of the layout
+i_enc = 100e-3 + 3 * V5_LOW / 1e3                        # HW-SNS-003 and the three pull-ups with their lines low
+v_enc = V5_LOW - V_COPPER - PTC_R * i_enc
+v_io = V5_LOW - V_COPPER - PTC_R * 50e-3 - 0.30          # D1002: 0.27 V at 50 mA (its data sheet, typical), rounded up
 i5v = i3v3 + i_vdda + 100e-3 + 50e-3     # encoder: HW-SNS-003; I/O terminal: HW-IF-010
 QG12 = 25e-9 * 1.2
 i12 = i5v * 5 / 12 / 0.88 + 6 * QG12 * FSW + 5e-3
@@ -237,8 +245,11 @@ check("Bus capacitor's ripple current within its rating (HW-PWR-007)", ripple(M_
 check("50 V buck starts before the firmware's 18 V under-voltage limit", start[2] < 17.5,
       f"starts at {start[0]:.1f} / {start[1]:.1f} / {start[2]:.1f} V, stops at {stop[0]:.1f} / {stop[1]:.1f} / {stop[2]:.1f} V")
 check("12 V buck load within 1 A, 5 V buck within 2 A", i12 < 1 and i5v < 2, f"{i12 * 1e3:.0f} mA and {i5v * 1e3:.0f} mA")
-check("U204's load within its 25 mA, and its input above 3.35 V (SBVS032F)", i_vdda < 25e-3 and 4.75 - 10 * i_vdda > 3.35,
-      f"{i_vdda * 1e3:.1f} mA; at least {4.75 - 10 * i_vdda:.2f} V behind R221")
+check("F801 holds the encoder's current at 70 °C with 25 % margin (HW-SNS-003)", PTC_HOLD_70 >= 1.25 * i_enc, f"{PTC_HOLD_70 * 1e3:.0f} mA against {i_enc * 1e3:.0f} mA")
+check("Encoder supply at J801 at least 4.5 V at 100 mA", v_enc >= 4.5, f"{v_enc:.2f} V")
+check("I/O terminal's 5 V at least 4.3 V at 50 mA (HW-IF-010)", v_io >= 4.3, f"{v_io:.2f} V")
+check("U204's load within its 25 mA, and its input above 3.35 V (SBVS032F)", i_vdda < 25e-3 and 4.75 - R_REF * i_vdda > 3.35,
+      f"{i_vdda * 1e3:.1f} mA; at least {4.75 - R_REF * i_vdda:.2f} V behind R221")
 check("VDDA at most 0.3 V above +3V3, for the MCU's 3.3 V-only pins (DS12288 Table 17)", 3.3 * (1 + REF_TOL) - 3.3 * (1 - LDO_TOL) < 0.3,
       f"{(3.3 * (1 + REF_TOL) - 3.3 * (1 - LDO_TOL)) * 1e3:.0f} mV")
 check("Current sense covers the 6.6 A trip", span > 6.6, f"±{span:.2f} A")

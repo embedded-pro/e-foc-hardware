@@ -103,7 +103,7 @@ def ldo(sh):
     sh.rail("+5V", 160.02, [c1["1"], u["3"]], tap=(38.1, (0, -1)))
     sh.rail("+3V3", 160.02, [u["2"], c2["1"]], tap=(99.06, (0, -1)))
     sh.rail("GND", 177.8, [c1["2"], u["1"], c2["2"]], tap=(63.5, (0, 1)))
-    r1 = R(sh, "R221", "10", 121.92, 160.02, "+5V", "REF_IN", "With C224, keeps U202's ripple out of U204, which passes it (D-039)", rot=90)
+    r1 = R(sh, "R221", "68", 121.92, 160.02, "+5V", "REF_IN", "With C224, keeps U202's ripple out of U204 and delays VDDA behind +3V3 (D-066)", rot=90)
     c4 = C(sh, "C224", "10u_0603_10V_X5R", 134.62, 168.91, "REF_IN", "GND", "Input filter with R221")
     v = active(sh, "U204", "REF3033AIDBZR", "Reference_Voltage:REF3033", "Package_TO_SOT_SMD:SOT-23", 152.4, 167.64,
                "3.3 V reference: supplies VDDA and VREF+ (D-039)")
@@ -122,7 +122,7 @@ def ldo(sh):
     sh.note(20.32, 191.77, [
         "U203: loss in S0. C222 is tantalum, as its data sheet asks (D-034).",
         "VDDA is also VREF+ and the reference of the current sensing, so ADC readings track it. U204 sets both.",
-        "U204 gives 25 mA at most (SBVS032F); S0 adds up the load. VDDA and +3V3 may rise in any order (DS12288 3.11.1).",
+        "U204 gives 25 mA at most (SBVS032F); S0 adds up the load. R221 delays VDDA (D-066).",
         "Ceramics straight on VDDA: 2.3 uF. More of them need R222's damping again (S3)."])
 
 

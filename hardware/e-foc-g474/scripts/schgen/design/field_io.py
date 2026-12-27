@@ -86,7 +86,7 @@ def build(project, values):
         sh.rail(f"DIO{i}_T", 33.02, [q[drain], q[second]], label="right", ext=5.08)
 
     sh.box(231.14, 67.31, 405.13, 95.25, "5 V for switches and sensors: 50 mA")
-    f = active(sh, "F1001", "SMD0603P020TF", "Device:Polyfuse", "Fuse:Fuse_0603_1608Metric", 309.88, 78.74, "Limits a short in the cable", rot=90, value="200 mA")
+    f = active(sh, "F1001", "SMD0603P035TF", "Device:Polyfuse", "Fuse:Fuse_0603_1608Metric", 309.88, 78.74, "Opens on a short in the cable (D-065)", rot=90, value="350 mA")
     f.fpos = (-5.08, -6.35, "left")
     s = active(sh, "D1002", "1N5819WS", "Device:D_Schottky", "Diode_SMD:D_SOD-323", 337.82, 78.74, "Blocks a higher voltage on the terminal", rot=180)
     s.fpos = (-5.08, -6.35, "left")

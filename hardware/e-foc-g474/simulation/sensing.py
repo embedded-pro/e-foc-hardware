@@ -80,6 +80,25 @@ def short_circuit(vin, l0, limit_max, delay):
     return limit_max + vin * delay / (0.3 * l0)
 
 
+def sequence(dt=1e-6, drop=1.3, awake=1.2):
+    """Highest VDDA - VDD while VDD is below 1 V, in U202's 5 ms soft start (RM0440 6.1). U203 drops 1.3 V (AMS1117, most).
+    ASSUMPTION: U204 starts at 1.2 V of input, then follows it through 2 Ohm and stays on. C224 at 80 %, C223 at 60 %."""
+    vin, vdda_, vc, worst, on = 0.0, 0.0, 0.0, -9.0, False
+    for t in np.arange(0, 5e-3, dt):
+        v5 = 5.07 * t / 5e-3
+        vdd = min(3.3, max(0.0, v5 - drop))
+        if vdd >= 1.0:
+            break
+        on = on or vin >= awake
+        i = min(0.045, max(0.0, (min(3.3, vin) - vdda_) / 2.0)) if on else 0.0
+        damp = (vdda_ - vc) / get("R222")
+        vdda_ += dt * (i - damp) / 2.3e-6
+        vc += dt * damp / (0.6 * get("C223"))
+        vin += dt * ((v5 - vin) / get("R221") - i) / (0.8 * get("C224"))
+        worst = max(worst, vdda_ - vdd)
+    return worst
+
+
 def vdda():
     """U204's output with VDDA's capacitors, from SBVS032F's typical curves. The output impedance rises as 0.4 ohm at
     1 kHz (64 uH). 14 ohm across it gives the ringing of the 1 uF load transient. PSRR falls from 45 dB at 1 kHz to 0 dB."""
@@ -128,7 +147,7 @@ def main():
     f5 = [3.95 / (v5[1] * c) for c in (c5, 0.6 * c5)]                   # TPS54202 equation 14; 40 % lost to DC bias: ASSUMPTION
     i12, i5 = short_circuit(54, get("L201"), 1.9, 131e-9), short_circuit(12.4, get("L202"), 3.9, 110e-9)
     start = c12 * v12[1] / 4e-3
-    ref, lsb = vdda(), 3.3 / 4096
+    ref, lsb, lead = vdda(), 3.3 / 4096, sequence()
     ok = common.report("s3_rails_sensing", "S3: rails and current sensing", rows, [
         ("Phase current settled to 0.5 % at the sample, 20 kHz and 70 % duty (D-028)", errors[(20e3, 0.70)] < 0.5, f"{errors[(20e3, 0.70)]:.2f} %"),
         ("The same at 40 kHz and 57 % duty", errors[(40e3, 0.57)] < 0.5, f"{errors[(40e3, 0.57)]:.2f} %"),
@@ -144,6 +163,7 @@ def main():
         ("+5V shorted: L202's peak within 1.5 times the highest limit", i5 < 1.5 * 3.9, f"{i5:.2f} A; limit 2.5 A to 3.9 A, L202 at 30 % of its value"),
         ("VDDA rings no more than U204's own 1 µF test (SBVS032F)", ref["zeta"] >= ref["reference"],
          f"damping {ref['zeta']:.2f} against {ref['reference']:.2f}; {ref['bare']:.2f} without R222"),
+        ("Power-up: VDDA at most 0.3 V above VDD while VDD is below 1 V (RM0440 6.1)", lead <= 0.3, f"{lead:.2f} V at the most, if U204 starts at 1.2 V (ASSUMPTION)"),
         ("U202's ripple on VDDA below 1 LSB at 500 kHz", ref["ccm"] < lsb, f"{ref['ccm'] * 1e6:.0f} µV from {ref['ripple'] * 1e3:.1f} mV; 1 LSB is {lsb * 1e6:.0f} µV"),
         ("The same when U202 skips pulses: 50 mV at 20 kHz (ASSUMPTION), below 2 LSB", ref["skip"] < 2 * lsb, f"{ref['skip'] * 1e6:.0f} µV"),
     ], ["At 40 kHz and 70 % duty the first phase needs two ADCs sampling in parallel, whatever the filter.",

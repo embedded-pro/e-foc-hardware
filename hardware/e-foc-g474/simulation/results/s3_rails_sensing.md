@@ -21,8 +21,9 @@
 | +12V shorted: L201's peak within 1.5 times the highest limit | 2.25 A; limit 1.3 A to 1.9 A, L201 at 30 % of its value | PASS |
 | +5V shorted: L202's peak within 1.5 times the highest limit | 4.20 A; limit 2.5 A to 3.9 A, L202 at 30 % of its value | PASS |
 | VDDA rings no more than U204's own 1 µF test (SBVS032F) | damping 0.46 against 0.28; 0.08 without R222 | PASS |
-| U202's ripple on VDDA below 1 LSB at 500 kHz | 20 µV from 3.7 mV; 1 LSB is 806 µV | PASS |
-| The same when U202 skips pulses: 50 mV at 20 kHz (ASSUMPTION), below 2 LSB | 739 µV | PASS |
+| Power-up: VDDA at most 0.3 V above VDD while VDD is below 1 V (RM0440 6.1) | 0.22 V at the most, if U204 starts at 1.2 V (ASSUMPTION) | PASS |
+| U202's ripple on VDDA below 1 LSB at 500 kHz | 3 µV from 3.7 mV; 1 LSB is 806 µV | PASS |
+| The same when U202 skips pulses: 50 mV at 20 kHz (ASSUMPTION), below 2 LSB | 110 µV | PASS |
 
 - At 40 kHz and 70 % duty the first phase needs two ADCs sampling in parallel, whatever the filter.
 - A shorted encoder cable takes U202 into its current limit until F801 opens. The MCU resets and the FETs go off (D-030).
