@@ -162,7 +162,7 @@ e-foc-hardware/
 │   │   └── *.kicad_*                    #     board, project and generated sheets
 │   └── tiva-80pin-adapter/              #   v1's EK-TM4C1294XL adapter
 ├── docs/foc-hardware-design-guide.md    # design guide of the v1 boards
-├── scripts/                             # export helpers of the v1 boards
+├── scripts/                             # export helpers, used by the release
 ├── .claude/                             # hardware-agent-kit: skills and review agents
 ├── AGENTS.md                            # rules for people and agents
 └── .github/workflows/                   # CI and release
@@ -208,8 +208,8 @@ adapter; `scripts/export_jlcpcb.py` likewise for the fab/assembly package.
 
 | Workflow | What it does |
 |---|---|
-| [`kicad-bot.yml`](.github/workflows/kicad-bot.yml) | ERC and DRC of the v1 boards with [**kicad-bot**](https://github.com/embedded-pro/kicad-bot) |
-| [`kicad-diff.yml`](.github/workflows/kicad-diff.yml) | Visual diff of the v1 boards on pull requests |
+| [`kicad-bot.yml`](.github/workflows/kicad-bot.yml) | ERC and DRC of every board with [**kicad-bot**](https://github.com/embedded-pro/kicad-bot) |
+| [`kicad-diff.yml`](.github/workflows/kicad-diff.yml) | Visual diff of every board on pull requests |
 | [`e-foc-g474.yml`](.github/workflows/e-foc-g474.yml) | Every scripted check of v2 (`check.sh`) |
 | [`agents.yml`](.github/workflows/agents.yml) | Checks `AGENTS.md` and the skills against hardware-agent-kit |
 
@@ -227,8 +227,7 @@ and driven by [Conventional Commits](https://www.conventionalcommits.org/)
 1. Commits to `main` keep an open **release PR** with the next version bump and
    `CHANGELOG.md` entries.
 2. Merging that PR cuts a **GitHub Release** and tag.
-3. The release gets one zip for each v1 board: `<board>-<tag>.zip`, with the PDFs, Gerbers, BOM and placement file.
-   v2 joins when its layout is signed off.
+3. The release gets one zip for each board: `<board>-<tag>.zip`, with the PDFs, Gerbers, BOM and placement file.
 
 Version state is tracked in [`.release-please-manifest.json`](.release-please-manifest.json);
 behaviour is configured in [`release-please-config.json`](release-please-config.json).

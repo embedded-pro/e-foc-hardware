@@ -30,8 +30,7 @@ The scripts named here come from hardware-agent-kit (`.claude/skills/`, D-019) u
   findings are closed: D-027, D-028, the bootloader note on sheet 6, and S1's P-FET criterion. The smaller ones: D-029, D-030, S1, S3.
 - [x] **Gate: owner sign-off** (2026-12-24), after the review.
 
-Moved to Phase 3: this board joins the matrices in `kicad-bot.yml`, `kicad-diff.yml` and `release.yml` when it has a
-layout, because those jobs need a `.kicad_pcb`.
+This board joined the matrices in `kicad-bot.yml`, `kicad-diff.yml` and `release.yml` in Phase 3.
 
 | Open item | State |
 |---|---|
@@ -85,7 +84,7 @@ capacitor, L201 and L202 in a short, a shorted encoder cable, and the current am
    - [x] Second `board-reviewer` round (2026-12-27): no BLOCKER, one MAJOR on F801. Its findings are fixed (D-065, D-066); fiducials added.
    - [x] Ground pour on the top (D-058) and title block with a logo (D-057), at the owner's request (2026-12-27).
 1. [ ] Owner routes the critical nets (`docs/layout.md`).
-2. Add the board to the CI matrices.
+2. [x] The board is in the CI matrices (2026-12-27).
 3. `pcb_rules.py apply --fab jlcpcb`, then `scripts/net_rules.py`; placement and routing of the rest, with renders at each step.
 
 Main risk: a nearly unbroken bottom ground on two layers. If it cannot be held, stop and show the evidence; do not cut it.
