@@ -8,7 +8,7 @@ with the schematic's values. Nothing here is measured: bring-up comes in Phase 4
 **Meaning of 5 A.** R2 is read as 5 A of phase current *amplitude* (or DC at standstill). The sense range is ±8.25 A and the firmware trips at 6.6 A, so 5 A RMS (7.07 A peak) could never run.
 
 - DC bus current at full modulation: 4.33 A.
-- 3V3 load 172 mA; 5 V load 339 mA (100 mA of it for the encoder, 50 mA for the I/O terminal); 12 V load 175 mA; 52 mA from a 50 V bus.
+- 3V3 load 172 mA; 5 V load 339 mA (100 mA of it for the encoder, 50 mA for the I/O terminal); 12 V load 173 mA; 52 mA from a 50 V bus.
 - LDO loss 0.29 W.
 - Shunt loss at 5 A: 0.50 W in a 2 W part.
 
@@ -17,14 +17,14 @@ with the schematic's values. Nothing here is measured: bring-up comes in Phase 4
 | FET | R_G | f_PWM | Edges on / off | Loss | T_J |
 |---|---|---|---|---|---|
 | v1: CSD88537ND, 60 V dual SO-8 | 200 Ω | 20 kHz | 97 / 187 ns | 1.42 W | 147 °C |
-| v1: CSD88537ND | 200 Ω | 50 kHz | 97 / 187 ns | 2.66 W | 240 °C |
+| v1: CSD88537ND | 200 Ω | 40 kHz | 97 / 187 ns | 2.25 W | 209 °C |
 | CSD88537ND | 47 Ω | 20 kHz | 30 / 53 ns | 0.92 W | 109 °C |
-| CSD88537ND | 47 Ω | 50 kHz | 30 / 53 ns | 1.41 W | 145 °C |
+| CSD88537ND | 47 Ω | 40 kHz | 30 / 53 ns | 1.24 W | 133 °C |
 | v2: BSZ084N08NS5, 80 V single 3.3 × 3.3 | 47 Ω | 20 kHz | 62 / 85 ns | 0.76 W | 86 °C |
-| v2: BSZ084N08NS5 | 47 Ω | 50 kHz | 62 / 85 ns | 1.43 W | 126 °C |
+| v2: BSZ084N08NS5 | 47 Ω | 40 kHz | 62 / 85 ns | 1.21 W | 113 °C |
 
 The v1 rows use v2's driver currents and 12 V gate drive, so they are only indicative. R_thJA is the datasheets', on
-6 cm² (one square inch) of 70 µm copper. This board has 35 µm on two layers: S2 and bring-up decide.
+6 cm² (one square inch) of 70 µm copper. S6 uses this board's copper.
 
 ### Checks
 
@@ -37,9 +37,9 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 | Fuse ≥ bus current after 25 % derating | 10 A part: 7.5 A against 4.33 A | PASS |
 | Over-voltage trip above the 50 V bus and below the TVS's lowest breakdown | 54 V nominal, 53.1 to 54.9 V; TVS from 56.7 V | PASS |
 | Bus at the trip instant, 5 A regeneration | 54.2 V nominal with a 9.5 µs filter (v1: 112 V on paper with 9.5 ms and 58 V) | PASS |
-| Bus capacitor's ripple current within its rating (HW-PWR-007) | 2.30 A at a modulation index of 0.61, against 2.87 A at 20 kHz and 50 kHz; the ceramics' share is not counted | PASS |
+| Bus capacitor's ripple current within its rating (HW-PWR-007) | 2.30 A at a modulation index of 0.61, against 2.87 A at 20 kHz and 40 kHz; the ceramics' share is not counted | PASS |
 | 50 V buck starts before the firmware's 18 V under-voltage limit | starts at 13.3 / 15.1 / 17.0 V, stops at 11.5 / 13.3 / 14.8 V | PASS |
-| 12 V buck load within 1 A, 5 V buck within 2 A | 175 mA and 339 mA | PASS |
+| 12 V buck load within 1 A, 5 V buck within 2 A | 173 mA and 339 mA | PASS |
 | U204's load within its 25 mA, and its input above 3.35 V (SBVS032F) | 17.0 mA; at least 4.58 V behind R221 | PASS |
 | VDDA at most 0.3 V above +3V3, for the MCU's 3.3 V-only pins (DS12288 Table 17) | 134 mV | PASS |
 | Current sense covers the 6.6 A trip | ±8.25 A | PASS |
@@ -102,8 +102,6 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 - When the blocker opens, the leads' inductance puts the P-FETs in avalanche for under 1 µs, at more than the 28 A of the data sheet's avalanche test. The energy is small, but the current is outside what the maker tested.
 - The P-FET and TVS models come from data sheet values. The P-FETs share the current evenly in the model.
 
-![S1: power entry](plots/s1_power_entry.png)
-
 ## S2: half-bridge
 
 | loop nH | driver | FET | I A | °C | fall V/ns | rise V/ns | V_DS peak V | held-off gate V | E_HS µJ | E_LS µJ |
@@ -127,26 +125,22 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 | Drain-source peak at 50 V, 5 A below 64 V (HW-DRV-005) | 56.1 V; with 47 Ω 79.2 V | PASS |
 | The held-off FET stays below its lowest threshold | 0.41 V of margin at worst | PASS |
 | Gate voltage on the die within ±20 V | -1.6 V to 12.1 V | PASS |
-| High-side gate supply at 95 % duty above 6 V, where the FET's on-resistance is specified | 10.0 V at 20 kHz, 7.4 V at 50 kHz; without D311 to D313 at most 4.8 V and 0.0 V | PASS |
-| FET T_J at 50 V, 5 A, 50 kHz, 40 °C at or below 125 °C (HW-DRV-003) | 122 °C; 84 °C at 20 kHz; 21 µJ a cycle in the worst FET | PASS |
+| High-side gate supply at 95 % duty above 6 V, where the FET's on-resistance is specified | 10.0 V at 20 kHz, 8.8 V at 40 kHz; without D311 to D313 at most 4.8 V and 0.0 V | PASS |
 
-- R_thJA is the data sheet's 60 K/W on 6 cm² of 70 µm copper. This board has 35 µm on two layers: bring-up decides.
-- 5 A is held for the whole cycle: the standstill case. A turning motor spreads it over six FETs.
-
-![S2: half-bridge](plots/s2_bridge.png)
+- 21 µJ a cycle in the worst FET: S6 gives the temperature.
 
 ## S3: rails and current sensing
 
 | PWM | time to settle | error at the sample |
 |---|---|---|
 | 20 kHz, 70 % | 6.55 µs | 0.00 % |
-| 50 kHz, 47 % | 4.35 µs | 0.01 % |
-| 50 kHz, 70 % | 2.05 µs | 1.48 % |
+| 40 kHz, 57 % | 4.42 µs | 0.01 % |
+| 40 kHz, 70 % | 2.80 µs | 0.30 % |
 
 | Check | Result | |
 |---|---|---|
 | Phase current settled to 0.5 % at the sample, 20 kHz and 70 % duty (D-028) | 0.00 % | PASS |
-| The same at 50 kHz and 47 % duty | 0.01 % | PASS |
+| The same at 40 kHz and 57 % duty | 0.01 % | PASS |
 | Sensing slope 0.2 V/A within 1 % (HW-SNS-001) | 0.1999 V/A | PASS |
 | Total-current signal reaches 90 % within 5 µs, for the COMP3 trip | 3.9 µs | PASS |
 | Amplifiers' phase margin at least 45° | 106° on the phases, 67° on the total | PASS |
@@ -161,11 +155,9 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 | U202's ripple on VDDA below 1 LSB at 500 kHz | 20 µV from 3.7 mV; 1 LSB is 806 µV | PASS |
 | The same when U202 skips pulses: 50 mV at 20 kHz (ASSUMPTION), below 2 LSB | 739 µV | PASS |
 
-- At 50 kHz and 70 % duty the first phase needs two ADCs sampling in parallel, whatever the filter.
+- At 40 kHz and 70 % duty the first phase needs two ADCs sampling in parallel, whatever the filter.
 - A shorted encoder cable takes U202 into its current limit until F801 opens. The MCU resets and the FETs go off (D-030).
 - The bucks' loops and U203's loop are not simulated: no usable models. Bring-up steps their loads.
-
-![S3: rails and current sensing](plots/s3_sensing.png)
 
 ## S4: braking and the over-voltage trip
 
@@ -192,8 +184,6 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 - A motor driven faster than that charges the bus through the body diodes with the FETs off. Only D101 then limits it, and not for long.
 - These are the hardware's thresholds. The firmware still trips at 58 V in software (`docs/firmware-interface.md`).
 
-![S4: braking and the over-voltage trip](plots/s4_braking.png)
-
 ## S5: the half-bridge loops as placed
 
 | leg | loop nH | with the bypass on GND |
@@ -208,3 +198,21 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 
 - With the bypass on GND, R407 is in the loop too: the limit was 11.6 nH. This is the reason for D-035.
 - Strips over a plane, from the pads alone: about 20 % accurate. Run it again after a move in the power stage.
+
+## S6: FET temperature on this board, 50 V, 40 kHz, 40 °C
+
+| load | cooling | hottest FET | TH561 | MCU | heatsink |
+|---|---|---|---|---|---|
+| 5 A held in one phase, 95 % duty | no heatsink | Q411, 196 °C | 78 °C | 61 °C | — |
+| 5 A held in one phase, 95 % duty | HS401 | Q411, 114 °C | 66 °C | 58 °C | 70 °C |
+| 5 A amplitude, turning | no heatsink | Q421, 148 °C | 84 °C | 64 °C | — |
+| 5 A amplitude, turning | HS401 | Q431, 99 °C | 71 °C | 60 °C | 75 °C |
+
+| Check | Result | |
+|---|---|---|
+| The model gives the data sheet's R_thJA of 60 K/W on its board within 5 % | 59.4 K/W | PASS |
+| FET T_J with HS401 at or below 125 °C (HW-DRV-003) | 114 °C; 196 °C without it: the board needs HS401 for 5 A at 40 kHz | PASS |
+
+- The hottest FET is up to 48 K above TH561: the firmware's limit must allow for it.
+- Heatsink 20 K/W, pad 3 W/mK and 3 mm (HW-DRV-006). Maximum on-resistance and S2's slowest driver and FET.
+- One loss coefficient for the whole board and the pad's contact are assumptions: bring-up measures T_J.

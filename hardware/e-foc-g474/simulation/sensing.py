@@ -112,7 +112,7 @@ def main():
         t, v, end = settle(channel)
         traces[channel] = (t, v)
         if channel == "A":
-            for f, duty in ((20e3, 0.70), (50e3, 0.47), (50e3, 0.70)):
+            for f, duty in ((20e3, 0.70), (40e3, 0.57), (40e3, 0.70)):
                 window = (1 - duty) / f / 2 - LATE
                 error = 100 * abs(np.interp(window, t, v) - end) / abs(end - VMID)
                 errors[(f, duty)] = error
@@ -131,7 +131,7 @@ def main():
     ref, lsb = vdda(), 3.3 / 4096
     ok = common.report("s3_rails_sensing", "S3: rails and current sensing", rows, [
         ("Phase current settled to 0.5 % at the sample, 20 kHz and 70 % duty (D-028)", errors[(20e3, 0.70)] < 0.5, f"{errors[(20e3, 0.70)]:.2f} %"),
-        ("The same at 50 kHz and 47 % duty", errors[(50e3, 0.47)] < 0.5, f"{errors[(50e3, 0.47)]:.2f} %"),
+        ("The same at 40 kHz and 57 % duty", errors[(40e3, 0.57)] < 0.5, f"{errors[(40e3, 0.57)]:.2f} %"),
         ("Sensing slope 0.2 V/A within 1 % (HW-SNS-001)", abs(gain - 0.2) < 0.002, f"{gain:.4f} V/A"),
         ("Total-current signal reaches 90 % within 5 µs, for the COMP3 trip", trip < 5, f"{trip:.1f} µs"),
         ("Amplifiers' phase margin at least 45°", min(margins.values()) >= 45, f"{margins['A']:.0f}° on the phases, {margins['T']:.0f}° on the total"),
@@ -146,7 +146,7 @@ def main():
          f"damping {ref['zeta']:.2f} against {ref['reference']:.2f}; {ref['bare']:.2f} without R222"),
         ("U202's ripple on VDDA below 1 LSB at 500 kHz", ref["ccm"] < lsb, f"{ref['ccm'] * 1e6:.0f} µV from {ref['ripple'] * 1e3:.1f} mV; 1 LSB is {lsb * 1e6:.0f} µV"),
         ("The same when U202 skips pulses: 50 mV at 20 kHz (ASSUMPTION), below 2 LSB", ref["skip"] < 2 * lsb, f"{ref['skip'] * 1e6:.0f} µV"),
-    ], ["At 50 kHz and 70 % duty the first phase needs two ADCs sampling in parallel, whatever the filter.",
+    ], ["At 40 kHz and 70 % duty the first phase needs two ADCs sampling in parallel, whatever the filter.",
         "A shorted encoder cable takes U202 into its current limit until F801 opens. The MCU resets and the FETs go off (D-030).",
         "The bucks' loops and U203's loop are not simulated: no usable models. Bring-up steps their loads."])
     fig, ax = common.plt.subplots(figsize=(7, 3.4))

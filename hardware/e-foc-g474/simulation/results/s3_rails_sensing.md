@@ -3,13 +3,13 @@
 | PWM | time to settle | error at the sample |
 |---|---|---|
 | 20 kHz, 70 % | 6.55 µs | 0.00 % |
-| 50 kHz, 47 % | 4.35 µs | 0.01 % |
-| 50 kHz, 70 % | 2.05 µs | 1.48 % |
+| 40 kHz, 57 % | 4.42 µs | 0.01 % |
+| 40 kHz, 70 % | 2.80 µs | 0.30 % |
 
 | Check | Result | |
 |---|---|---|
 | Phase current settled to 0.5 % at the sample, 20 kHz and 70 % duty (D-028) | 0.00 % | PASS |
-| The same at 50 kHz and 47 % duty | 0.01 % | PASS |
+| The same at 40 kHz and 57 % duty | 0.01 % | PASS |
 | Sensing slope 0.2 V/A within 1 % (HW-SNS-001) | 0.1999 V/A | PASS |
 | Total-current signal reaches 90 % within 5 µs, for the COMP3 trip | 3.9 µs | PASS |
 | Amplifiers' phase margin at least 45° | 106° on the phases, 67° on the total | PASS |
@@ -24,6 +24,6 @@
 | U202's ripple on VDDA below 1 LSB at 500 kHz | 20 µV from 3.7 mV; 1 LSB is 806 µV | PASS |
 | The same when U202 skips pulses: 50 mV at 20 kHz (ASSUMPTION), below 2 LSB | 739 µV | PASS |
 
-- At 50 kHz and 70 % duty the first phase needs two ADCs sampling in parallel, whatever the filter.
+- At 40 kHz and 70 % duty the first phase needs two ADCs sampling in parallel, whatever the filter.
 - A shorted encoder cable takes U202 into its current limit until F801 opens. The MCU resets and the FETs go off (D-030).
 - The bucks' loops and U203's loop are not simulated: no usable models. Bring-up steps their loads.

@@ -21,8 +21,6 @@
 | Drain-source peak at 50 V, 5 A below 64 V (HW-DRV-005) | 56.1 V; with 47 Ω 79.2 V | PASS |
 | The held-off FET stays below its lowest threshold | 0.41 V of margin at worst | PASS |
 | Gate voltage on the die within ±20 V | -1.6 V to 12.1 V | PASS |
-| High-side gate supply at 95 % duty above 6 V, where the FET's on-resistance is specified | 10.0 V at 20 kHz, 7.4 V at 50 kHz; without D311 to D313 at most 4.8 V and 0.0 V | PASS |
-| FET T_J at 50 V, 5 A, 50 kHz, 40 °C at or below 125 °C (HW-DRV-003) | 122 °C; 84 °C at 20 kHz; 21 µJ a cycle in the worst FET | PASS |
+| High-side gate supply at 95 % duty above 6 V, where the FET's on-resistance is specified | 10.0 V at 20 kHz, 8.8 V at 40 kHz; without D311 to D313 at most 4.8 V and 0.0 V | PASS |
 
-- R_thJA is the data sheet's 60 K/W on 6 cm² of 70 µm copper. This board has 35 µm on two layers: bring-up decides.
-- 5 A is held for the whole cycle: the standstill case. A turning motor spreads it over six FETs.
+- 21 µJ a cycle in the worst FET: S6 gives the temperature.

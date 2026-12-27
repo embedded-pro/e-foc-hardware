@@ -44,7 +44,7 @@ def build(project, values):
         "Leg A is on the driver's channel C and leg C on channel A: the outputs stand in the order of the legs (D-054).",
         "Dead time: the driver adds 200 ns of its own to the firmware's. Measure the total again at bring-up (D-036).",
         "Bootstrap: 100 nF, above the data sheet's minimum for 37 nC (FET and its 1 nF). The high side cannot stay on at 100 %: the firmware's 95 % limit recharges it.",
-        "D311 to D313 and R307 recharge the capacitors in the 0.3 us that 95 % at 50 kHz leaves. JSMSEMI's inner diodes cannot; TI's can, and the parts do no harm there.",
+        "D311 to D313 and R307 recharge the capacitors in the 0.55 us that 95 % at 40 kHz leaves. JSMSEMI's inner diodes cannot; TI's can, and the parts do no harm there.",
         "PHx slew: 50 V/ns maximum for JSMSEMI's driver, 2 V/ns for TI's. The gate networks on sheet 4 set it (D-031); S2 checks it."])
 
     sh.box(15.24, 152.4, 251.46, 198.12, "Safe state: all six FETs off while the MCU is in reset, unpowered or not programmed (HW-DRV-004)")

@@ -90,17 +90,26 @@ def build(project, values):
     sh.label("GND", (drops[0], 193.04), (0, 1))
     sh.note(17.78, 200.66, ["Each phase current crosses its own shunt, then R407. R407 lifts the", "phase amplifiers' common mode by 0.1 V at 5 A."])
 
-    sh.box(124.46, 152.4, 251.46, 213.36, "Motor")
+    sh.box(124.46, 152.4, 198.12, 213.36, "Motor")
     j = active(sh, "J401", "DB128V-5.08-3P-GN-S", "Connector:Screw_Terminal_01x03",
                "TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-03_1x03_P5.08mm_Horizontal", 187.96, 180.34,
                "Motor phases, in the order of the bridge legs (D-052)", value="Motor")
     j.fpos = (-1.27, -8.89, "left")
     sh.nets(j, {"1": "PH_A", "2": "PH_B", "3": "PH_C"})
-    sh.note(129.54, 200.66, ["The phases go straight to the terminal: no chokes and no links (D-051).", "A motor with a low inductance needs external chokes."])
+    sh.note(129.54, 200.66, ["The phases go straight to the terminal: no", "chokes and no links (D-051). A motor with a", "low inductance needs external chokes."])
+
+    sh.box(203.2, 152.4, 257.81, 213.36, "Heatsink (D-059)")
+    sink = sh.part("Mechanical:Heatsink_Pad_2Pin", "HS401", "50 x 25 mm, 20 K/W", (222.25, 175.26), 0, fp="e-foc-g474:Heatsink_50x25mm_M2",
+                   in_bom=False, Assembly="hand", Purpose="Heatsink over the six FETs, on GND through its two M2 screws (D-059)")
+    sink.fpos = (6.35, -2.54, "left")
+    sh.net(sink["1"], "GND")
+    sh.net(sink["2"], "GND")
+    sh.note(208.28, 193.04, ["On the top, over a soft 3 mm pad of 3 W/mK", "or more: it insulates. Two M2 screws with",
+                             "3 mm metal spacers ground the heatsink.", "S6 gives the junction temperature with it."])
 
     sh.box(12.7, 218.44, 251.46, 284.48, "Notes and test points")
     sh.note(17.78, 226.06, [
-        "FETs: junction temperature from S2, on 6 cm2 of 70 um copper. This board has 35 um: bring-up decides.",
+        "FETs: junction temperature from S6, on this board's copper with HS401. Bring-up measures it.",
         "Gates (D-031): 150 ohm on, about 20 ohm off, 1 nF gate to source, snubber fitted. U301 allows 2 V/ns on PHx. S2 checks both edges and the held-off FET.",
         "Layout: at most 8 nH in each leg's loop, without the parts (S2). Its bypass pair closes the loop on SHUNT_COM, not GND: R407 is too far away (D-035). Gate loops return on the PHx or SRCx pin, not on GND."])
     test_points(sh, 27.94, 266.7, 401, ["PH_A", "PH_B", "PH_C", "SRC_A", "SRC_B", "SRC_C", "SHUNT_COM", "GND", "GND"], pitch=22.86)

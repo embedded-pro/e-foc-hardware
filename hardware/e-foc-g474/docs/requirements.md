@@ -18,18 +18,19 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 | HW-PWR-009 | A live supply shall reach the board through 0.25 Ω or more, or be switched on after it is connected. | D-033 | S1, B |
 | HW-PWR-005 | Each rail shall come from a DC-DC converter, except 3V3 (an LDO from 5 V) and VDDA (a reference from 5 V). | owner's request, D-005, D-006, D-039 | R, B |
 | HW-PWR-006 | The gate-drive rail shall start below a 17.5 V bus and be in regulation at 18 V. | HW-PWR-001, D-005 | S0, B |
-| HW-PWR-007 | The bus capacitors shall carry the inverter's ripple current within their ratings at 5 A, for 20 kHz and 50 kHz PWM. Each half-bridge shall have its own ceramic bypass. | guide §2.2 | S2, B |
+| HW-PWR-007 | The bus capacitors shall carry the inverter's ripple current within their ratings at 5 A, for 20 kHz and 40 kHz PWM. Each half-bridge shall have its own ceramic bypass. | guide §2.2 | S2, B |
 | HW-PWR-008 | The 3V3 regulator shall have the output capacitor its datasheet asks for (22 µF tantalum). | D-006, D-034 | R |
 
 ## Motor drive
 
 | ID | Requirement | Source | Verify |
 |---|---|---|---|
-| HW-DRV-001 | Three half-bridges shall drive a BLDC or PMSM motor with 5 A of continuous phase current amplitude (or DC at standstill), up to 50 kHz PWM. | R2, R3, R4 | S0, S2, B |
+| HW-DRV-001 | Three half-bridges shall drive a BLDC or PMSM motor with 5 A of continuous phase current amplitude (or DC at standstill), up to 40 kHz PWM. | R2, R3, D-059 | S0, S2, B |
 | HW-DRV-002 | The six PWM signals shall be TIM1 channels 1 to 3 and their complements, on the firmware's pins. | `PinsAndPeripherals.cpp`, D-002 | R |
-| HW-DRV-003 | FET junctions shall stay at or below 125 °C at 50 V, 5 A, 50 kHz and the maximum ambient. | guide §8 | S0, S2, B |
+| HW-DRV-003 | FET junctions shall stay at or below 125 °C at 50 V, 5 A, 40 kHz and the maximum ambient, with the heatsink of HW-DRV-006. | guide §8, D-059 | S2, S6, B |
 | HW-DRV-004 | With the MCU in reset, unpowered or not programmed, all six FETs shall be off: pull-downs on the six PWM inputs and on the six gates. | REQ-PLT-001, REQ-PLT-002, guide §7.5 | R, B |
 | HW-DRV-005 | Drain-source ringing shall stay below 80 % of the FET rating at 50 V and 5 A. Each phase shall have an RC snubber. | guide §2.1, §7.1; D-031 | S2, B |
+| HW-DRV-006 | A heatsink of 20 K/W or less shall cover the six FETs, over an insulating pad of 3 W/mK or more. Its two screws shall connect it to GND. | D-059 | R, S6, B |
 
 ## Sensing and protection
 
@@ -84,4 +85,4 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 | HW-MFG-001 | Two copper layers, 1.6 mm, 1 oz, made and assembled at JLCPCB. IPC Class 2. The assembler fits parts on the top side only. | R8, D-019 | R |
 | HW-MFG-002 | Resistors and capacitors shall be 0603, except where voltage, capacitance or power needs a larger part. | owner's request, D-019 | R |
 | HW-MFG-003 | Every supply, ground, reset, debug and protection signal shall have a test point. | kit's `hardware-project` skill | R |
-| HW-MFG-004 | The connectors and the node ID switch shall be hand-soldered, after assembly. | D-045 | R |
+| HW-MFG-004 | The connectors and the node ID switch shall be hand-soldered, after assembly. The heatsink is fitted last. | D-045, D-059 | R |

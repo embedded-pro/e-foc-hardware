@@ -194,12 +194,7 @@
     {
       "check": "High-side gate supply at 95 % duty above 6 V, where the FET's on-resistance is specified",
       "pass": true,
-      "detail": "10.0 V at 20 kHz, 7.4 V at 50 kHz; without D311 to D313 at most 4.8 V and 0.0 V"
-    },
-    {
-      "check": "FET T_J at 50 V, 5 A, 50 kHz, 40 \u00b0C at or below 125 \u00b0C (HW-DRV-003)",
-      "pass": true,
-      "detail": "122 \u00b0C; 84 \u00b0C at 20 kHz; 21 \u00b5J a cycle in the worst FET"
+      "detail": "10.0 V at 20 kHz, 8.8 V at 40 kHz; without D311 to D313 at most 4.8 V and 0.0 V"
     }
   ]
 }

@@ -22,7 +22,7 @@ from common import a, get
 
 V_BOOT, R_DIODE = 1.25, 2.0         # D311: 1.25 V at 150 mA (JLCPCB's listing of C2128). ASSUMPTION: 2 Ohm above that
 R_INNER = 300.0                     # U301's own bootstrap diode, highest: JSMSEMI DRV8300D section 5.6 (TI: 25 Ohm)
-VBUS, IPH, TA, RTH = 50.0, 5.0, 40.0, 60.0          # R_thJA: BSZ084N08NS5 on 6 cm2 of 70 um (S0)
+VBUS, IPH = 50.0, 5.0
 # Source, sink A. Typical: JSMSEMI section 5.6, which gives no limits. Weak: TI's lowest (SLVSFG5D 7.5).
 # Strong: ASSUMPTION, JSMSEMI's typical with TI's spread (1.2 / 0.75 and 2.1 / 1.5). TI's highest is 1.2 A, 2.1 A.
 DRIVER = {"weak": (0.40, 0.85), "typical": (1.2, 1.5), "strong": (1.92, 2.1)}
@@ -147,11 +147,9 @@ def main():
     worst = lambda key: max(r[key] for r in runs)
     margin = min(2.2 - 3.5e-3 * (c[4] - 25) - r["vg_off"] for c, r in zip(cases, runs))
     hot = max(max(r["energy"]) for c, r in zip(cases, runs) if c[4] == 100)
-    r_hot = 8.4e-3 * 1.6                                                # S0: maximum R_DS(on), hot
-    tj = {f: TA + RTH * (IPH ** 2 * r_hot * 0.95 + hot * f) for f in (20e3, 50e3)}
     # bootstrap at 95 % duty: what the high side's gate network takes in a cycle comes back while the low side is on
     charge, c_boot = 25e-9 + 11.3 * get("C413") + 11.3 / get("R412") / 20e3, 0.85 * get("C311")
-    low = {f: 0.05 / f - 0.7e-6 for f in (20e3, 50e3)}
+    low = {f: 0.05 / f - 0.7e-6 for f in (20e3, 40e3)}
     supply = lambda v, r: {f: 12 - v - charge / c_boot / (1 - math.exp(-t / (r * c_boot))) for f, t in low.items()}
     boot = supply(V_BOOT, 2 * get("R307") + R_DIODE)                    # two legs can recharge through R307 at once
     inner = supply(0.0, R_INNER)                                        # the inner diode alone, even without its drop
@@ -164,11 +162,8 @@ def main():
         ("Gate voltage on the die within ±20 V", worst("vg_max") < 20 and min(r["vg_min"] for r in runs) > -20,
          f"{min(r['vg_min'] for r in runs):.1f} V to {worst('vg_max'):.1f} V"),
         ("High-side gate supply at 95 % duty above 6 V, where the FET's on-resistance is specified", min(boot.values()) > 6,
-         f"{boot[20e3]:.1f} V at 20 kHz, {boot[50e3]:.1f} V at 50 kHz; without D311 to D313 at most {inner[20e3]:.1f} V and {max(inner[50e3], 0):.1f} V"),
-        ("FET T_J at 50 V, 5 A, 50 kHz, 40 °C at or below 125 °C (HW-DRV-003)", tj[50e3] <= 125,
-         f"{tj[50e3]:.0f} °C; {tj[20e3]:.0f} °C at 20 kHz; {hot * 1e6:.0f} µJ a cycle in the worst FET"),
-    ], ["R_thJA is the data sheet's 60 K/W on 6 cm² of 70 µm copper. This board has 35 µm on two layers: bring-up decides.",
-        "5 A is held for the whole cycle: the standstill case. A turning motor spreads it over six FETs."])
+         f"{boot[20e3]:.1f} V at 20 kHz, {boot[40e3]:.1f} V at 40 kHz; without D311 to D313 at most {inner[20e3]:.1f} V and {max(inner[40e3], 0):.1f} V"),
+    ], [f"{hot * 1e6:.0f} µJ a cycle in the worst FET: S6 gives the temperature."])
     fig, axes = common.plt.subplots(2, 1, figsize=(8, 5.4), sharex=True)
     for case, r in zip(shown, plots):
         grid, ph, vgh, vgl = r["trace"]

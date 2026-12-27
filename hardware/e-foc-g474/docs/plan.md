@@ -45,9 +45,10 @@ layout, because those jobs need a `.kicad_pcb`.
 | ID | Question | Pass criterion |
 |---|---|---|
 | S1 | Power entry: hot plug; reversed supply, also soon after switch-off; surge | bus below 80 V; P-FET gate within ±20 V and current within I_DM (100 A each); fuse intact |
-| S2 | Half-bridge: ringing, edges, losses, bootstrap; ripple current in the bus capacitors | HW-DRV-003, HW-DRV-005, HW-PWR-007; PHx at or below 2 V/ns (D-031); the held-off FET stays off |
+| S2 | Half-bridge: ringing, edges, losses, bootstrap; ripple current in the bus capacitors | HW-DRV-005, HW-PWR-007; PHx at or below 2 V/ns (D-031); the held-off FET stays off |
 | S3 | Rails and current sensing: start-up, stability, settling | rails within tolerance; sense settled at the sampling instant |
 | S4 | Braking and the over-voltage trip | bus below 80 V with the firmware's thresholds |
+| S6 | FET temperature on the board's own copper (added in Phase 3, D-059) | HW-DRV-003 |
 
 S1 also checks the hot-plug surge of C101 against the fuse's melting I²t. S3 also checks U203 with a ceramic output
 capacitor, L201 and L202 in a short, a shorted encoder cable, and the current amplifiers with their output filters.
@@ -78,6 +79,7 @@ capacitor, L201 and L202 in a short, a shorted encoder cable, and the current am
    - [x] H901, H902 and H904 placed at the owner's request (2026-12-27). 19 ground vias at H904 removed.
    - [x] The gate driver's 12 V runs on the top, at the owner's request (2026-12-27). The strip on the bottom cut the ground plane.
    - [x] Test points placed on the bottom. Accepted and connected at the owner's request (2026-12-27). TP304, TP705, TP803 and TP905 moved up to 2.3 mm after the acceptance, to meet the corner rule. The board has no open connection.
+   - [x] 40 kHz and the heatsink HS401 with its two holes (D-059), at the owner's request (2026-12-27). No other part or track moved.
    - [x] Ground pour on the top (D-058) and title block with a logo (D-057), at the owner's request (2026-12-27).
 1. [ ] Owner routes the critical nets (`docs/layout.md`).
 2. Add the board to the CI matrices.

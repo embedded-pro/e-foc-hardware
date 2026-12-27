@@ -12,7 +12,7 @@ def opamp(sh, ref, part, unit, x, y, purpose, mirror="x"):
     return u
 
 
-def difference_amp(sh, x, y, d, ref, part, unit, pins, name, out, what, cap="33p_0603_50V_C0G", band="482 kHz: settles at 50 kHz PWM (D-028)"):
+def difference_amp(sh, x, y, d, ref, part, unit, pins, name, out, what, cap="33p_0603_50V_C0G", band="482 kHz: settles at 40 kHz PWM (D-028)"):
     """Gain 10 around VMID, out = VMID + 10 x (ISx_P - ISx_N). Sheet 4 says which shunt pad is P."""
     plus, minus, output = pins
     u = opamp(sh, ref, part, unit, x, y, f"{what}: gain 10")
@@ -96,7 +96,7 @@ def build(project, values):
         "the ADC reference, so the zero does not move with the supply.",
         "",
         "Gain as v1 (D-012), 0.1 % resistors (D-038). Phases: 33 pF, to settle before the sample at",
-        "50 kHz (D-028). Total: v1's 150 pF, for a quiet COMP3 trip.",
+        "40 kHz (D-028). Total: v1's 150 pF, for a quiet COMP3 trip.",
         "",
         "Phases: positive is current into the motor. The + input takes the",
         "SHUNT_COM side of the shunt.",

@@ -47,14 +47,14 @@
       "error at the sample": "0.00 %"
     },
     {
-      "PWM": "50 kHz, 47 %",
-      "time to settle": "4.35 \u00b5s",
+      "PWM": "40 kHz, 57 %",
+      "time to settle": "4.42 \u00b5s",
       "error at the sample": "0.01 %"
     },
     {
-      "PWM": "50 kHz, 70 %",
-      "time to settle": "2.05 \u00b5s",
-      "error at the sample": "1.48 %"
+      "PWM": "40 kHz, 70 %",
+      "time to settle": "2.80 \u00b5s",
+      "error at the sample": "0.30 %"
     }
   ],
   "checks": [
@@ -64,7 +64,7 @@
       "detail": "0.00 %"
     },
     {
-      "check": "The same at 50 kHz and 47 % duty",
+      "check": "The same at 40 kHz and 57 % duty",
       "pass": true,
       "detail": "0.01 %"
     },

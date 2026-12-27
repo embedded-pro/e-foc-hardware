@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """S0: the numbers the e-foc-g474 architecture rests on. Hand calculations from datasheet values, no measurement.
 
-REPORT.md holds S0 and the results of S1 to S5 (results/, run_all.py). A result made with values that the schematic no
+REPORT.md holds S0 and the results of S1 to S6 (results/, run_all.py). A result made with values that the schematic no
 longer has fails here.
 
     python3 sizing.py            print the report
@@ -23,7 +23,7 @@ import kicad_values  # noqa: E402
 # Requirements (README R1, R2, R4)
 VBUS = 50.0
 IPH = 5.0            # phase current amplitude, see "Meaning of 5 A"
-FSW = 50e3
+FSW = 40e3           # HW-DRV-001
 TA = 40.0            # HW-ENV-001
 TJ_LIMIT = 125.0     # docs/foc-hardware-design-guide.md section 8
 
@@ -67,11 +67,11 @@ def fet(rds, qsw, vpl, rgi, qoss, qrr, rth, rg, fsw, package_pair, rg_off=None):
 CSD = dict(rds=15e-3, qsw=2.3e-9 + 4.6e-9 - 3.4e-9, vpl=4.0, rgi=5.5, qoss=25e-9, qrr=50e-9, rth=75, package_pair=True)
 # BSZ084N08NS5 (Rev 2.2): max R_DS(on), typical Q_sw, plateau and Q_rr, max Q_oss, R_thJA 60 K/W on 6 cm2 of 70 um
 BSZ = dict(rds=8.4e-3, qsw=7.1e-9, vpl=4.7, rgi=1.2, qoss=33e-9, qrr=44e-9, rth=60, package_pair=False)
-v1_50 = fet(**CSD, rg=200, fsw=50e3)
-csd_50 = fet(**CSD, rg=47, fsw=50e3)
+v1_40 = fet(**CSD, rg=200, fsw=40e3)
+csd_40 = fet(**CSD, rg=47, fsw=40e3)
 # Both FETs at 47 ohm, to compare them (D-005). S2 sets the real gate network and checks T_J with it (D-031)
 RG_ON = RG_OFF = 47.0
-bsz_50 = fet(**BSZ, rg=RG_ON, rg_off=RG_OFF, fsw=50e3)
+bsz_40 = fet(**BSZ, rg=RG_ON, rg_off=RG_OFF, fsw=40e3)
 v1_20 = fet(**CSD, rg=200, fsw=20e3)
 csd_20 = fet(**CSD, rg=47, fsw=20e3)
 bsz_20 = fet(**BSZ, rg=RG_ON, rg_off=RG_OFF, fsw=20e3)
@@ -206,13 +206,13 @@ out("### Half-bridge FETs at 50 V and 5 A, worst package, 40 °C ambient")
 out()
 out("| FET | R_G | f_PWM | Edges on / off | Loss | T_J |")
 out("|---|---|---|---|---|---|")
-for name, rg, f, r in (("v1: CSD88537ND, 60 V dual SO-8", 200, 20, v1_20), ("v1: CSD88537ND", 200, 50, v1_50),
-                       ("CSD88537ND", 47, 20, csd_20), ("CSD88537ND", 47, 50, csd_50),
-                       ("v2: BSZ084N08NS5, 80 V single 3.3 × 3.3", 47, 20, bsz_20), ("v2: BSZ084N08NS5", 47, 50, bsz_50)):
+for name, rg, f, r in (("v1: CSD88537ND, 60 V dual SO-8", 200, 20, v1_20), ("v1: CSD88537ND", 200, 40, v1_40),
+                       ("CSD88537ND", 47, 20, csd_20), ("CSD88537ND", 47, 40, csd_40),
+                       ("v2: BSZ084N08NS5, 80 V single 3.3 × 3.3", 47, 20, bsz_20), ("v2: BSZ084N08NS5", 47, 40, bsz_40)):
     out(f"| {name} | {rg} Ω | {f} kHz | {r[2]:.0f} / {r[3]:.0f} ns | {r[0]:.2f} W | {r[1]:.0f} °C |")
 out()
 out("The v1 rows use v2's driver currents and 12 V gate drive, so they are only indicative. R_thJA is the datasheets', on")
-out("6 cm² (one square inch) of 70 µm copper. This board has 35 µm on two layers: S2 and bring-up decide.")
+out("6 cm² (one square inch) of 70 µm copper. S6 uses this board's copper.")
 out()
 out("### Checks")
 out()
@@ -232,7 +232,7 @@ check("Bus at the trip instant, 5 A regeneration", bus_at_trip(tau_v2, trip_hi) 
       f"{bus_at_trip(tau_v2, VTRIP):.1f} V nominal with a {tau_v2 * 1e6:.1f} µs filter "
       f"(v1: {bus_at_trip(tau_v1, 58.0):.0f} V on paper with {tau_v1 * 1e3:.1f} ms and 58 V)")
 check("Bus capacitor's ripple current within its rating (HW-PWR-007)", ripple(M_WORST) <= RIPPLE_RATING,
-      f"{ripple(M_WORST):.2f} A at a modulation index of {M_WORST:.2f}, against {RIPPLE_RATING:.2f} A at 20 kHz and 50 kHz; "
+      f"{ripple(M_WORST):.2f} A at a modulation index of {M_WORST:.2f}, against {RIPPLE_RATING:.2f} A at 20 kHz and 40 kHz; "
       "the ceramics' share is not counted")
 check("50 V buck starts before the firmware's 18 V under-voltage limit", start[2] < 17.5,
       f"starts at {start[0]:.1f} / {start[1]:.1f} / {start[2]:.1f} V, stops at {stop[0]:.1f} / {stop[1]:.1f} / {stop[2]:.1f} V")
@@ -265,7 +265,7 @@ out("- After an over-voltage trip the motor's back-EMF can still charge the bus 
 out("  line-to-line peak is above the bus voltage.")
 
 design = kicad_values.Design(HERE.parent)
-for name in ("s1_power_entry", "s2_bridge", "s3_rails_sensing", "s4_braking", "s5_loop"):
+for name in ("s1_power_entry", "s2_bridge", "s3_rails_sensing", "s4_braking", "s5_loop", "s6_thermal"):
     result = json.loads((HERE / "results" / f"{name}.json").read_text(encoding="utf-8"))
     stale = []
     for ref, value in result["values"].items():
@@ -280,10 +280,6 @@ for name in ("s1_power_entry", "s2_bridge", "s3_rails_sensing", "s4_braking", "s
     failed += [f"{name}: {c['check']}" for c in result["checks"] if not c["pass"]]
     out()
     lines += (HERE / "results" / f"{name}.md").read_text(encoding="utf-8").rstrip().split("\n")
-    if name == "s5_loop":
-        continue
-    out()
-    out(f"![{result['title']}](plots/{ {'s3_rails_sensing': 's3_sensing'}.get(name, name)}.png)")
 
 report = "\n".join(lines) + "\n"
 path = HERE / "REPORT.md"

@@ -17,6 +17,7 @@ The board file is the source for positions. This page gives the reasons, the own
 - U1001 stands between the terminals and the MCU: the low-impedance AIx pairs cover the distance, and the gain resistors stay at its pins. Channel 1 is above it, channel 2 below. C1063 and C1073 stand at the MCU.
 - The LEDs are on the short edge, at its terminal end, as on maxon's ESCON 50/5 (rel9042, Fig. 3-21).
 - R407 is at the bottom of the bridge, next to the supply input. Its ground end faces the input.
+- HS401 covers the bridge on the top (D-059). Its screws stand on a diagonal: one in a corner of PH_A's pour that carries little current, one below R407. Nothing taller than 2.5 mm may stand under it.
 - Support parts sit at the pin they serve. No other part is in the bridge or under the bars. Test points are on the bottom (D-037).
 
 ## Owner's work
@@ -54,5 +55,6 @@ All other cuts in the bottom ground need a reason.
 |---|---|
 | FET land | Covers every lead of Infineon's outline drawing. Infineon's land drawing could not be downloaded. |
 | Motor current in the ground plane | R407's ground end is above the input's, both at the left. The current stays there: little of it reaches the amplifiers (copper resistance of the plane, 2026-12-26). Check it again on the finished board. |
+| Heatsink | No part number yet: 50 × 25 mm, flat, 20 K/W or less, two tapped or drilled M2 holes to match the board. |
 | References | Provisional. Some are under a chip or far from their part. Place them after routing. |
 | Fiducials | None on the board: order edge rails with fiducials, or add three. |

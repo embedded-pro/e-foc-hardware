@@ -14,6 +14,8 @@ Sources:
                  ASSUMPTION: Infineon's own land drawing could not be downloaded; check the land against it.
     K3-2380S-E1  Land pattern in the switch's drawing (C145837). Pad numbers are ours: 1-2-3 is the left column and
                  4-5-6 the right one, top to bottom; 2 and 5 are the commons, 1 and 4 close at the same end.
+    Heatsink     Our own: the outline of a 50 x 25 mm heatsink, its thermal pad (Dwgs.User) and two M2 holes on ground (D-059).
+                 Hole and ring as KiCad's MountingHole_2.2mm_M2_ISO14580_Pad_TopBottom.
 """
 import os
 import pathlib
@@ -163,6 +165,27 @@ def hsop():
     return text.replace(old, new).replace(name, HSOP)
 
 
+def heatsink():
+    """Origin at the heatsink's centre. The parts stand under it, so the courtyard is only the spacers' at the holes."""
+    def rect(x0, y0, x1, y1, layer, width):
+        return (f'\t(fp_rect (start {x0} {y0}) (end {x1} {y1}) (stroke (width {width}) (type solid)) (fill no) (layer "{layer}"))')
+
+    text = footprint("Heatsink_50x25mm_M2", "Heatsink 50 x 25 mm on two M2 screws with 3 mm spacers, over a thermal pad; sources in "
+                     "scripts/make_library.py", "heatsink", "", (25.0, 50.0), (0, 0, 1, 1), 26.0, [], [])
+    text = text.replace("\t(attr smd)", "\t(attr exclude_from_pos_files exclude_from_bom)")
+    text = "\n".join(line for line in text.split("\n") if '"F.CrtYd"' not in line)
+    items = [rect(*SINK_PAD, "Dwgs.User", 0.1)]
+    for number, (x, y) in enumerate(SINK_HOLES, 1):
+        items += [f'\t(fp_circle (center {x} {y}) (end {x + 2.15} {y}) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))',
+                  f'\t(pad "{number}" thru_hole circle (at {x} {y}) (size 2.6 2.6) (drill 2.2) (layers "*.Cu" "*.Mask") '
+                  "(remove_unused_layers no) (zone_connect 2))"]
+        items += [f'\t(pad "{number}" connect circle (at {x} {y}) (size 3.8 3.8) (layers "{side}.Cu" "{side}.Mask") (zone_connect 2))'
+                  for side in "FB"]
+    return text.replace("\t(embedded_fonts no)", "\n".join(items) + "\n\t(embedded_fonts no)")
+
+
+SINK_HOLES = ((-10.6, -16.8), (9.65, 21.5))      # a diagonal across the bridge, between its parts
+SINK_PAD = (-8.1, -19.4, -0.1, 14.0)             # the FETs and the copper beside them, clear of the 1206 capacitors
 HSOP = "HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias0.3mm"
 SW_X, SW_PAD = 2.5, (2.0, 0.8)
 SYM_TABLE = f"""(sym_lib_table
@@ -183,6 +206,7 @@ def main():
              pretty / "Infineon_TSDSON-8FL_3.3x3.3mm_P0.65mm.kicad_mod": tsdson(),
              pretty / f"{HSOP}.kicad_mod": hsop(),
              pretty / "SW_DPDT_Slide_K3-2380S-E1.kicad_mod": slide_switch(),
+             pretty / "Heatsink_50x25mm_M2.kicad_mod": heatsink(),
              OUT / "sym-lib-table": SYM_TABLE, OUT / "fp-lib-table": FP_TABLE}
     stale = [p for p, text in files.items() if not p.exists() or p.read_text(encoding="utf-8") != text]
     if "--check" in sys.argv:
