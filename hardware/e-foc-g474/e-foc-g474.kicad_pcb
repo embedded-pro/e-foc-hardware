@@ -45468,7 +45468,7 @@
 				)
 			)
 		)
-		(property "Purpose" "FET temperature, between the half-bridges (D-015)"
+		(property "Purpose" "FET temperature, next to leg A (D-064)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)

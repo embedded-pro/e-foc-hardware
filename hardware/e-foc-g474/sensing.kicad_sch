@@ -7987,7 +7987,7 @@
 				)
 			)
 		)
-		(property "Purpose" "FET temperature, between the half-bridges (D-015)"
+		(property "Purpose" "FET temperature, next to leg A (D-064)"
 			(at 222.25 208.28 0)
 			(hide yes)
 			(show_name no)

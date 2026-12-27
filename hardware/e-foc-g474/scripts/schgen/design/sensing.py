@@ -1,4 +1,4 @@
-"""Sheet 5: phase and total current, bus voltage, FET temperature (D-009, D-012, D-015, D-024, D-026)."""
+"""Sheet 5: phase and total current, bus voltage, FET temperature (D-009, D-012, D-015, D-064, D-024, D-026)."""
 from parts import C, R, active, classes, test_points
 from sch import Sheet
 
@@ -43,7 +43,7 @@ def difference_amp(sh, x, y, d, ref, part, unit, pins, name, out, what, cap="33p
 
 def build(project, values):
     sh = Sheet(project, 5, "sensing", "Current, bus voltage and temperature sensing")
-    sh.desc = ["Three phase currents and the total, 5 A/V", "Bus divider to COMP4: 54 V trip", "NTC between the half-bridges"]
+    sh.desc = ["Three phase currents and the total, 5 A/V", "Bus divider to COMP4: 54 V trip", "NTC next to leg A"]
     sh.box(12.7, 15.24, 259.08, 163.83, "Difference amplifiers: gain 10, 0.2 V/A, +-8.25 A around VMID (HW-SNS-001)")
     difference_amp(sh, 60.96, 48.26, 510, "U501", QUAD, 2, ("5", "6", "7"), "A", "CUR_A", "Phase A current")
     difference_amp(sh, 184.15, 48.26, 520, "U501", QUAD, 3, ("10", "9", "8"), "B", "CUR_B", "Phase B current")
@@ -83,7 +83,7 @@ def build(project, values):
     sh.rail("VBUS_SENSE", 198.12, [r3["2"], r4["1"], c2["1"]], label="right", ext=2.54)
     r5 = R(sh, "R561", "10k", 222.25, 189.23, "VDDA", "TEMP_FET", "NTC pull-up")
     nt = active(sh, "TH561", "SDNT1608X103F3435FTF", "Device:Thermistor_NTC", "Resistor_SMD:R_0603_1608Metric", 222.25,
-                208.28, "FET temperature, between the half-bridges (D-015)", value="10k NTC")
+                208.28, "FET temperature, next to leg A (D-064)", value="10k NTC")
     nt.fpos = (3.05, -1.27, "left")
     sh.net(nt["2"], "GND")
     c3 = C(sh, "C561", "100n_0603_50V_X7R", 241.3, 208.28, "TEMP_FET", "GND", "Filter and ADC charge reservoir")

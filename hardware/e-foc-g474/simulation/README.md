@@ -21,4 +21,4 @@ python3 simulation/run_all.py
 - Values that the schematic does not hold are in `ASSUMPTIONS` in `common.py` and in `models/devices.lib`, with their source.
 - `results/` is generated. `work/` holds the netlists and `plots/` the waveforms: both stay out of git.
 - S6 is not in `scripts/check.sh`. Run `thermal.py` and `sizing.py --write` after a change of the bridge's copper.
-- S6 leaves a 3D temperature field for each case. Open `work/thermal/held_heatsink/mesh/case*.vtu` in ParaView.
+- S6 leaves a 3D temperature field for each case. Open `work/thermal/held_1_heatsink/mesh/case*.vtu` in ParaView.

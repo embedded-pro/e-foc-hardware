@@ -6,7 +6,7 @@
   },
   "rows": [
     {
-      "load": "5 A held in one phase, 95 % duty",
+      "load": "5 A held in phase A, 95 % duty",
       "cooling": "no heatsink",
       "hottest FET": "Q411, 196 \u00b0C",
       "TH561": "79 \u00b0C",
@@ -14,12 +14,44 @@
       "heatsink": "\u2014"
     },
     {
-      "load": "5 A held in one phase, 95 % duty",
+      "load": "5 A held in phase A, 95 % duty",
       "cooling": "HS401",
       "hottest FET": "Q411, 114 \u00b0C",
       "TH561": "66 \u00b0C",
       "MCU": "58 \u00b0C",
       "heatsink": "70 \u00b0C"
+    },
+    {
+      "load": "5 A held in phase B, 95 % duty",
+      "cooling": "no heatsink",
+      "hottest FET": "Q421, 194 \u00b0C",
+      "TH561": "78 \u00b0C",
+      "MCU": "61 \u00b0C",
+      "heatsink": "\u2014"
+    },
+    {
+      "load": "5 A held in phase B, 95 % duty",
+      "cooling": "HS401",
+      "hottest FET": "Q421, 115 \u00b0C",
+      "TH561": "67 \u00b0C",
+      "MCU": "58 \u00b0C",
+      "heatsink": "70 \u00b0C"
+    },
+    {
+      "load": "5 A held in phase C, 95 % duty",
+      "cooling": "no heatsink",
+      "hottest FET": "Q431, 188 \u00b0C",
+      "TH561": "77 \u00b0C",
+      "MCU": "61 \u00b0C",
+      "heatsink": "\u2014"
+    },
+    {
+      "load": "5 A held in phase C, 95 % duty",
+      "cooling": "HS401",
+      "hottest FET": "Q431, 114 \u00b0C",
+      "TH561": "67 \u00b0C",
+      "MCU": "58 \u00b0C",
+      "heatsink": "69 \u00b0C"
     },
     {
       "load": "5 A amplitude, turning",
@@ -47,7 +79,7 @@
     {
       "check": "FET T_J with HS401 at or below 125 \u00b0C (HW-DRV-003)",
       "pass": true,
-      "detail": "114 \u00b0C; 196 \u00b0C without it: the board needs HS401 for 5 A at 40 kHz"
+      "detail": "115 \u00b0C; 196 \u00b0C without it: the board needs HS401 for 5 A at 40 kHz"
     }
   ]
 }

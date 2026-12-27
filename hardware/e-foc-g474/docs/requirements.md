@@ -41,7 +41,7 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 | HW-SNS-003 | The encoder supply shall give 5 V at up to 100 mA and survive a short in the cable. | R9, D-014 | R, B |
 | HW-SNS-004 | The position input shall take an A/B/Z encoder or three Hall signals, 5 V or open-collector. | R9 | R, B |
 | HW-SNS-005 | The bus voltage shall reach COMP4 through a filter faster than 20 µs. A 54 V trip shall act before the TVS conducts. | REQ-PRO-003, D-009 | S0, B |
-| HW-SNS-006 | A temperature sensor shall sit between the half-bridges. | guide §7.3, D-015 | R, B |
+| HW-SNS-006 | A temperature sensor shall sit next to leg A. | guide §7.3, D-064 | R, B |
 
 ## Interfaces, storage, clock
 

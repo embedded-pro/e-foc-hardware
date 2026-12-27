@@ -252,13 +252,15 @@ def data_sheet_board():
 
 
 def losses(case):
-    """{part: W}. held: +5 A stands in leg A at 95 % duty, the design's worst package. turning: sine currents, half the duty in each FET."""
+    """{part: W}. held_x: +5 A stands in leg x at 95 % duty, the design's worst package.
+    turning: sine currents, half the duty in each FET."""
     rows = [r for r in json.loads((common.RESULTS / "s2_bridge.json").read_text(encoding="utf-8"))["rows"] if r["°C"] == 100]
     hard, soft = max((float(r[a]), float(r[b])) for r in rows for a, b in (("E_HS µJ", "E_LS µJ"), ("E_LS µJ", "E_HS µJ")))
     switched = lambda i: (soft + (hard - soft) * abs(i) / IPH) * 1e-6     # J, straight line down to the soft FET's energy at no current
     watts = dict(OTHER)
-    if case == "held":
-        for leg, current, duty in (("1", IPH, 0.95), ("2", -IPH / 2, 0.5), ("3", -IPH / 2, 0.5)):
+    if case != "turning":
+        for leg in "123":
+            current, duty = (IPH, 0.95) if leg == case[-1] else (-IPH / 2, 0.5)
             high, low = (switched(current), soft * 1e-6) if current > 0 else (soft * 1e-6, switched(current))
             watts[f"Q4{leg}1"] = current ** 2 * R_HOT * duty + high * FSW
             watts[f"Q4{leg}2"] = current ** 2 * R_HOT * (1 - duty) + low * FSW
@@ -358,7 +360,7 @@ def picture(board, origin, shape, maps, found):
     bar.outline.set_visible(False)
     bar.ax.tick_params(labelsize=7, colors=quiet, length=0)
     bar.set_label("top copper, °C", fontsize=8, color=quiet)
-    fig.suptitle(f"Elmer FEM simulation: 50 V, 40 kHz, {TA:.0f} °C ambient, 5 A held in one phase", fontsize=11, color=ink, x=0.01, ha="left")
+    fig.suptitle(f"Elmer FEM simulation: 50 V, 40 kHz, {TA:.0f} °C ambient, 5 A held in phase A", fontsize=11, color=ink, x=0.01, ha="left")
     fig.savefig(PICTURE, dpi=130)
     plt.close(fig)
 
@@ -372,13 +374,14 @@ def pad_area():
 
 PAD_AREA = pad_area()
 HEAT = ("#fbe9df", "#f9c9ad", "#f69a6a", "#ec6a28", "#b8480f", "#7a2c05", "#451602")   # one hue, light to dark
-CASES = {"held": "5 A held in one phase, 95 % duty", "turning": "5 A amplitude, turning"}
+CASES = {"held_1": "5 A held in phase A, 95 % duty", "held_2": "5 A held in phase B, 95 % duty",
+         "held_3": "5 A held in phase C, 95 % duty", "turning": "5 A amplitude, turning"}
 
 
 def main():
     place = parse()
     reference, cases, maps = solutions(*place)
-    picture(*place, maps["held"], cases["held"])
+    picture(*place, maps["held_1"], cases["held_1"])
     rows, worst = [], {}
     for case, found in cases.items():
         for cooling, (junction, ntc, mcu, sink) in found.items():
@@ -388,10 +391,14 @@ def main():
                          "MCU": f"{mcu:.0f} °C", "heatsink": f"{sink:.0f} °C" if sink else "—"})
     with_sink, without = (max(v for (_, c), v in worst.items() if c == k) for k in ("HS401", "no heatsink"))
     gap = max(found["HS401"][0][max(found["HS401"][0], key=found["HS401"][0].get)] - found["HS401"][1] for found in cases.values())
+    highest = max(found["HS401"][1] for found in cases.values())
+    shift = [found["no heatsink"][1] - found["HS401"][1] for found in cases.values()]
     return common.report("s6_thermal", "S6: FET temperature on this board, 50 V, 40 kHz, 40 °C", rows, [
         ("The model gives the data sheet's R_thJA of 60 K/W on its board within 5 %", abs(reference - 60) <= 3, f"{reference:.1f} K/W"),
         ("FET T_J with HS401 at or below 125 °C (HW-DRV-003)", with_sink <= 125, f"{with_sink:.0f} °C; {without:.0f} °C without it: the board needs HS401 for 5 A at 40 kHz"),
-    ], [f"The hottest FET is up to {gap:.0f} K above TH561: the firmware's limit must allow for it.",
+    ], [f"The hottest FET is up to {gap:.0f} K above TH561, whichever leg is hot. With HS401, TH561 reads at most {highest:.0f} °C at 40 °C ambient. "
+        f"The firmware reduces the current above that and below {125 - gap:.0f} °C (125 °C less the difference).",
+        f"Without HS401, TH561 reads only {min(shift):.0f} K to {max(shift):.0f} K more: it does not find a missing heatsink (D-064).",
         f"Heatsink {SINK_RTH:.0f} K/W, pad {PAD_K:.0f} W/mK and {PAD_T * 1e3:.0f} mm (HW-DRV-006). Maximum on-resistance and S2's slowest driver and FET.",
         "One loss coefficient for the whole board and the pad's contact are assumptions: bring-up measures T_J."])
 

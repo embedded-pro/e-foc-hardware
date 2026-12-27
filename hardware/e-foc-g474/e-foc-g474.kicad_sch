@@ -190,7 +190,7 @@
 		)
 		(uuid "d6da2431-ad8d-5573-bbeb-e59f16c75dc0")
 	)
-	(text "Three phase currents and the total, 5 A/V\nBus divider to COMP4: 54 V trip\nNTC between the half-bridges"
+	(text "Three phase currents and the total, 5 A/V\nBus divider to COMP4: 54 V trip\nNTC next to leg A"
 		(exclude_from_sim no)
 		(at 33.02 128.27 0)
 		(effects
