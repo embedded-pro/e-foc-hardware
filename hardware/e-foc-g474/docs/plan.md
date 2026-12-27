@@ -75,7 +75,7 @@ capacitor, L201 and L202 in a short, a shorted encoder cable, and the current am
    - [x] I/O parts placed at J1001 and J1002, at the owner's request (2026-12-26). Accepted and routed at the owner's request (2026-12-27). The test points stay off the board until the layout is routed.
    - [x] C204, C206, C207, R921, R923 and SW901 placed at the owner's request (2026-12-27). SW901 moved next to the LEDs, as the owner asked (2026-12-27). Accepted and routed at the owner's request (2026-12-27).
    - [x] 5 V converter, U203, F801 and R206 moved up to free the place of H903. C215 and C216 now stand below L202. H903 placed. Accepted and routed at the owner's request (2026-12-27).
-   - [ ] H901, H902 and H904 placed. Ground vias still take H904's place.
+   - [x] H901, H902 and H904 placed at the owner's request (2026-12-27). 19 ground vias at H904 removed.
 1. [ ] Owner routes the critical nets (`docs/layout.md`).
 2. Add the board to the CI matrices.
 3. `pcb_rules.py apply --fab jlcpcb`, then `scripts/net_rules.py`; placement and routing of the rest, with renders at each step.
