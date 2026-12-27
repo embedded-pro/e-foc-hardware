@@ -1,7 +1,7 @@
 name: e-foc-g474
 
-# The scripted checks of the e-foc-g474 schematic: the same script people run (hardware/e-foc-g474/scripts/check.sh).
-# The board joins kicad-bot.yml, kicad-diff.yml and release.yml when it has a layout.
+# The scripted checks of e-foc-g474: the same script people run (hardware/e-foc-g474/scripts/check.sh).
+# DRC runs in kicad-bot.yml, the visual diff in kicad-diff.yml.
 
 on:
   push:

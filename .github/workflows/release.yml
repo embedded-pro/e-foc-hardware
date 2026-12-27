@@ -50,7 +50,7 @@ jobs:
     strategy:
       fail-fast: false          # build every board's bundle even if one fails
       matrix:
-        board: [e-foc, tiva-80pin-adapter]
+        board: [e-foc, tiva-80pin-adapter, e-foc-g474]
     steps:
       - name: Checkout released revision
         uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
@@ -76,7 +76,7 @@ jobs:
 
       - name: Build release bundle
         # One zip per project: schematic PDF + board PDFs (silk/copper top+bottom)
-        # + gerbers + BOM + CPL  ->  release/<board>-<tag>.zip
+        # + gerbers + BOM + CPL + hand-solder list  ->  release/<board>-<tag>.zip
         run: |
           set -euo pipefail
           python3 scripts/export_release.py \
