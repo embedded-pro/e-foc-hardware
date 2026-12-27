@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "e-foc-g474") (type "KiCad") (uri "${KIPRJMOD}/e-foc-g474.pretty") (options "") (descr "project library"))
+)

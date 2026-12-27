@@ -1,0 +1,11 @@
+name: Agent Rules
+on: [pull_request]
+permissions: {}
+jobs:
+  agents-md:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: gabrielfrasantos/hardware-agent-kit@2694453e99585bba87ba65f8884e3e54584908b1 # v0.6.0

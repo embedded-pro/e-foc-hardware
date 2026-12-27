@@ -1,0 +1,1336 @@
+{
+  "board": {
+    "3dviewports": [],
+    "design_settings": {
+      "defaults": {
+        "apply_defaults_to_fp_barcodes": false,
+        "apply_defaults_to_fp_dimensions": false,
+        "apply_defaults_to_fp_fields": false,
+        "apply_defaults_to_fp_shapes": false,
+        "apply_defaults_to_fp_text": false,
+        "board_outline_line_width": 0.05,
+        "copper_line_width": 0.2,
+        "copper_text_italic": false,
+        "copper_text_size_h": 1.5,
+        "copper_text_size_v": 1.5,
+        "copper_text_thickness": 0.3,
+        "copper_text_upright": false,
+        "courtyard_line_width": 0.05,
+        "dimension_precision": 4,
+        "dimension_units": 3,
+        "dimensions": {
+          "arrow_length": 1270000,
+          "extension_offset": 500000,
+          "keep_text_aligned": true,
+          "suppress_zeroes": true,
+          "text_position": 0,
+          "units_format": 0
+        },
+        "fab_line_width": 0.1,
+        "fab_text_italic": false,
+        "fab_text_size_h": 1.0,
+        "fab_text_size_v": 1.0,
+        "fab_text_thickness": 0.15,
+        "fab_text_upright": false,
+        "other_line_width": 0.1,
+        "other_text_italic": false,
+        "other_text_size_h": 1.0,
+        "other_text_size_v": 1.0,
+        "other_text_thickness": 0.15,
+        "other_text_upright": false,
+        "pads": {
+          "drill": 0.8,
+          "height": 1.27,
+          "width": 2.54
+        },
+        "silk_line_width": 0.1,
+        "silk_text_italic": false,
+        "silk_text_size_h": 1.0,
+        "silk_text_size_v": 1.0,
+        "silk_text_thickness": 0.1,
+        "silk_text_upright": false,
+        "zones": {
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.5,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 2,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
+        }
+      },
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [],
+      "meta": {
+        "version": 2
+      },
+      "rule_severities": {
+        "annular_width": "error",
+        "clearance": "error",
+        "connection_width": "warning",
+        "copper_edge_clearance": "error",
+        "copper_sliver": "warning",
+        "courtyards_overlap": "error",
+        "creepage": "error",
+        "diff_pair_gap_out_of_range": "error",
+        "diff_pair_uncoupled_length_too_long": "error",
+        "drill_out_of_range": "error",
+        "duplicate_footprints": "warning",
+        "extra_footprint": "warning",
+        "footprint": "error",
+        "footprint_filters_mismatch": "ignore",
+        "footprint_symbol_field_mismatch": "warning",
+        "footprint_symbol_mismatch": "warning",
+        "footprint_type_mismatch": "ignore",
+        "hole_clearance": "error",
+        "hole_to_hole": "error",
+        "holes_co_located": "warning",
+        "invalid_outline": "error",
+        "isolated_copper": "warning",
+        "item_on_disabled_layer": "error",
+        "items_not_allowed": "error",
+        "length_out_of_range": "error",
+        "lib_footprint_issues": "warning",
+        "lib_footprint_mismatch": "warning",
+        "malformed_courtyard": "error",
+        "microvia_drill_out_of_range": "error",
+        "mirrored_text_on_front_layer": "warning",
+        "missing_courtyard": "ignore",
+        "missing_footprint": "warning",
+        "missing_tuning_profile": "warning",
+        "net_conflict": "warning",
+        "nonmirrored_text_on_back_layer": "warning",
+        "npth_inside_courtyard": "error",
+        "padstack": "warning",
+        "pth_inside_courtyard": "error",
+        "shorting_items": "error",
+        "silk_edge_clearance": "warning",
+        "silk_over_copper": "warning",
+        "silk_overlap": "warning",
+        "skew_out_of_range": "error",
+        "solder_mask_bridge": "error",
+        "starved_thermal": "error",
+        "text_height": "warning",
+        "text_on_edge_cuts": "error",
+        "text_thickness": "warning",
+        "through_hole_pad_without_hole": "error",
+        "too_many_vias": "error",
+        "track_angle": "error",
+        "track_dangling": "warning",
+        "track_not_centered_on_via": "ignore",
+        "track_on_post_machined_layer": "error",
+        "track_segment_length": "error",
+        "track_width": "error",
+        "tracks_crossing": "error",
+        "tuning_profile_track_geometries": "ignore",
+        "unconnected_items": "error",
+        "unresolved_variable": "error",
+        "via_dangling": "warning",
+        "zones_intersect": "error"
+      },
+      "rules": {
+        "max_error": 0.005,
+        "min_clearance": 0.1,
+        "min_connection": 0.0,
+        "min_copper_edge_clearance": 0.2,
+        "min_groove_width": 0.0,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.2,
+        "min_microvia_diameter": 0.2,
+        "min_microvia_drill": 0.1,
+        "min_resolved_spokes": 2,
+        "min_silk_clearance": 0.15,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.13,
+        "min_through_hole_diameter": 0.15,
+        "min_track_width": 0.1,
+        "min_via_annular_width": 0.05,
+        "min_via_diameter": 0.25,
+        "solder_mask_to_copper_clearance": 0.0,
+        "use_height_for_length_calcs": true
+      },
+      "teardrop_options": [
+        {
+          "td_onpthpad": true,
+          "td_onroundshapesonly": false,
+          "td_onsmdpad": true,
+          "td_ontrackend": false,
+          "td_onvia": true
+        }
+      ],
+      "teardrop_parameters": [
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_round_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_rect_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_track_end",
+          "td_width_to_size_filter_ratio": 0.9
+        }
+      ],
+      "track_widths": [],
+      "tuning_pattern_settings": {
+        "diff_pair_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 1.0
+        },
+        "diff_pair_skew_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.6
+        },
+        "single_track_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.6
+        }
+      },
+      "via_dimensions": [],
+      "zones_allow_external_fillets": false
+    },
+    "ipc2581": {
+      "bom_rev": "",
+      "dist": "",
+      "distpn": "",
+      "internal_id": "",
+      "mfg": "",
+      "mpn": "",
+      "sch_revision": "A"
+    },
+    "layer_pairs": [],
+    "layer_presets": [],
+    "viewports": []
+  },
+  "boards": [],
+  "component_class_settings": {
+    "assignments": [],
+    "meta": {
+      "version": 0
+    },
+    "sheet_component_classes": {
+      "enabled": false
+    }
+  },
+  "cvpcb": {
+    "equivalence_files": []
+  },
+  "erc": {
+    "erc_exclusions": [],
+    "meta": {
+      "version": 0
+    },
+    "pin_map": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "rule_severities": {
+      "bus_definition_conflict": "error",
+      "bus_entry_needed": "error",
+      "bus_to_bus_conflict": "error",
+      "bus_to_net_conflict": "error",
+      "different_unit_footprint": "error",
+      "different_unit_net": "error",
+      "duplicate_reference": "error",
+      "duplicate_sheet_names": "error",
+      "endpoint_off_grid": "warning",
+      "extra_units": "error",
+      "field_name_whitespace": "warning",
+      "footprint_filter": "ignore",
+      "footprint_link_issues": "warning",
+      "four_way_junction": "ignore",
+      "ground_pin_not_ground": "warning",
+      "hier_label_mismatch": "error",
+      "isolated_pin_label": "warning",
+      "label_dangling": "error",
+      "label_multiple_wires": "warning",
+      "lib_symbol_issues": "warning",
+      "lib_symbol_mismatch": "warning",
+      "missing_bidi_pin": "warning",
+      "missing_input_pin": "warning",
+      "missing_power_pin": "error",
+      "missing_unit": "warning",
+      "multiple_net_names": "warning",
+      "net_not_bus_member": "warning",
+      "no_connect_connected": "warning",
+      "no_connect_dangling": "warning",
+      "pin_not_connected": "error",
+      "pin_not_driven": "error",
+      "pin_to_pin": "warning",
+      "power_pin_not_driven": "error",
+      "same_local_global_label": "warning",
+      "similar_label_and_power": "warning",
+      "similar_labels": "warning",
+      "similar_power": "warning",
+      "simulation_model_issue": "ignore",
+      "single_global_label": "ignore",
+      "stacked_pin_name": "warning",
+      "unannotated": "error",
+      "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
+      "unit_value_mismatch": "error",
+      "unresolved_variable": "error",
+      "wire_dangling": "error"
+    }
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "e-foc-g474.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.1,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "clearance": 0.1,
+        "name": "ANALOG",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.1,
+        "name": "CLK",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.1,
+        "name": "GND",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.1,
+        "name": "PWR_0p5A",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.115,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.1,
+        "name": "PWR_1A",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.5,
+        "name": "PWR_1A_90V",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.1,
+        "name": "PWR_5A",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 2.766,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.5,
+        "name": "PWR_5A_90V",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 2.766,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.1,
+        "name": "SENSE",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.1,
+        "name": "SIGNAL",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.5,
+        "name": "SIGNAL_90V",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.3
+      }
+    ],
+    "meta": {
+      "version": 5
+    },
+    "net_colors": null,
+    "netclass_assignments": {
+      "+12V": [
+        "PWR_1A"
+      ],
+      "+3V3": [
+        "PWR_1A"
+      ],
+      "+5V": [
+        "PWR_1A"
+      ],
+      "/1 Power entry and protection/BLK_B": [
+        "SIGNAL_90V"
+      ],
+      "/1 Power entry and protection/BLK_C": [
+        "SIGNAL_90V"
+      ],
+      "/1 Power entry and protection/BLK_S": [
+        "SIGNAL_90V"
+      ],
+      "/1 Power entry and protection/PFET_G": [
+        "SIGNAL_90V"
+      ],
+      "/1 Power entry and protection/VIN": [
+        "PWR_5A_90V"
+      ],
+      "/1 Power entry and protection/VIN_F": [
+        "PWR_5A_90V"
+      ],
+      "/10 Field inputs and outputs/AI1_FBN": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI1_FBP": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI1_MIDN": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI1_MIDP": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI1_N": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI1_OUT": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI1_P": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI2_FBN": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI2_FBP": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI2_MIDN": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI2_MIDP": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI2_N": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI2_OUT": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/AI2_P": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/DIO1_T": [
+        "SIGNAL"
+      ],
+      "/10 Field inputs and outputs/DIO2_T": [
+        "SIGNAL"
+      ],
+      "/10 Field inputs and outputs/DIO3_T": [
+        "PWR_0p5A"
+      ],
+      "/10 Field inputs and outputs/DIO4_T": [
+        "PWR_0p5A"
+      ],
+      "/10 Field inputs and outputs/IO_5V": [
+        "PWR_0p5A"
+      ],
+      "/10 Field inputs and outputs/IO_5V_F": [
+        "PWR_0p5A"
+      ],
+      "/10 Field inputs and outputs/SPARE_IO": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/VMID_IO": [
+        "ANALOG"
+      ],
+      "/10 Field inputs and outputs/VMID_IO_DIV": [
+        "ANALOG"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_BOOT": [
+        "SIGNAL_90V"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_EN": [
+        "SIGNAL_90V"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_FB": [
+        "ANALOG"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_RT": [
+        "ANALOG"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK12_SW": [
+        "PWR_1A_90V"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_BOOT": [
+        "SIGNAL"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_FB": [
+        "ANALOG"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/BUCK5_SW": [
+        "PWR_1A"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/REF_DAMP": [
+        "SIGNAL"
+      ],
+      "/2 Supplies: 12 V, 5 V, 3.3 V, VDDA/REF_IN": [
+        "SIGNAL"
+      ],
+      "/3 Gate driver/BST_A": [
+        "SIGNAL_90V"
+      ],
+      "/3 Gate driver/BST_B": [
+        "SIGNAL_90V"
+      ],
+      "/3 Gate driver/BST_C": [
+        "SIGNAL_90V"
+      ],
+      "/3 Gate driver/VBOOT": [
+        "SIGNAL"
+      ],
+      "/4 Three-phase bridge and shunts/GHG_A": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/GHG_A_OFF": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/GHG_B": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/GHG_B_OFF": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/GHG_C": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/GHG_C_OFF": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/GLG_A": [
+        "SIGNAL"
+      ],
+      "/4 Three-phase bridge and shunts/GLG_A_OFF": [
+        "SIGNAL"
+      ],
+      "/4 Three-phase bridge and shunts/GLG_B": [
+        "SIGNAL"
+      ],
+      "/4 Three-phase bridge and shunts/GLG_B_OFF": [
+        "SIGNAL"
+      ],
+      "/4 Three-phase bridge and shunts/GLG_C": [
+        "SIGNAL"
+      ],
+      "/4 Three-phase bridge and shunts/GLG_C_OFF": [
+        "SIGNAL"
+      ],
+      "/4 Three-phase bridge and shunts/SHUNT_COM": [
+        "PWR_5A"
+      ],
+      "/4 Three-phase bridge and shunts/SNUB_A": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/SNUB_B": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/SNUB_C": [
+        "SIGNAL_90V"
+      ],
+      "/4 Three-phase bridge and shunts/SRC_A": [
+        "PWR_5A"
+      ],
+      "/4 Three-phase bridge and shunts/SRC_B": [
+        "PWR_5A"
+      ],
+      "/4 Three-phase bridge and shunts/SRC_C": [
+        "PWR_5A"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPA_N": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPA_OUT": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPA_P": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPB_N": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPB_OUT": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPB_P": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPC_N": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPC_OUT": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPC_P": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPT_N": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPT_OUT": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/AMPT_P": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/SPARE_OUT": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/VMID": [
+        "ANALOG"
+      ],
+      "/5 Current, bus voltage and temperature sensing/VMID_DIV": [
+        "ANALOG"
+      ],
+      "/7 CAN and UART/CANH": [
+        "SIGNAL"
+      ],
+      "/7 CAN and UART/CANL": [
+        "SIGNAL"
+      ],
+      "/7 CAN and UART/TERM_H": [
+        "SIGNAL"
+      ],
+      "/7 CAN and UART/TERM_L": [
+        "SIGNAL"
+      ],
+      "/7 CAN and UART/TERM_MID": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_5V": [
+        "PWR_0p5A"
+      ],
+      "/8 Encoder and Hall input/ENC_A_C": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_A_F": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_A_N": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_B_C": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_B_F": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_B_N": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_Z_C": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_Z_F": [
+        "SIGNAL"
+      ],
+      "/8 Encoder and Hall input/ENC_Z_N": [
+        "SIGNAL"
+      ],
+      "AIN1": [
+        "ANALOG"
+      ],
+      "AIN2": [
+        "ANALOG"
+      ],
+      "BOARD_ID0": [
+        "SIGNAL"
+      ],
+      "BOARD_ID1": [
+        "SIGNAL"
+      ],
+      "BOARD_ID2": [
+        "SIGNAL"
+      ],
+      "BOOT0": [
+        "SIGNAL"
+      ],
+      "CAN_RX": [
+        "SIGNAL"
+      ],
+      "CAN_TX": [
+        "SIGNAL"
+      ],
+      "CUR_A": [
+        "ANALOG"
+      ],
+      "CUR_B": [
+        "ANALOG"
+      ],
+      "CUR_C": [
+        "ANALOG"
+      ],
+      "CUR_TOTAL": [
+        "ANALOG"
+      ],
+      "DIN1": [
+        "SIGNAL"
+      ],
+      "DIN2": [
+        "SIGNAL"
+      ],
+      "DIN3": [
+        "SIGNAL"
+      ],
+      "DIN4": [
+        "SIGNAL"
+      ],
+      "DOUT3": [
+        "SIGNAL"
+      ],
+      "DOUT4": [
+        "SIGNAL"
+      ],
+      "ENC_A": [
+        "SIGNAL"
+      ],
+      "ENC_B": [
+        "SIGNAL"
+      ],
+      "ENC_Z": [
+        "SIGNAL"
+      ],
+      "FLASH_CS": [
+        "SIGNAL"
+      ],
+      "FLASH_HOLD": [
+        "SIGNAL"
+      ],
+      "FLASH_MISO": [
+        "SIGNAL"
+      ],
+      "FLASH_MOSI": [
+        "SIGNAL"
+      ],
+      "FLASH_SCK": [
+        "CLK"
+      ],
+      "FLASH_WP": [
+        "SIGNAL"
+      ],
+      "GH_A": [
+        "SIGNAL_90V"
+      ],
+      "GH_B": [
+        "SIGNAL_90V"
+      ],
+      "GH_C": [
+        "SIGNAL_90V"
+      ],
+      "GL_A": [
+        "SIGNAL"
+      ],
+      "GL_B": [
+        "SIGNAL"
+      ],
+      "GL_C": [
+        "SIGNAL"
+      ],
+      "GND": [
+        "GND"
+      ],
+      "HSE_IN": [
+        "CLK"
+      ],
+      "HSE_OUT": [
+        "CLK"
+      ],
+      "HSE_XTAL": [
+        "CLK"
+      ],
+      "I2C_SCL": [
+        "SIGNAL"
+      ],
+      "I2C_SDA": [
+        "SIGNAL"
+      ],
+      "ISA_N": [
+        "SENSE"
+      ],
+      "ISA_P": [
+        "SENSE"
+      ],
+      "ISB_N": [
+        "SENSE"
+      ],
+      "ISB_P": [
+        "SENSE"
+      ],
+      "ISC_N": [
+        "SENSE"
+      ],
+      "ISC_P": [
+        "SENSE"
+      ],
+      "IST_N": [
+        "SENSE"
+      ],
+      "IST_P": [
+        "SENSE"
+      ],
+      "LED1_A": [
+        "SIGNAL"
+      ],
+      "LED3_A": [
+        "SIGNAL"
+      ],
+      "LED_FAILURE": [
+        "SIGNAL"
+      ],
+      "LED_OPERATIONAL": [
+        "SIGNAL"
+      ],
+      "LED_WARNING": [
+        "SIGNAL"
+      ],
+      "NRST": [
+        "SIGNAL"
+      ],
+      "PGOOD_12V": [
+        "SIGNAL"
+      ],
+      "PH_A": [
+        "PWR_5A_90V"
+      ],
+      "PH_B": [
+        "PWR_5A_90V"
+      ],
+      "PH_C": [
+        "PWR_5A_90V"
+      ],
+      "PWM_A_H": [
+        "SIGNAL"
+      ],
+      "PWM_A_L": [
+        "SIGNAL"
+      ],
+      "PWM_B_H": [
+        "SIGNAL"
+      ],
+      "PWM_B_L": [
+        "SIGNAL"
+      ],
+      "PWM_C_H": [
+        "SIGNAL"
+      ],
+      "PWM_C_L": [
+        "SIGNAL"
+      ],
+      "SWCLK": [
+        "SIGNAL"
+      ],
+      "SWDIO": [
+        "SIGNAL"
+      ],
+      "SWO": [
+        "SIGNAL"
+      ],
+      "TEMP_FET": [
+        "ANALOG"
+      ],
+      "UART_RX": [
+        "SIGNAL"
+      ],
+      "UART_RX_C": [
+        "SIGNAL"
+      ],
+      "UART_TX": [
+        "SIGNAL"
+      ],
+      "UART_TX_C": [
+        "SIGNAL"
+      ],
+      "VBUS": [
+        "PWR_5A_90V"
+      ],
+      "VBUS_SENSE": [
+        "ANALOG"
+      ],
+      "VDDA": [
+        "PWR_0p5A"
+      ]
+    },
+    "netclass_patterns": []
+  },
+  "pcbnew": {
+    "last_paths": {
+      "idf": "",
+      "netlist": "",
+      "plot": "",
+      "specctra_dsn": "",
+      "vrml": ""
+    },
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "annotate_start_num": 0,
+    "annotation": {
+      "method": 0,
+      "sort_order": 0
+    },
+    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_fmt_presets": [],
+    "bom_fmt_settings": {
+      "field_delimiter": ",",
+      "keep_line_breaks": false,
+      "keep_tabs": false,
+      "name": "CSV",
+      "ref_delimiter": ",",
+      "ref_range_delimiter": "",
+      "string_delimiter": "\""
+    },
+    "bom_presets": [],
+    "bom_settings": {
+      "exclude_dnp": false,
+      "fields_ordered": [
+        {
+          "group_by": false,
+          "label": "Reference",
+          "name": "Reference",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Qty",
+          "name": "${QUANTITY}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Value",
+          "name": "Value",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "DNP",
+          "name": "${DNP}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from BOM",
+          "name": "${EXCLUDE_FROM_BOM}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from Board",
+          "name": "${EXCLUDE_FROM_BOARD}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Footprint",
+          "name": "Footprint",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Datasheet",
+          "name": "Datasheet",
+          "show": true
+        }
+      ],
+      "filter_string": "",
+      "group_symbols": true,
+      "include_excluded_from_bom": true,
+      "name": "Default Editing",
+      "sort_asc": true,
+      "sort_field": "Reference"
+    },
+    "bus_aliases": {},
+    "connection_grid_size": 50.0,
+    "drawing": {
+      "dashed_lines_dash_length_ratio": 12.0,
+      "dashed_lines_gap_length_ratio": 3.0,
+      "default_line_thickness": 6.0,
+      "default_text_size": 50.0,
+      "field_names": [],
+      "hop_over_size_choice": 0,
+      "intersheets_ref_own_page": false,
+      "intersheets_ref_prefix": "",
+      "intersheets_ref_short": false,
+      "intersheets_ref_show": false,
+      "intersheets_ref_suffix": "",
+      "junction_size_choice": 3,
+      "label_size_ratio": 0.375,
+      "operating_point_overlay_i_precision": 3,
+      "operating_point_overlay_i_range": "~A",
+      "operating_point_overlay_v_precision": 3,
+      "operating_point_overlay_v_range": "~V",
+      "overbar_offset_ratio": 1.23,
+      "pin_symbol_size": 25.0,
+      "text_offset_ratio": 0.15
+    },
+    "legacy_lib_dir": "",
+    "legacy_lib_list": [],
+    "meta": {
+      "version": 1
+    },
+    "page_layout_descr_file": "",
+    "plot_directory": "",
+    "reuse_designators": true,
+    "subpart_first_id": 65,
+    "subpart_id_separator": 0,
+    "top_level_sheets": [
+      {
+        "filename": "e-foc-g474.kicad_sch",
+        "name": "e-foc-g474",
+        "uuid": "59c7cc85-6aaa-5d75-b473-66e6d9d7b7ba"
+      }
+    ],
+    "used_designators": "",
+    "variants": []
+  },
+  "sheets": [
+    [
+      "59c7cc85-6aaa-5d75-b473-66e6d9d7b7ba",
+      "e-foc-g474"
+    ],
+    [
+      "def6bb91-8d5a-5d5c-8e81-de4aed13f431",
+      "1 Power entry and protection"
+    ],
+    [
+      "95d4a421-6936-5157-964f-3bde21ca7b2b",
+      "2 Supplies: 12 V, 5 V, 3.3 V, VDDA"
+    ],
+    [
+      "0023ab55-03c1-5495-a097-ea865e229566",
+      "3 Gate driver"
+    ],
+    [
+      "a400e6e0-16d8-53bc-b86d-506df22759dc",
+      "4 Three-phase bridge and shunts"
+    ],
+    [
+      "80837862-ff30-5f07-9f4a-8ef9ba91836d",
+      "5 Current, bus voltage and temperature sensing"
+    ],
+    [
+      "fe7a36c2-2fc2-552f-8e84-a64e1544daba",
+      "6 MCU: STM32G474"
+    ],
+    [
+      "2ec0fc14-7727-5b14-a26c-94862c49bf4c",
+      "7 CAN and UART"
+    ],
+    [
+      "8b6f62bc-e489-5999-8f8d-dbfc8f55cd0b",
+      "8 Encoder and Hall input"
+    ],
+    [
+      "fc1e5562-ce06-59a7-b7bd-31d011730474",
+      "9 Storage, switches, LEDs, mechanics"
+    ],
+    [
+      "7489b233-b6a2-56a4-b5ea-7abae5f28d99",
+      "10 Field inputs and outputs"
+    ]
+  ],
+  "text_variables": {},
+  "tuning_profiles": {
+    "meta": {
+      "version": 0
+    },
+    "tuning_profiles_impedance_geometric": []
+  }
+}

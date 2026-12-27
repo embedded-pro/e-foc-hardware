@@ -1,17 +1,17 @@
 # e-foc — Hardware
 
-[![kicad-bot](https://github.com/embedded-pro/e-foc-hw/actions/workflows/kicad-bot.yml/badge.svg)](https://github.com/embedded-pro/e-foc-hw/actions/workflows/kicad-bot.yml)
+[![kicad-bot](https://github.com/embedded-pro/e-foc-hardware/actions/workflows/kicad-bot.yml/badge.svg)](https://github.com/embedded-pro/e-foc-hardware/actions/workflows/kicad-bot.yml)
 [![KiCad](https://img.shields.io/badge/KiCad-10-blue.svg)](https://www.kicad.org/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-A three-phase brushless (BLDC / PMSM) motor driver board designed to run the
-[**e-foc** Field-Oriented Control firmware](https://github.com/embedded-pro/e-foc).
+Three-phase brushless (BLDC / PMSM) motor drives for the
+[**e-foc** Field-Oriented Control firmware](https://github.com/embedded-pro/e-foc), as **KiCad 10** projects.
 
-This repository contains the **KiCad** electrical design — schematics, project
-configuration and (eventually) the PCB layout — for the power and signal-chain
-hardware that the e-foc control software targets. The microcontroller itself
-lives on a pluggable module; this board provides the power stage, gate drive,
-current sensing, protection and peripheral connectivity around it.
+| Board | What it is | State |
+|---|---|---|
+| [`e-foc-g474`](hardware/e-foc-g474/) | **v2:** the drive with an STM32G474 on the board | Routed, simulated and reviewed twice. Not built yet: do not order it before the [Phase 3 gate](hardware/e-foc-g474/docs/plan.md). |
+| [`e-foc`](hardware/e-foc/) | **v1:** the drive with a plug-in controller | Drawn and routed |
+| [`tiva-80pin-adapter`](hardware/tiva-80pin-adapter/) | v1's adapter to TI's EK-TM4C1294XL | Drawn and routed |
 
 > **Scope:** this repo is the *hardware*. For the control algorithms (Clarke/Park
 > transforms, Space Vector Modulation, current/velocity PID loops, auto-tuning),
@@ -19,7 +19,50 @@ current sensing, protection and peripheral connectivity around it.
 
 ---
 
-## Highlights
+## v2: e-foc-g474
+
+<p align="center"><img src="hardware/e-foc-g474/docs/board.gif" alt="The e-foc-g474 board, turning" width="360"></p>
+
+- **Power:** 18 V to 50 V supply, 5 A per phase, PWM up to 40 kHz. 80 V FETs and an RC snubber on each phase.
+- **On one board:** STM32G474RET6, 85 × 115 mm, 2 layers, parts on the top side only. The terminals stand on one long edge,
+  in the order of maxon's ESCON 50/5. Each pin has its name on the board.
+- **Supplies:** a 12 V and a 5 V DC-DC converter, a 3.3 V regulator, and a 3.3 V reference for the analog parts.
+- **Sensing:** three phase currents and the total current, bus voltage, FET temperature, and an encoder or Hall input.
+- **Interfaces:** CAN with a switchable termination, digital I/O up to 36 V, two ±10 V analog inputs, and an ST-LINK V3
+  connector for SWD and the UART. EEPROM and SPI flash for parameters and firmware updates.
+- **Protection:** fuse, reverse polarity, surge clamp, over-voltage and over-current trips in hardware, and ESD parts at the
+  connectors.
+
+**It needs a heatsink over the power stage** at full load. The first picture leaves it out, to show the parts. The second shows what
+it does at 50 V, 5 A and 40 kHz:
+
+<p align="center"><img src="hardware/e-foc-g474/docs/thermal.png" alt="Simulated temperature of the board, without and with the heatsink" width="760"></p>
+
+| Read | For |
+|---|---|
+| [`docs/plan.md`](hardware/e-foc-g474/docs/plan.md) | The state and the open items |
+| [`docs/requirements.md`](hardware/e-foc-g474/docs/requirements.md) | What the board must do |
+| [`docs/decisions.md`](hardware/e-foc-g474/docs/decisions.md) | Why it is built this way |
+| [`docs/layout.md`](hardware/e-foc-g474/docs/layout.md) | The layout: reasons and rules |
+| [`docs/firmware-interface.md`](hardware/e-foc-g474/docs/firmware-interface.md) | What the firmware must change |
+| [`simulation/REPORT.md`](hardware/e-foc-g474/simulation/REPORT.md) | Results: ngspice, Elmer FEM and calculations. [How to run them](hardware/e-foc-g474/simulation/README.md) |
+
+The schematic is Python code in `scripts/schgen/`: do not edit the `.kicad_sch` files. One script runs every check:
+
+```bash
+hardware/e-foc-g474/scripts/check.sh
+```
+
+`scripts/render.py` makes the first picture and `simulation/thermal.py` the second.
+
+---
+
+## v1: e-foc
+
+The microcontroller lives on a pluggable module. This board provides the power stage, gate drive,
+current sensing, protection and peripheral connectivity around it.
+
+### Highlights
 
 - **Three-phase inverter** built from three TI `CSD88537ND` 60 V dual NexFET™
   half-bridge power blocks (one per phase) — low R<sub>DS(on)</sub>, sized for a
@@ -29,9 +72,9 @@ current sensing, protection and peripheral connectivity around it.
 - **Low-side shunt current sensing** (0.02 Ω) on each phase, amplified and
   filtered through a dedicated `TLV9062` / `TLV9064` analog conditioning stage
   for the controller's ADC.
-- **Wide-input switching power supply** — `LM5164` 100 V synchronous buck plus
-  `AMS1117` linear regulators generating the +15 V gate-drive rail, +5 V and
-  +3.3 V logic rails, with TVS bus-clamp protection (`SMCJ51A`).
+- **Wide-input power supply** — `LM5164` 100 V synchronous buck for the gate-drive
+  rail, `LM317` and `AMS1117` linear regulators for the logic rails, with TVS
+  bus-clamp protection (`SMCJ51A`).
 - **CAN connectivity** via an `SN65HVD230` transceiver for multi-axis /
   networked control.
 - **Non-volatile storage** — `24LC04` I²C EEPROM (calibration / parameters) and
@@ -42,7 +85,7 @@ current sensing, protection and peripheral connectivity around it.
 
 ---
 
-## Board architecture
+### Board architecture
 
 The design is organised as hierarchical schematic sheets, each a self-contained
 functional block:
@@ -50,10 +93,11 @@ functional block:
 | Sheet | Function | Key parts |
 |-------|----------|-----------|
 | `e-foc.kicad_sch` | Top-level sheet wiring all blocks together | — |
-| `power-supply` | Wide-input supply: gate-drive + logic rails, protection | `LM5164`, `AMS1117-3.3`, `SMCJ51A` (D1 bus TVS) |
+| `power-supply` | Wide-input supply: gate-drive + logic rails, protection | `LM5164`, `LM317`, `AMS1117-3.3`, `SMCJ51A` (D1 bus TVS) |
 | `driver` | Three-phase inverter, gate drive, phase shunts, motor terminals | `FAN7888`, 3× `CSD88537ND`, 0.02 Ω shunts |
 | `adc-conditioner` | Current/voltage sense amplification & anti-alias filtering | `TLV9062`, `TLV9064` |
 | `microcontroller-connector` | 2×12 header to the MCU module + signal break-out | `Conn_02x12` |
+| `encoder` | Encoder / Hall input buffer | `74LVC14` |
 | `can-bus` | CAN field-bus interface | `SN65HVD230` |
 | `serial-com` | Serial / debug communications | — |
 | `eeprom-mem` | I²C EEPROM for calibration & parameters | `24LC04` |
@@ -61,7 +105,7 @@ functional block:
 
 ---
 
-## Design requirements (spec)
+### Design requirements (spec)
 
 These are the **hard design targets** the board must meet — the authoritative
 requirements used for design review and sign-off.
@@ -78,7 +122,7 @@ requirements used for design review and sign-off.
 | R8 | PCB stack-up | **2 layers** is sufficient |
 | R9 | Position feedback | input for **encoder OR hall sensor** |
 
-### As-built component capability
+#### As-built component capability
 
 | Parameter | Value |
 |-----------|-------|
@@ -107,27 +151,21 @@ requirements used for design review and sign-off.
 ## Repository layout
 
 ```
-e-foc/
+e-foc-hardware/
 ├── hardware/                            # KiCad projects — one folder per board
-│   ├── e-foc/                           #   main motor-driver board
-│   │   ├── e-foc.kicad_pro
-│   │   ├── e-foc.kicad_sch              #     top-level (root) schematic
-│   │   ├── e-foc.kicad_pcb              #     PCB layout
-│   │   ├── sym-lib-table
-│   │   ├── components/                  #     project symbol libs (e.g. CSD88537ND)
-│   │   └── schematic/                   #     hierarchical sub-sheets
-│   │       ├── power-supply.kicad_sch
-│   │       ├── driver.kicad_sch
-│   │       └── … adc-conditioner, can-bus, encoder, eeprom-mem,
-│   │             flash-mem, microcontroller-connector, serial-com
-│   └── tiva-80pin-adapter/              #   EK-TM4C1294XL ↔ e-foc adapter board
-│       ├── tiva-80pin-adapter.kicad_pro
-│       ├── tiva-80pin-adapter.kicad_sch
-│       └── tiva-80pin-adapter.kicad_pcb
-├── scripts/                            # export helpers (run per board)
-│   ├── export_review.py                #   review package  -> review_exports/<board>/
-│   └── export_jlcpcb.py                #   fab + assembly  -> manufacturing/<board>/
-└── .github/workflows/                  # CI: kicad-bot.yml (quality gate) + release.yml
+│   ├── e-foc/                           #   v1: board, components/ and schematic/ (sub-sheets)
+│   ├── e-foc-g474/                      #   v2: STM32G474 on the board
+│   │   ├── docs/                        #     plan, requirements, decisions, layout, firmware interface
+│   │   ├── scripts/                     #     schematic as code (schgen/) and the checks
+│   │   ├── simulation/                  #     ngspice and Elmer FEM suite, REPORT.md
+│   │   ├── pin-data/ and bom/           #     MCU pin map; parts and passives
+│   │   └── *.kicad_*                    #     board, project and generated sheets
+│   └── tiva-80pin-adapter/              #   v1's EK-TM4C1294XL adapter
+├── docs/foc-hardware-design-guide.md    # design guide of the v1 boards
+├── scripts/                             # export helpers of the v1 boards
+├── .claude/                             # hardware-agent-kit: skills and review agents
+├── AGENTS.md                            # rules for people and agents
+└── .github/workflows/                   # CI and release
 ```
 
 > Each board is a self-contained KiCad project in its own `hardware/<board>/`
@@ -140,21 +178,20 @@ e-foc/
 
 ## Getting started
 
-This is a [**KiCad 10**](https://www.kicad.org/) project.
+The boards need [**KiCad 10**](https://www.kicad.org/).
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/embedded-pro/e-foc-hw.git
-   cd e-foc-hw
+   git clone https://github.com/embedded-pro/e-foc-hardware.git
+   cd e-foc-hardware
    ```
-2. Open `hardware/e-foc/e-foc.kicad_pro` (or
-   `hardware/tiva-80pin-adapter/tiva-80pin-adapter.kicad_pro`) in KiCad.
+2. Open `hardware/<board>/<board>.kicad_pro` in KiCad.
 3. Open the schematic editor to browse the hierarchical sheets, or the PCB
    editor for the board layout.
 
-### Headless checks (the same ones CI runs)
+### Headless checks (v1 boards)
 
-With KiCad 8+ installed you can run electrical / design-rule checks locally:
+With KiCad 10 installed you can run electrical / design-rule checks locally:
 
 ```bash
 kicad-cli sch erc  --output erc.json --format json hardware/e-foc/e-foc.kicad_sch
@@ -169,21 +206,14 @@ adapter; `scripts/export_jlcpcb.py` likewise for the fab/assembly package.
 
 ## Continuous integration
 
-Every push and pull request that touches a schematic or board file is checked by
-[**kicad-bot**](https://github.com/embedded-pro/kicad-bot) — a CI quality gate
-that wraps `kicad-cli`, KiBot, KiCost and KiDiff to run:
+| Workflow | What it does |
+|---|---|
+| [`kicad-bot.yml`](.github/workflows/kicad-bot.yml) | ERC and DRC of the v1 boards with [**kicad-bot**](https://github.com/embedded-pro/kicad-bot) |
+| [`kicad-diff.yml`](.github/workflows/kicad-diff.yml) | Visual diff of the v1 boards on pull requests |
+| [`e-foc-g474.yml`](.github/workflows/e-foc-g474.yml) | Every scripted check of v2 (`check.sh`) |
+| [`agents.yml`](.github/workflows/agents.yml) | Checks `AGENTS.md` and the skills against hardware-agent-kit |
 
-- **ERC / DRC verification** — electrical and design-rule checks.
-- **BOM availability** — distributor stock / lifecycle (end-of-life) flags.
-- **Visual diffs** — schematic & PCB change previews on pull requests.
-
-The workflow lives in [`.github/workflows/kicad-bot.yml`](.github/workflows/kicad-bot.yml)
-and uploads a `kicad-bot-output/` artifact (report, metrics, raw violation data).
-
-> kicad-bot is a CI guardrail, **not** a substitute for design review or sign-off.
-
-To enable distributor BOM pricing/availability, add the relevant API keys as
-repository secrets (`MOUSER_KEY`, `DIGIKEY_CLIENT_ID`, `DIGIKEY_CLIENT_SECRET`).
+> CI is a guardrail, **not** a substitute for design review or sign-off.
 
 All third-party actions are **pinned to a full commit SHA** (with the version in a
 trailing comment) for supply-chain hardening.
@@ -197,10 +227,8 @@ and driven by [Conventional Commits](https://www.conventionalcommits.org/)
 1. Commits to `main` keep an open **release PR** with the next version bump and
    `CHANGELOG.md` entries.
 2. Merging that PR cuts a **GitHub Release** and tag.
-3. On release, kicad-bot re-runs **ERC/DRC** (gating the release on a clean
-   design), resolves the **BOM**, and produces **Gerbers / drill / position**
-   files. These are zipped into `e-foc-hw-<version>.zip` and attached to the
-   release as a downloadable fabrication package.
+3. The release gets one zip for each v1 board: `<board>-<tag>.zip`, with the PDFs, Gerbers, BOM and placement file.
+   v2 joins when its layout is signed off.
 
 Version state is tracked in [`.release-please-manifest.json`](.release-please-manifest.json);
 behaviour is configured in [`release-please-config.json`](release-please-config.json).
