@@ -14159,11 +14159,11 @@
 	(footprint "Button_Switch_SMD:SW_DIP_SPSTx03_Slide_KingTek_DSHP03TS_W7.62mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "38bce673-56b1-5c24-aae9-7d602e29094f")
-		(at 225 96.5 90)
+		(at 201.8 96.5 90)
 		(descr "SMD 3x-dip-switch SPST KingTek_DSHP03TS, Slide, row spacing 7.62 mm (300 mils), body size  (see http://www.kingtek.net.cn/pic/201601201417455112.pdf)")
 		(tags "SMD DIP Switch SPST Slide 7.62mm 300mil")
 		(property "Reference" "SW901"
-			(at -5.167 0.186 0)
+			(at -5.25 0.5 0)
 			(layer "F.SilkS")
 			(uuid "cc8f0575-be2b-5a9c-896a-4beb31c807b1")
 			(effects
@@ -14526,7 +14526,7 @@
 			(uuid "b174d428-efc8-5740-b286-5f141e5727ce")
 		)
 		(point
-			(at 151.06 145.49)
+			(at 127.86 145.49)
 			(size 0.635)
 			(layer "F.Fab")
 			(uuid "a7505af1-1a35-4151-af92-ff258a040e3a")
@@ -46373,7 +46373,7 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D923"
-			(at 1.513 2.11 0)
+			(at 0.197 1.537 90)
 			(layer "F.SilkS")
 			(uuid "f4020cab-be48-5112-99c2-ffb1858d52b2")
 			(effects
