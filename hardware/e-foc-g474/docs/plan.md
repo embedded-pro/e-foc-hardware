@@ -80,6 +80,7 @@ capacitor, L201 and L202 in a short, a shorted encoder cable, and the current am
    - [x] The gate driver's 12 V runs on the top, at the owner's request (2026-12-27). The strip on the bottom cut the ground plane.
    - [x] Test points placed on the bottom. Accepted and connected at the owner's request (2026-12-27). TP304, TP705, TP803 and TP905 moved up to 2.3 mm after the acceptance, to meet the corner rule. The board has no open connection.
    - [x] 40 kHz and the heatsink HS401 with its two holes (D-059), at the owner's request (2026-12-27). No other part or track moved.
+   - [x] Findings of the layout review fixed (D-061, D-063) and pin names on the silkscreen (D-062), at the owner's request (2026-12-27).
    - [x] Ground pour on the top (D-058) and title block with a logo (D-057), at the owner's request (2026-12-27).
 1. [ ] Owner routes the critical nets (`docs/layout.md`).
 2. Add the board to the CI matrices.

@@ -2857,7 +2857,7 @@
 		(uuid "fc70a6dd-f149-5bde-8e12-8a843b65a138")
 	)
 	(no_connect
-		(at 93.98 104.14)
+		(at 68.58 104.14)
 		(uuid "e0955236-df5c-5b8e-9cee-999e296f6a42")
 	)
 	(wire
@@ -3072,7 +3072,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 104.14) (xy 66.04 104.14)
+			(xy 93.98 99.06) (xy 96.52 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3482,7 +3482,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 99.06) (xy 96.52 99.06)
+			(xy 93.98 104.14) (xy 96.52 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3720,8 +3720,8 @@
 		)
 		(uuid "28847b7c-91c3-5341-8e60-e4630145ad44")
 	)
-	(label "ENC_Z_C"
-		(at 96.52 99.06 0)
+	(label "ENC_B_C"
+		(at 96.52 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3820,17 +3820,17 @@
 		)
 		(uuid "927a6de1-30c5-5234-8d15-d813feb4a17c")
 	)
-	(label "ENC_B_C"
-		(at 66.04 104.14 180)
+	(label "ENC_A_C"
+		(at 96.52 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "986e0929-b965-5c53-9b55-775337ffefac")
 	)
-	(label "ENC_A_C"
+	(label "ENC_Z_C"
 		(at 66.04 99.06 180)
 		(effects
 			(font

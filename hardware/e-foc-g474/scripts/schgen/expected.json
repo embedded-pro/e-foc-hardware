@@ -1766,7 +1766,7 @@
 "/8 Encoder and Hall input/ENC_A_C": [
 [
 "D801",
-"1"
+"4"
 ],
 [
 "J801",
@@ -1808,7 +1808,7 @@
 "/8 Encoder and Hall input/ENC_B_C": [
 [
 "D801",
-"3"
+"6"
 ],
 [
 "J801",
@@ -1850,7 +1850,7 @@
 "/8 Encoder and Hall input/ENC_Z_C": [
 [
 "D801",
-"4"
+"1"
 ],
 [
 "J801",

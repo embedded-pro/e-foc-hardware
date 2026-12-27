@@ -203,10 +203,10 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 
 | load | cooling | hottest FET | TH561 | MCU | heatsink |
 |---|---|---|---|---|---|
-| 5 A held in one phase, 95 % duty | no heatsink | Q411, 196 °C | 78 °C | 61 °C | — |
+| 5 A held in one phase, 95 % duty | no heatsink | Q411, 196 °C | 79 °C | 61 °C | — |
 | 5 A held in one phase, 95 % duty | HS401 | Q411, 114 °C | 66 °C | 58 °C | 70 °C |
-| 5 A amplitude, turning | no heatsink | Q421, 148 °C | 84 °C | 64 °C | — |
-| 5 A amplitude, turning | HS401 | Q431, 99 °C | 71 °C | 60 °C | 75 °C |
+| 5 A amplitude, turning | no heatsink | Q421, 148 °C | 85 °C | 64 °C | — |
+| 5 A amplitude, turning | HS401 | Q431, 98 °C | 71 °C | 60 °C | 75 °C |
 
 | Check | Result | |
 |---|---|---|

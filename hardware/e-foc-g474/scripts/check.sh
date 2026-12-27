@@ -50,9 +50,10 @@ start footprints footprints
 start sizing python3 simulation/sizing.py --check
 start board python3 "$skills/pcb-placement/scripts/sync.py" "$name.kicad_pcb" --check
 start title-block python3 scripts/title_block.py check
+start pin-labels python3 scripts/pin_labels.py check
 start loop python3 simulation/loop.py --check
 start trace python3 "$skills/hardware-project/scripts/trace.py" --root . ${firmware:+--firmware "$firmware"}
-for id in library net-rules netlist erc pinmap footprints sizing board title-block loop trace; do
+for id in library net-rules netlist erc pinmap footprints sizing board title-block pin-labels loop trace; do
     wait "${pids[$id]}"
     report "$id" $?
 done

@@ -15,6 +15,7 @@ The board file is the source for positions. This page gives the reasons, the own
 - All terminals are on the left edge (D-050). The parts of each one stand next to it, clamps first.
 - The digital inputs stand in one row for each channel, between J1001 and U1001. Q1001 stands at J1001's output pins.
 - U1001 stands between the terminals and the MCU: the low-impedance AIx pairs cover the distance, and the gain resistors stay at its pins. Channel 1 is above it, channel 2 below. C1063 and C1073 stand at the MCU.
+- D801 and F801 stand at the encoder's terminal (D-063). The 5 V rail feeds F801 there.
 - The LEDs are on the short edge, at its terminal end, as on maxon's ESCON 50/5 (rel9042, Fig. 3-21).
 - R407 is at the bottom of the bridge, next to the supply input. Its ground end faces the input.
 - HS401 covers the bridge on the top (D-059). Its screws stand on a diagonal: one in a corner of PH_A's pour that carries little current, one below R407. Nothing taller than 2.5 mm may stand under it.
@@ -35,19 +36,25 @@ The board file is the source for positions. This page gives the reasons, the own
 | GHG_x with PHx, GLG_x with SRCx | Pairs to the right of the bridge: over the VBUS bar on the top layer, under the SHUNT_COM bar on the bottom. Keep each pair together to its gate parts. GHG_x and PHx change sides at the right vias: U301 has PHx above GH_x. |
 | GH_x with PHx, GL_x | GH_x and PHx on the top layer from the gate parts to U301. GL_x crosses them on the bottom layer. |
 | ISx_P, ISx_N, IST_P, IST_N | Pairs from the net ties under the shunts, on the bottom layer, to the gain resistors. No other current in them. |
-| BUCK12_SW, BUCK5_SW | Small top-layer areas, away from the amplifiers. |
+| BUCK12_SW, BUCK5_SW | Small top-layer areas, away from the amplifiers. BUCK5_SW runs under U202's body: pin 3 closes the direct way to L202. |
+| +5V | Top layer. One strip on the bottom at the right edge joins its two parts. |
 | HSE_IN, HSE_XTAL | Short, ground below, nothing across. |
 | CANH, CANL | A pair from J701 through D701 to U701, top layer. |
 | AI1_P, AI1_N, AI2_P, AI2_N | Pairs from J1002 through D1051 and D1052 to the gain resistors, top layer. |
-| Encoder cable: ENC_x_C, ENC_5V | The signals run on the top layer from J801 to D801 with no via, then to the pull-up and filter. They stay off the phase copper. ENC_5V goes from F801 through each part in turn. |
+| Encoder cable: ENC_x_C, ENC_5V | The signals run on the top layer from J801 to D801 with no via, then to the pull-up and filter. They stay off the phase copper. ENC_5V goes from F801 to J801 and to the pull-ups. |
 | CAN_TX, CAN_RX, ENC_A, ENC_B, ENC_Z | Top layer, in the free lane between the amplifiers and the top edge. |
 
 All other cuts in the bottom ground need a reason.
 
+## Silkscreen
+
+References, pin names (D-062) and the title block (D-057). After a move, run `scripts/pin_labels.py apply`, place the references again, then run `scripts/silk.py check`.
+The net ties have no reference on the silkscreen, so that check reports them as hidden.
+
 ## Design rules
 
 `scripts/net_rules.py` sets the net classes (D-053). Run it again after `pcb_rules.py apply --netclasses` or `netclasses.py apply`: they write the kit's larger values.
-`e-foc-g474.kicad_dru`: JLCPCB's limits, then this board's rules for the 90 V nets, the pads inside the FETs and U301, and for nets that float on a phase.
+`e-foc-g474.kicad_dru`: JLCPCB's limits, then this board's rules for the 90 V nets, the pads inside the FETs and U301, for nets that float on a phase, for the 36 V I/O lines and for thermal reliefs (D-061).
 
 ## Open items
 
@@ -56,5 +63,5 @@ All other cuts in the bottom ground need a reason.
 | FET land | Covers every lead of Infineon's outline drawing. Infineon's land drawing could not be downloaded. |
 | Motor current in the ground plane | R407's ground end is above the input's, both at the left. The current stays there: little of it reaches the amplifiers (copper resistance of the plane, 2026-12-26). Check it again on the finished board. |
 | Heatsink | No part number yet: 50 × 25 mm, flat, 20 K/W or less, two tapped or drilled M2 holes to match the board. |
-| References | Provisional. Some are under a chip or far from their part. Place them after routing. |
+| Capacitors near the edge | C721 and C214 stand closer than JLCPCB's 3 mm. C721 must stand at D721, and it lies parallel to the edge. |
 | Fiducials | None on the board: order edge rails with fiducials, or add three. |

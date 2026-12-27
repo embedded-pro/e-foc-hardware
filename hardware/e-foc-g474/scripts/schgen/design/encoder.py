@@ -26,7 +26,7 @@ def build(project, values):
     esd = active(sh, "D801", "SRV05-4-P-T7", "Power_Protection:SRV05-4", "Package_TO_SOT_SMD:SOT-23-6", 81.28, 101.6,
                  "Encoder ESD clamp (D-014)", value="SRV05-4")
     esd.fpos = (2.54, -16.51, "left")
-    sh.nets(esd, {"1": "ENC_A_C", "3": "ENC_B_C", "4": "ENC_Z_C", "6": None, "5": "ENC_5V", "2": "GND"})
+    sh.nets(esd, {"1": "ENC_Z_C", "3": None, "4": "ENC_A_C", "6": "ENC_B_C", "5": "ENC_5V", "2": "GND"})
 
     pulls = []
     for i, (ch, y, g1, g2) in enumerate((("A", 78.74, ("1", "2", 1), ("3", "4", 2)), ("B", 106.68, ("5", "6", 3), ("9", "8", 4)),

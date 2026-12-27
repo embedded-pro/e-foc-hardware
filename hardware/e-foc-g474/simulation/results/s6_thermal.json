@@ -9,7 +9,7 @@
       "load": "5 A held in one phase, 95 % duty",
       "cooling": "no heatsink",
       "hottest FET": "Q411, 196 \u00b0C",
-      "TH561": "78 \u00b0C",
+      "TH561": "79 \u00b0C",
       "MCU": "61 \u00b0C",
       "heatsink": "\u2014"
     },
@@ -25,14 +25,14 @@
       "load": "5 A amplitude, turning",
       "cooling": "no heatsink",
       "hottest FET": "Q421, 148 \u00b0C",
-      "TH561": "84 \u00b0C",
+      "TH561": "85 \u00b0C",
       "MCU": "64 \u00b0C",
       "heatsink": "\u2014"
     },
     {
       "load": "5 A amplitude, turning",
       "cooling": "HS401",
-      "hottest FET": "Q431, 99 \u00b0C",
+      "hottest FET": "Q431, 98 \u00b0C",
       "TH561": "71 \u00b0C",
       "MCU": "60 \u00b0C",
       "heatsink": "75 \u00b0C"

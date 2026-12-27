@@ -48,3 +48,18 @@
 (rule "ground pour on the top to the 36 V I/O lines: 0.40 mm (IPC-2221C A7, 31 V to 50 V, D-058)"
   (condition "(A.Name == 'GND_TOP' && B.NetName == '*DIO?_T') || (B.Name == 'GND_TOP' && A.NetName == '*DIO?_T')")
   (constraint clearance (min 0.4mm)))
+(rule "36 V I/O lines, copper under solder mask: 0.30 mm (IPC-2221C B4, 31 V to 50 V, D-061)"
+  (condition "A.NetName == '*DIO?_T' && A.NetName != B.NetName")
+  (constraint clearance (min 0.3mm)))
+(rule "36 V I/O lines to the other nets, at bare pads: 0.40 mm (IPC-2221C A7, 31 V to 50 V, D-061)"
+  (condition "A.NetName == '*DIO?_T' && B.NetName != '*DIO?_T' && (A.Type == 'Pad' || B.Type == 'Pad')")
+  (constraint clearance (min 0.4mm)))
+(rule "ground pour on the top to the 36 V I/O lines: 0.40 mm (IPC-2221C A7, 31 V to 50 V, D-058)"
+  (condition "(A.Name == 'GND_TOP' && B.NetName == '*DIO?_T') || (B.Name == 'GND_TOP' && A.NetName == '*DIO?_T')")
+  (constraint clearance (min 0.4mm)))
+(rule "one pad of a 0603 solid in a power pour: four spokes, against tombstoning (JLCPCB, D-061)"
+  (condition "A.Type == 'Pad' && (A.memberOfFootprint('R101') || A.memberOfFootprint('R102') || A.memberOfFootprint('R201') || A.memberOfFootprint('R202') || A.memberOfFootprint('R203') || A.memberOfFootprint('R204') || A.memberOfFootprint('R205') || A.memberOfFootprint('R211') || A.memberOfFootprint('R212') || A.memberOfFootprint('R307') || A.memberOfFootprint('R452') || A.memberOfFootprint('R453') || A.memberOfFootprint('C103') || A.memberOfFootprint('C205') || A.memberOfFootprint('C214') || A.memberOfFootprint('F801') || A.memberOfFootprint('F1001'))")
+  (constraint zone_connection thermal_reliefs))
+(rule "R101 and R201 carry microamperes: one spoke is enough"
+  (condition "A.Type == 'Pad' && (A.memberOfFootprint('R101') || A.memberOfFootprint('R201'))")
+  (constraint min_resolved_spokes 1))
