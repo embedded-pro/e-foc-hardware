@@ -73,7 +73,7 @@ capacitor, L201 and L202 in a short, a shorted encoder cable, and the current am
    - [x] The MCU's lines routed at the owner's request (2026-12-26): PWM, current, encoder, debug, UART, supplies. J601 is now the STDC14 with the UART (D-056); it moved 0.8 mm and is locked. TEMP_FET and R561's VDDA stay open: they cross the area kept for the CAN, flash and EEPROM parts.
    - [x] CAN parts placed at J701, flash U901 above the MCU, EEPROM U911 to its left, at the owner's request (2026-12-26). Accepted and routed at the owner's request (2026-12-26). Space is kept for H901 at the top edge, and for the I/O parts at J1001 and J1002.
    - [x] I/O parts placed at J1001 and J1002, at the owner's request (2026-12-26). Accepted and routed at the owner's request (2026-12-27). The test points stay off the board until the layout is routed.
-   - [ ] C204, C206, C207, C215, C216, R921, R923 and SW901 placed at the owner's request (2026-12-27). SW901 moved next to the LEDs, as the owner asked (2026-12-27). The owner has not accepted the placement yet. The holes are still open: H903's place is taken by L202, C215 and C216, and H904's by ground vias.
+   - [ ] C204, C206, C207, C215, C216, R921, R923 and SW901 placed at the owner's request (2026-12-27). SW901 moved next to the LEDs, as the owner asked (2026-12-27). The owner accepted the placement (2026-12-27). All are routed, except C215 and C216: they wait for the decision on H903. The holes are still open: H903's place is taken by L202, C215 and C216, and H904's by ground vias.
 1. [ ] Owner routes the critical nets (`docs/layout.md`).
 2. Add the board to the CI matrices.
 3. `pcb_rules.py apply --fab jlcpcb`, then `scripts/net_rules.py`; placement and routing of the rest, with renders at each step.
