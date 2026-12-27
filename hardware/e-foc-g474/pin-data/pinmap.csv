@@ -13,7 +13,7 @@ PWM_C_H,PA10,af,TIM1_CH3,pwmPhase3a,PWM_C_H,pull-down
 PWM_C_L,PB15,af,TIM1_CH3N,pwmPhase3b,PWM_C_L,pull-down
 ENC_A,PB6,af,TIM4_CH1,encoderA,ENC_A,
 ENC_B,PB7,af,TIM4_CH2,encoderB,ENC_B,
-ENC_Z,PD2,gpio,GPIO,encoderZ,ENC_Z,
+ENC_Z,PD2,gpio,GPIO,encoderZ,ENC_Z,EXTI2; no TIM4 channel: Hall sensors need GPIO interrupts
 UART_TX,PA2,af,LPUART1_TX,uartTx,UART_TX,
 UART_RX,PA3,af,LPUART1_RX,uartRx,UART_RX,
 CAN_RX,PA11,af,FDCAN1_RX,canRx,CAN_RX,
