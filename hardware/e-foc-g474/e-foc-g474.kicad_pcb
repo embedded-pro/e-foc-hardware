@@ -25763,10 +25763,22 @@
 				)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "24b6ad09-31d6-5bb6-8385-b0f367e07d42")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/def6bb91-8d5a-5d5c-8e81-de4aed13f431/0777bdf1-6ff2-56fd-927b-bb2a0ce4896e")
 		(sheetname "/1 Power entry and protection/")
 		(sheetfile "power_in.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 3.58 1.44)

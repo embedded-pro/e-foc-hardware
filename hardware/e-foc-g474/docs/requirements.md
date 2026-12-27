@@ -85,4 +85,4 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 | HW-MFG-001 | Two copper layers, 1.6 mm, 1 oz, made and assembled at JLCPCB. IPC Class 2. The assembler fits parts on the top side only. | R8, D-019 | R |
 | HW-MFG-002 | Resistors and capacitors shall be 0603, except where voltage, capacitance or power needs a larger part. | owner's request, D-019 | R |
 | HW-MFG-003 | Every supply, ground, reset, debug and protection signal shall have a test point. | kit's `hardware-project` skill | R |
-| HW-MFG-004 | The connectors and the node ID switch shall be hand-soldered, after assembly. The heatsink is fitted last. | D-045, D-059 | R |
+| HW-MFG-004 | The connectors, the node ID switch and every through-hole part shall be hand-soldered, after assembly. The heatsink is fitted last. | D-045, D-059, D-067 | R |
