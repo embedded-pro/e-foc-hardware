@@ -41,8 +41,8 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 | 50 V buck starts before the firmware's 18 V under-voltage limit | starts at 13.3 / 15.1 / 17.0 V, stops at 11.5 / 13.3 / 14.8 V | PASS |
 | 12 V buck load within 1 A, 5 V buck within 2 A | 173 mA and 339 mA | PASS |
 | F801 holds the encoder's current at 70 °C with 25 % margin (HW-SNS-003) | 200 mA against 115 mA | PASS |
-| Encoder supply at J801 at least 4.5 V at 100 mA | 4.63 V | PASS |
-| I/O terminal's 5 V at least 4.3 V at 50 mA (HW-IF-010) | 4.42 V | PASS |
+| Encoder supply at J801 at least 4.5 V at 100 mA | 4.61 V | PASS |
+| I/O terminal's 5 V at least 4.3 V at 50 mA (HW-IF-010) | 4.40 V | PASS |
 | U204's load within its 25 mA, and its input above 3.35 V (SBVS032F) | 17.0 mA; at least 3.59 V behind R221 | PASS |
 | VDDA at most 0.3 V above +3V3, for the MCU's 3.3 V-only pins (DS12288 Table 17) | 134 mV | PASS |
 | Current sense covers the 6.6 A trip | ±8.25 A | PASS |
@@ -225,3 +225,28 @@ The v1 rows use v2's driver currents and 12 V gate drive, so they are only indic
 - Without HS401, TH561 reads only 10 K to 13 K more: it does not find a missing heatsink (D-064).
 - Heatsink 20 K/W, pad 3 W/mK and 3 mm (HW-DRV-006). Maximum on-resistance and S2's slowest driver and FET.
 - One loss coefficient for the whole board and the pad's contact are assumptions: bring-up measures T_J.
+
+## S7: voltage lost in the copper at full load
+
+| path | net | A | mV | mΩ |
+|---|---|---|---|---|
+| supply terminal to F101 | VIN | 4.33 | 3.5 | 0.8 |
+| F101 to the input FETs | VIN_F | 4.33 | 1.1 | 0.3 |
+| input FETs to leg A | VBUS | 4.33 | 30.0 | 6.9 |
+| C101 to leg A | VBUS | 4.33 | 37.7 | 8.7 |
+| leg A's shunt to R407 | SHUNT_COM | 5.00 | 27.7 | 5.5 |
+| leg A to the motor | PH_A | 5.00 | 11.8 | 2.4 |
+| leg B to the motor | PH_B | 5.00 | 9.1 | 1.8 |
+| leg C to the motor | PH_C | 5.00 | 6.6 | 1.3 |
+| R407 to the supply terminal | GND | 4.33 | 4.1 | 1.0 |
+| 5 V converter to F801 | +5V | 0.12 | 60.7 | 528.0 |
+| F801 to the encoder terminal | ENC_5V | 0.12 | 10.6 | 92.5 |
+
+| Check | Result | |
+|---|---|---|
+| The copper of the longest power path takes less than 1 W (limit: ASSUMPTION) | 0.42 W, every part of the path at its highest current | PASS |
+| Motor current in the ground moves the current reading by at most 10 mA (limit: ASSUMPTION) | 0.30 mV between the amplifiers and the MCU's VSSA: 1.5 mA | PASS |
+| +5V and ENC_5V lose at most the 80 mV that S0 uses | 71 mV | PASS |
+
+- Copper at 85 °C, 35 µm. The solder joints, the terminals and the parts are not in it.
+- Steady current only. Ground noise at the switching edges and radiated emissions are not simulated: bring-up measures them.

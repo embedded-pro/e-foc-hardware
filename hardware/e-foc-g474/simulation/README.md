@@ -9,6 +9,7 @@
 | S4 | `braking.py` | ngspice: the 54 V trip and the motor's inductance |
 | S5 | `loop.py` | Partial inductances of each half-bridge loop, from the pads on the board |
 | S6 | `thermal.py` | Elmer FEM: heat flow in the board's own copper, with and without the heatsink; uses S2's losses |
+| S7 | `copper_drop.py` | Resistor grid: steady voltage lost in the copper of the power paths, and the ground shift at the amplifiers |
 
 ```bash
 sudo add-apt-repository -y ppa:elmer-csc-ubuntu/elmer-csc-ppa

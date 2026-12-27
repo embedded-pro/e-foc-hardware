@@ -1,4 +1,4 @@
-"""Shared by S1 to S6: schematic values, ngspice runs, results and plots.
+"""Shared by S1 to S7: schematic values, ngspice runs, results and plots.
 
 Every R and C value comes from the drawn schematic (get). What a schematic does not say is in ASSUMPTIONS, with its source.
 PROPOSED holds candidate changes ({ref: value}) that get() applies on top of the schematic; empty when none is open.

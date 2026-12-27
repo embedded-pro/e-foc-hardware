@@ -49,6 +49,7 @@ layout, because those jobs need a `.kicad_pcb`.
 | S3 | Rails and current sensing: start-up, stability, settling | rails within tolerance; sense settled at the sampling instant |
 | S4 | Braking and the over-voltage trip | bus below 80 V with the firmware's thresholds |
 | S6 | FET temperature on the board's own copper (added in Phase 3, D-059) | HW-DRV-003 |
+| S7 | Voltage lost in the copper, ground shift at the amplifiers (added in Phase 3) | see the script |
 
 S1 also checks the hot-plug surge of C101 against the fuse's melting I²t. S3 also checks U203 with a ceramic output
 capacitor, L201 and L202 in a short, a shorted encoder cable, and the current amplifiers with their output filters.

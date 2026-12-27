@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """S0: the numbers the e-foc-g474 architecture rests on. Hand calculations from datasheet values, no measurement.
 
-REPORT.md holds S0 and the results of S1 to S6 (results/, run_all.py). A result made with values that the schematic no
+REPORT.md holds S0 and the results of S1 to S7 (results/, run_all.py). A result made with values that the schematic no
 longer has fails here.
 
     python3 sizing.py            print the report
@@ -146,7 +146,7 @@ i3v3 = sum(I3V3.values())
 # F801 and F1001 (SMD0603P035TF, SP-PTC-004): R1max, hold current at 70 C (S6 puts F801's copper below that)
 PTC_R, PTC_HOLD_70 = 1.4, 0.20
 V5_LOW = 0.581 * (1 + 75e3 * 0.99 / (10e3 * 1.01))       # as S3
-V_COPPER = 0.06                                          # +5V and ENC_5V tracks: ASSUMPTION, above a copper solve of the layout
+V_COPPER = 0.08                                          # +5V and ENC_5V tracks: above S7's result
 i_enc = 100e-3 + 3 * V5_LOW / 1e3                        # HW-SNS-003 and the three pull-ups with their lines low
 v_enc = V5_LOW - V_COPPER - PTC_R * i_enc
 v_io = V5_LOW - V_COPPER - PTC_R * 50e-3 - 0.30          # D1002: 0.27 V at 50 mA (its data sheet, typical), rounded up
@@ -276,7 +276,7 @@ out("- After an over-voltage trip the motor's back-EMF can still charge the bus 
 out("  line-to-line peak is above the bus voltage.")
 
 design = kicad_values.Design(HERE.parent)
-for name in ("s1_power_entry", "s2_bridge", "s3_rails_sensing", "s4_braking", "s5_loop", "s6_thermal"):
+for name in ("s1_power_entry", "s2_bridge", "s3_rails_sensing", "s4_braking", "s5_loop", "s6_thermal", "s7_copper"):
     result = json.loads((HERE / "results" / f"{name}.json").read_text(encoding="utf-8"))
     stale = []
     for ref, value in result["values"].items():
