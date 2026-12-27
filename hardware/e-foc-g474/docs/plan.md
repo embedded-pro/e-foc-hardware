@@ -72,11 +72,12 @@ capacitor, L201 and L202 in a short, a shorted encoder cable, and the current am
    - [x] MCU, its support parts, U204 and J601 placed (D-055). The owner accepted the placement (2026-12-26). J601 is locked again.
    - [x] The MCU's lines routed at the owner's request (2026-12-26): PWM, current, encoder, debug, UART, supplies. J601 is now the STDC14 with the UART (D-056); it moved 0.8 mm and is locked. TEMP_FET and R561's VDDA stay open: they cross the area kept for the CAN, flash and EEPROM parts.
    - [x] CAN parts placed at J701, flash U901 above the MCU, EEPROM U911 to its left, at the owner's request (2026-12-26). Accepted and routed at the owner's request (2026-12-26). Space is kept for H901 at the top edge, and for the I/O parts at J1001 and J1002.
-   - [x] I/O parts placed at J1001 and J1002, at the owner's request (2026-12-26). Accepted and routed at the owner's request (2026-12-27). The test points stay off the board until the layout is routed.
+   - [x] I/O parts placed at J1001 and J1002, at the owner's request (2026-12-26). Accepted and routed at the owner's request (2026-12-27).
    - [x] C204, C206, C207, R921, R923 and SW901 placed at the owner's request (2026-12-27). SW901 moved next to the LEDs, as the owner asked (2026-12-27). Accepted and routed at the owner's request (2026-12-27).
    - [x] 5 V converter, U203, F801 and R206 moved up to free the place of H903. C215 and C216 now stand below L202. H903 placed. Accepted and routed at the owner's request (2026-12-27).
    - [x] H901, H902 and H904 placed at the owner's request (2026-12-27). 19 ground vias at H904 removed.
    - [x] The gate driver's 12 V runs on the top, at the owner's request (2026-12-27). The strip on the bottom cut the ground plane.
+   - [x] Test points placed on the bottom. Accepted and connected at the owner's request (2026-12-27). TP304, TP705, TP803 and TP905 moved up to 2.3 mm after the acceptance, to meet the corner rule. The board has no open connection.
 1. [ ] Owner routes the critical nets (`docs/layout.md`).
 2. Add the board to the CI matrices.
 3. `pcb_rules.py apply --fab jlcpcb`, then `scripts/net_rules.py`; placement and routing of the rest, with renders at each step.
