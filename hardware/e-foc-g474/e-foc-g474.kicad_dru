@@ -42,3 +42,9 @@
 (rule "U301, inside its own land: TI's pinout at 0.65 mm pitch"
   (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U301') && B.memberOfFootprint('U301')")
   (constraint clearance (min 0.25mm)))
+(rule "ground pour on the top: one spoke is enough, each ground pad has its own track and via (D-058)"
+  (condition "A.Name == 'GND_TOP' || B.Name == 'GND_TOP'")
+  (constraint min_resolved_spokes 1))
+(rule "ground pour on the top to the 36 V I/O lines: 0.40 mm (IPC-2221C A7, 31 V to 50 V, D-058)"
+  (condition "(A.Name == 'GND_TOP' && B.NetName == '*DIO?_T') || (B.Name == 'GND_TOP' && A.NetName == '*DIO?_T')")
+  (constraint clearance (min 0.4mm)))

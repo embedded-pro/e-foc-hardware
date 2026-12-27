@@ -78,6 +78,7 @@ capacitor, L201 and L202 in a short, a shorted encoder cable, and the current am
    - [x] H901, H902 and H904 placed at the owner's request (2026-12-27). 19 ground vias at H904 removed.
    - [x] The gate driver's 12 V runs on the top, at the owner's request (2026-12-27). The strip on the bottom cut the ground plane.
    - [x] Test points placed on the bottom. Accepted and connected at the owner's request (2026-12-27). TP304, TP705, TP803 and TP905 moved up to 2.3 mm after the acceptance, to meet the corner rule. The board has no open connection.
+   - [x] Ground pour on the top (D-058) and title block with a logo (D-057), at the owner's request (2026-12-27).
 1. [ ] Owner routes the critical nets (`docs/layout.md`).
 2. Add the board to the CI matrices.
 3. `pcb_rules.py apply --fab jlcpcb`, then `scripts/net_rules.py`; placement and routing of the rest, with renders at each step.
