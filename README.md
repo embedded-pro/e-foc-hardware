@@ -20,6 +20,14 @@ current sensing, protection and peripheral connectivity around it.
 > **Next version:** [`hardware/e-foc-g474/`](hardware/e-foc-g474/docs/plan.md) puts an STM32G474 on the board. Its layout is
 > not finished. The rest of this page describes v1.
 
+<p align="center"><img src="hardware/e-foc-g474/docs/board.gif" alt="The e-foc-g474 board, turning" width="360"></p>
+
+The heatsink over the power stage is not in the picture. It brings the hottest FET below its 125 °C limit at 50 V, 5 A and 40 kHz:
+
+<p align="center"><img src="hardware/e-foc-g474/docs/thermal.png" alt="Simulated temperature of the board, without and with the heatsink" width="760"></p>
+
+`hardware/e-foc-g474/scripts/render.py` makes the first picture and `hardware/e-foc-g474/simulation/thermal.py` the second.
+
 ---
 
 ## Highlights
