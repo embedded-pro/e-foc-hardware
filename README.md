@@ -227,7 +227,7 @@ and driven by [Conventional Commits](https://www.conventionalcommits.org/)
 1. Commits to `main` keep an open **release PR** with the next version bump and
    `CHANGELOG.md` entries.
 2. Merging that PR cuts a **GitHub Release** and tag.
-3. The release gets one zip for each board: `<board>-<tag>.zip`, with the PDFs, Gerbers, BOM and placement file.
+3. The release gets one zip for each board: `<board>-<tag>.zip`, with the PDFs, Gerbers, BOM, placement file and the list of hand-soldered parts.
 
 Version state is tracked in [`.release-please-manifest.json`](.release-please-manifest.json);
 behaviour is configured in [`release-please-config.json`](release-please-config.json).

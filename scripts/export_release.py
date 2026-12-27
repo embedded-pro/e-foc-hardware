@@ -13,6 +13,8 @@ Per board, produces  ./release/<board>-<version>.zip  with:
   - gerbers/                 Gerber files + Excellon drill (PTH/NPTH separate)
   - bom.csv                  JLCPCB BOM   (Comment, Designator, Footprint, LCSC Part #)
   - cpl.csv                  JLCPCB CPL   (Designator, Val, Package, Mid X/Y, Rotation, Layer)
+  - hand_solder.csv          parts with the field Assembly = hand: not in the two files above.
+                             Left out when the board has none.
 
 Every board lives under hardware/<board>/<board>.* (default board: e-foc).
 
@@ -33,6 +35,7 @@ import re
 import shutil
 import subprocess
 import sys
+import xml.etree.ElementTree as ET
 import zipfile
 from pathlib import Path
 
@@ -204,6 +207,34 @@ def export_bom(cli: str) -> None:
     _sanitize_lcsc_column()
 
 
+def export_hand_solder(cli: str) -> None:
+    """The parts the assembler does not fit. KiCad 10's BOM export leaves them out, so they come from the netlist."""
+    raw = STAGE_DIR / "_netlist.xml"
+    if not run(cli, ["sch", "export", "netlist", "--format", "kicadxml",
+                     "-o", str(raw), str(SCH_FILE)],
+               "Netlist (for the hand-soldered parts)"):
+        return
+    lines: dict[tuple[str, ...], list[str]] = {}
+    for comp in ET.parse(raw).getroot().iter("comp"):
+        fields = {f.get("name"): (f.text or "").strip() for f in comp.iter("field")}
+        if fields.get("Assembly", "").lower() != "hand":
+            continue
+        lcsc = next((fields[f] for f in LCSC_FIELDS if fields.get(f)), "")
+        key = (comp.findtext("value", ""), fields.get("MPN", ""), lcsc,
+               comp.findtext("footprint", "").split(":")[-1])
+        lines.setdefault(key, []).append(comp.get("ref"))
+    raw.unlink()
+    if not lines:
+        print("    no hand-soldered parts")
+        return
+    with (STAGE_DIR / "hand_solder.csv").open("w", newline="", encoding="utf-8") as fh:
+        writer = csv.writer(fh)
+        writer.writerow(["Designator", "Value", "MPN", "LCSC Part #", "Footprint", "Quantity"])
+        for key, refs in sorted(lines.items(), key=lambda item: sorted(item[1])):
+            writer.writerow([",".join(sorted(refs)), *key, len(refs)])
+    print(f"\n>>> Hand-soldered parts\n    [OK] -> hand_solder.csv  ({sum(map(len, lines.values()))} parts)")
+
+
 def _sanitize_lcsc_column() -> None:
     bom = STAGE_DIR / "bom.csv"
     if not bom.exists():
@@ -318,6 +349,7 @@ def main() -> None:
     export_gerbers(cli)
     export_bom(cli)
     export_cpl(cli)
+    export_hand_solder(cli)
     zip_path = zip_bundle(version)
 
     print(f"\nDone. Release bundle: {zip_path}")

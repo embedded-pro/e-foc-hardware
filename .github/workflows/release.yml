@@ -76,7 +76,7 @@ jobs:
 
       - name: Build release bundle
         # One zip per project: schematic PDF + board PDFs (silk/copper top+bottom)
-        # + gerbers + BOM + CPL  ->  release/<board>-<tag>.zip
+        # + gerbers + BOM + CPL + hand-solder list  ->  release/<board>-<tag>.zip
         run: |
           set -euo pipefail
           python3 scripts/export_release.py \
