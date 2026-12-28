@@ -18,7 +18,7 @@ The board file is the source for positions. This page gives the reasons, the own
 - D801 stands at the encoder's terminal (D-063). F801 stands at C801, where the 5 V rail arrives, under HS401 (D-065).
 - The LEDs are on the short edge, at its terminal end, as on maxon's ESCON 50/5 (rel9042, Fig. 3-21).
 - R407 is at the bottom of the bridge, next to the supply input. Its ground end faces the input.
-- HS401 covers the bridge on the top (D-059). Its screws stand on a diagonal: one in a corner of PH_A's pour that carries little current, one below R407. Nothing taller than 2.5 mm may stand under it.
+- HS401 covers the bridge on the top (D-059). Its screws stand on a diagonal: one in a corner of PH_A's pour that carries little current, one below R407. Nothing taller than 2.5 mm may stand under it. It is a black aluminium bar (D-068): `heatsink-bar.svg` has the holes and the mounting. On the board side its metal parts are 3.8 mm across at most: PH_A starts 0.5 mm outside the ring at the upper screw.
 - Support parts sit at the pin they serve. No other part is in the bridge or under the bars. Test points are on the bottom (D-037).
 
 ## Owner's work
@@ -64,7 +64,6 @@ The net ties have no reference on the silkscreen, so that check reports them as 
 |---|---|
 | FET land | Covers every lead of Infineon's outline drawing. Infineon's land drawing could not be downloaded. |
 | Motor current in the ground plane | R407's ground end is above the input's, both at the left. The current stays there: little of it reaches the amplifiers (copper resistance of the plane, 2026-12-26). Check it again on the finished board. |
-| Heatsink | No part number yet: 50 × 25 mm, flat, 20 K/W or less, two tapped or drilled M2 holes to match the board. On the board side, its spacers, washers and screw heads are 3.8 mm across at most: PH_A starts 0.5 mm outside the ring at the upper screw. A standard M2 washer is too wide. |
 | Capacitors near the edge | C721 and C214 stand closer than JLCPCB's 3 mm. C721 must stand at D721, and it lies parallel to the edge. |
 | DIO3_T at R1041 | It passes between the pads with less than 0.40 mm to one of them. The track is under solder mask, above the 0.30 mm for it. |
 | SW701 | Check with an ohmmeter that the end marked TERM OFF opens the termination. Its drawing does not show the knob's position. |

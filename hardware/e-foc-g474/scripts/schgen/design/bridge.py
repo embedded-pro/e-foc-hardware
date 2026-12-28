@@ -98,9 +98,9 @@ def build(project, values):
     sh.nets(j, {"1": "PH_A", "2": "PH_B", "3": "PH_C"})
     sh.note(129.54, 200.66, ["The phases go straight to the terminal: no", "chokes and no links (D-051). A motor with a", "low inductance needs external chokes."])
 
-    sh.box(203.2, 152.4, 257.81, 213.36, "Heatsink (D-059)")
-    sink = sh.part("Mechanical:Heatsink_Pad_2Pin", "HS401", "50 x 25 mm, 20 K/W", (222.25, 175.26), 0, fp="e-foc-g474:Heatsink_50x25mm_M2",
-                   in_bom=False, Assembly="hand", Purpose="Heatsink over the six FETs, on GND through its two M2 screws (D-059)")
+    sh.box(203.2, 152.4, 257.81, 213.36, "Heatsink (D-059, D-068)")
+    sink = sh.part("Mechanical:Heatsink_Pad_2Pin", "HS401", "50x25x20 mm Al, black", (222.25, 175.26), 0, fp="e-foc-g474:Heatsink_50x25mm_M2",
+                   in_bom=False, Assembly="hand", Purpose="Heatsink over the six FETs, on GND through its two M2 screws (D-059, D-068): docs/heatsink-bar.svg")
     sink.fpos = (6.35, -2.54, "left")
     sh.net(sink["1"], "GND")
     sh.net(sink["2"], "GND")

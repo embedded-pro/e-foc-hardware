@@ -30,7 +30,7 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 | HW-DRV-003 | FET junctions shall stay at or below 125 °C at 50 V, 5 A, 40 kHz and the maximum ambient, with the heatsink of HW-DRV-006. | guide §8, D-059 | S2, S6, B |
 | HW-DRV-004 | With the MCU in reset, unpowered or not programmed, all six FETs shall be off: pull-downs on the six PWM inputs and on the six gates. | REQ-PLT-001, REQ-PLT-002, guide §7.5 | R, B |
 | HW-DRV-005 | Drain-source ringing shall stay below 80 % of the FET rating at 50 V and 5 A. Each phase shall have an RC snubber. | guide §2.1, §7.1; D-031 | S2, B |
-| HW-DRV-006 | A heatsink of 20 K/W or less shall cover the six FETs, over an insulating pad of 3 W/mK or more. Its two screws shall connect it to GND. | D-059 | R, S6, B |
+| HW-DRV-006 | A heatsink of 20 K/W or less shall cover the six FETs, over an insulating pad of 3 W/mK or more. Its two screws shall connect it to GND. | D-059, D-068 | R, S6, B |
 
 ## Sensing and protection
 

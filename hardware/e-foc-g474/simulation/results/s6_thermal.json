@@ -68,6 +68,22 @@
       "TH561": "71 \u00b0C",
       "MCU": "60 \u00b0C",
       "heatsink": "75 \u00b0C"
+    },
+    {
+      "load": "5 A held in phase B, 95 % duty",
+      "cooling": "HS401 at 33 K/W (the bar, not black)",
+      "hottest FET": "Q421, 121 \u00b0C",
+      "TH561": "71 \u00b0C",
+      "MCU": "59 \u00b0C",
+      "heatsink": "78 \u00b0C"
+    },
+    {
+      "load": "5 A held in phase B, 95 % duty",
+      "cooling": "HS401 at 40 K/W",
+      "hottest FET": "Q421, 124 \u00b0C",
+      "TH561": "73 \u00b0C",
+      "MCU": "59 \u00b0C",
+      "heatsink": "81 \u00b0C"
     }
   ],
   "checks": [
@@ -80,6 +96,16 @@
       "check": "FET T_J with HS401 at or below 125 \u00b0C (HW-DRV-003)",
       "pass": true,
       "detail": "115 \u00b0C; 196 \u00b0C without it: the board needs HS401 for 5 A at 40 kHz"
+    },
+    {
+      "check": "The black bar of D-068 is at or below 20 K/W (HW-DRV-006)",
+      "pass": true,
+      "detail": "19.8 K/W by hand calculation, good to about 25 %"
+    },
+    {
+      "check": "FET T_J at or below 125 \u00b0C with a sink twice as poor",
+      "pass": true,
+      "detail": "124 \u00b0C at 40 K/W; 121 \u00b0C with the same bar not black, 33 K/W"
     }
   ]
 }
