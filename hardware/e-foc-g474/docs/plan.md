@@ -97,10 +97,10 @@ Gate: `pcb_rules.py check`, DRC, `place.py gate`; the reviewer's verdict; owner 
 
 `export_jlcpcb.py`, `jlc_cost.py`, JLCPCB's DFM report, `docs/bringup.md`, order.
 
-Bring-up also measures +3V3 with 24 V on the four digital inputs and no supply: their clamps feed that rail (D-049).
-It measures VDDA and +3V3 at power-up (D-066), the voltage at J801 with the encoder (D-065), and which end of SW701 opens the termination.
-C101 is soldered by hand (D-067): never power a board without it.
-It measures the bar HS401 and a FET at 5 A (D-068): S6 depends on assumed values.
+`docs/bringup.md` holds the steps, in order. Its limits marked ASSUMPTION wait for the first measurements.
+
+Open, for the owner: with a reversed supply that stays on, R102 pulls the bus to about −0.4 V until D101 conducts. S1 stops after 2 ms and
+does not show it. U201 allows −0.3 V (SNVSC73B §7.1). The current is below 0.5 mA. Accept it before step B6, or change the blocker.
 
 ## Sign-offs
 
