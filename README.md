@@ -44,6 +44,7 @@ it does at 50 V, 5 A and 40 kHz:
 | [`docs/requirements.md`](hardware/e-foc-g474/docs/requirements.md) | What the board must do |
 | [`docs/decisions.md`](hardware/e-foc-g474/docs/decisions.md) | Why it is built this way |
 | [`docs/layout.md`](hardware/e-foc-g474/docs/layout.md) | The layout: reasons and rules |
+| [`docs/heatsink-bar.svg`](hardware/e-foc-g474/docs/heatsink-bar.svg) | The heatsink: an aluminium bar to drill, true size on A4 |
 | [`docs/firmware-interface.md`](hardware/e-foc-g474/docs/firmware-interface.md) | What the firmware must change |
 | [`simulation/REPORT.md`](hardware/e-foc-g474/simulation/REPORT.md) | Results: ngspice, Elmer FEM and calculations. [How to run them](hardware/e-foc-g474/simulation/README.md) |
 

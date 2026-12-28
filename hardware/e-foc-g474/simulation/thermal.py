@@ -14,6 +14,7 @@ Not covered: the heatsink shades the board under it, and no other source of heat
 import json
 import math
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -277,7 +278,16 @@ def losses(case):
     return watts
 
 
-def simulate(case, cooling, board, origin, cover, holes):
+def bar_rth(size, emissivity, rise=33.0):
+    """K/W of a plain bar, mm, in still air: textbook laminar air films on the top and three sides, and radiation. The side at the
+    terminals is left out. ASSUMPTION, good to about 25 %: bring-up measures it."""
+    length, width, height = (v * 1e-3 for v in size)
+    radiation = 4 * emissivity * 5.67e-8 * (273 + TA + rise / 2) ** 3
+    top, side = 1.32 * (rise / width) ** 0.25 + radiation, 1.42 * (rise / height) ** 0.25 + radiation
+    return 1 / (length * width * top + (length + 2 * width) * height * side)
+
+
+def simulate(case, cooling, board, origin, cover, holes, sink_rth=SINK_RTH):
     """({FET: T_J}, TH561, MCU, heatsink) and the top copper's temperature, for one load with or without the heatsink."""
     parts = board.by_ref()
     here = lambda q: (q[0] - origin[0], q[1] - origin[1], q[2] - origin[0], q[3] - origin[1])
@@ -310,23 +320,24 @@ def simulate(case, cooling, board, origin, cover, holes):
             model.k[(TOP + 1,) + body] = K_MOLD, PACKAGE_T / (RTH_TOP * 3.3e-3 ** 2)
             model.k[(TOP + 2,) + body] = PAD_FET_T / (PAD_FET_T / PAD_K + PAD_CONTACT)
         model.k[(TOP + 3,) + model.window(around((-12.5, -25, 12.5, 25)))] = K_AL
-    rise = model.run(f"{case}_{'heatsink' if cooling == 'HS401' else 'bare'}", 1 / (SINK_RTH * 25e-3 * 50e-3))
+    rise = model.run(f"{case}_{'bare' if cooling != 'HS401' else 'heatsink' if sink_rth == SINK_RTH else f'heatsink_{sink_rth:.0f}'}", 1 / (sink_rth * 25e-3 * 50e-3))
     junction = {r: TA + model.at(rise, *middle(q)) + RTH_JC * watts[r] for r, q in drain.items()}
     sink = TA + float(np.nanmean(rise[TOP + 4])) if cooling == "HS401" else None
     return (junction, TA + model.at(rise, *middle(hull("TH561"))), TA + model.at(rise, *middle(hull("U601"))), sink), (model.x, model.y, rise[TOP + 1] + TA)
 
 
-def solutions(board, origin, shape):
-    """The data sheet's board and every load, with and without the heatsink. One ElmerSolver process each."""
+def solutions(board, origin, shape, poor):
+    """The data sheet's board, every load with and without the heatsink, and the poorer sinks. One ElmerSolver process each."""
     cover, holes = raster(origin, shape)
     holes = [(x - origin[0], y - origin[1], d) for x, y, d in holes]
     names = [(case, cooling) for case in CASES for cooling in ("no heatsink", "HS401")]
     with ThreadPoolExecutor(4) as pool:
         reference = pool.submit(data_sheet_board)
         jobs = {name: pool.submit(simulate, *name, board, origin, cover, holes) for name in names}
+        worse = {rth: pool.submit(simulate, "held_2", "HS401", board, origin, cover, holes, rth) for rth in poor}
         done = {name: job.result() for name, job in jobs.items()}
     found, maps = ({case: {c: done[case, c][k] for c in ("no heatsink", "HS401")} for case in CASES} for k in (0, 1))
-    return reference.result(), found, maps
+    return reference.result(), found, maps, {rth: job.result()[0] for rth, job in worse.items()}
 
 
 def picture(board, origin, shape, maps, found):
@@ -380,7 +391,11 @@ CASES = {"held_1": "5 A held in phase A, 95 % duty", "held_2": "5 A held in phas
 
 def main():
     place = parse()
-    reference, cases, maps = solutions(*place)
+    value = next(p[2] for f in R.children(R.parse_sexpr(BOARD.read_text(encoding="utf-8")), "footprint")
+                 if any(p[1:3] == ["Reference", "HS401"] for p in R.children(f, "property")) for p in R.children(f, "property") if p[1] == "Value")
+    size = tuple(float(v) for v in re.findall(r"[\d.]+", value)[:3])
+    black, bare = (bar_rth(size, e) for e in (0.85, 0.08))               # emissivity: matt black or anodised; bare aluminium
+    reference, cases, maps, worse = solutions(*place, (bare, 2 * SINK_RTH))
     picture(*place, maps["held_1"], cases["held_1"])
     rows, worst = [], {}
     for case, found in cases.items():
@@ -389,6 +404,11 @@ def main():
             worst[case, cooling] = junction[hot]
             rows.append({"load": CASES[case], "cooling": cooling, "hottest FET": f"{hot}, {junction[hot]:.0f} °C", "TH561": f"{ntc:.0f} °C",
                          "MCU": f"{mcu:.0f} °C", "heatsink": f"{sink:.0f} °C" if sink else "—"})
+    for rth, (junction, ntc, mcu, sink) in worse.items():
+        hot = max(junction, key=junction.get)
+        rows.append({"load": CASES["held_2"], "cooling": f"HS401 at {rth:.0f} K/W" + (" (the bar, not black)" if rth == bare else ""),
+                     "hottest FET": f"{hot}, {junction[hot]:.0f} °C", "TH561": f"{ntc:.0f} °C", "MCU": f"{mcu:.0f} °C", "heatsink": f"{sink:.0f} °C"})
+    hottest = {rth: max(found[0].values()) for rth, found in worse.items()}
     with_sink, without = (max(v for (_, c), v in worst.items() if c == k) for k in ("HS401", "no heatsink"))
     gap = max(found["HS401"][0][max(found["HS401"][0], key=found["HS401"][0].get)] - found["HS401"][1] for found in cases.values())
     highest = max(found["HS401"][1] for found in cases.values())
@@ -396,6 +416,8 @@ def main():
     return common.report("s6_thermal", "S6: FET temperature on this board, 50 V, 40 kHz, 40 °C", rows, [
         ("The model gives the data sheet's R_thJA of 60 K/W on its board within 5 %", abs(reference - 60) <= 3, f"{reference:.1f} K/W"),
         ("FET T_J with HS401 at or below 125 °C (HW-DRV-003)", with_sink <= 125, f"{with_sink:.0f} °C; {without:.0f} °C without it: the board needs HS401 for 5 A at 40 kHz"),
+        (f"The black bar of D-068 is at or below {SINK_RTH:.0f} K/W (HW-DRV-006)", black <= SINK_RTH, f"{black:.1f} K/W by hand calculation, good to about 25 %"),
+        ("FET T_J at or below 125 °C with a sink twice as poor", hottest[2 * SINK_RTH] <= 125, f"{hottest[2 * SINK_RTH]:.0f} °C at {2 * SINK_RTH:.0f} K/W; {hottest[bare]:.0f} °C with the same bar not black, {bare:.0f} K/W"),
     ], [f"The hottest FET is up to {gap:.0f} K above TH561, whichever leg is hot. With HS401, TH561 reads at most {highest:.0f} °C at 40 °C ambient. "
         f"The firmware reduces the current above that and below {125 - gap:.0f} °C (125 °C less the difference).",
         f"Without HS401, TH561 reads only {min(shift):.0f} K to {max(shift):.0f} K more: it does not find a missing heatsink (D-064).",

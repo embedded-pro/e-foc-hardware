@@ -59379,7 +59379,7 @@
 				)
 			)
 		)
-		(property "Value" "50 x 25 mm, 20 K/W"
+		(property "Value" "50x25x20 mm Al, black"
 			(at 0 26 0)
 			(layer "F.Fab")
 			(uuid "5476e76a-2dac-50b6-b71c-fd8aac2f85db")
@@ -59450,7 +59450,7 @@
 				)
 			)
 		)
-		(property "Purpose" "Heatsink over the six FETs, on GND through its two M2 screws (D-059)"
+		(property "Purpose" "Heatsink over the six FETs, on GND through its two M2 screws (D-059, D-068): docs/heatsink-bar.svg"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)

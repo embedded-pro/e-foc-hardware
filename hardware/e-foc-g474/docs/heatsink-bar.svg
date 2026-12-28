@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" font-family="Arial, Helvetica, sans-serif">
+<rect width="297" height="210" fill="white"/>
+<text x="15.00" y="16.00" font-size="5.5" text-anchor="start" fill="#111" font-weight="bold">e-foc-g474: heatsink bar HS401</text>
+<text x="15.00" y="22.00" font-size="3.2" text-anchor="start" fill="#111">Aluminium bar 50 x 25 x 20 mm, black (anodised or thin matt paint), except the underside. Dimensions in mm, ±0.3; hole positions ±0.1.</text>
+<text x="67.00" y="34.00" font-size="4" text-anchor="middle" fill="#111" font-weight="bold">UNDERSIDE: drill this face (2:1)</text>
+<rect x="42.00" y="48.00" width="50.00" height="100.00" fill="#e4e6e8" stroke="#111" stroke-width="0.35"/>
+<rect x="67.20" y="59.20" width="16.00" height="66.80" fill="#f4d9c6" stroke="#666" stroke-width="0.2" stroke-dasharray="1.5 1"/>
+<text x="75.20" y="92.00" font-size="3.2" text-anchor="middle" fill="#111" transform="rotate(-90 75.20 92.00)">thermal pad</text>
+<circle cx="88.20" cy="64.40" r="2.00" fill="white" stroke="#111" stroke-width="0.3"/>
+<line x1="83.80" y1="64.40" x2="92.60" y2="64.40" stroke="#666" stroke-width="0.12"/>
+<line x1="88.20" y1="60.00" x2="88.20" y2="68.80" stroke="#666" stroke-width="0.12"/>
+<line x1="42.00" y1="48.00" x2="33.80" y2="48.00" stroke="#666" stroke-width="0.18"/>
+<line x1="34.30" y1="48.70" x2="35.70" y2="47.30" stroke="#111" stroke-width="0.3"/>
+<line x1="42.00" y1="64.40" x2="33.80" y2="64.40" stroke="#666" stroke-width="0.18"/>
+<line x1="34.30" y1="65.10" x2="35.70" y2="63.70" stroke="#111" stroke-width="0.3"/>
+<line x1="35.00" y1="48.00" x2="35.00" y2="64.40" stroke="#666" stroke-width="0.18"/>
+<text x="34.00" y="56.20" font-size="3.2" text-anchor="middle" fill="#111" transform="rotate(-90 34.00 56.20)">8.2</text>
+<line x1="88.20" y1="48.00" x2="88.20" y2="41.80" stroke="#666" stroke-width="0.18"/>
+<line x1="87.50" y1="43.70" x2="88.90" y2="42.30" stroke="#111" stroke-width="0.3"/>
+<line x1="92.00" y1="48.00" x2="92.00" y2="41.80" stroke="#666" stroke-width="0.18"/>
+<line x1="91.30" y1="43.70" x2="92.70" y2="42.30" stroke="#111" stroke-width="0.3"/>
+<line x1="88.20" y1="43.00" x2="92.00" y2="43.00" stroke="#666" stroke-width="0.18"/>
+<text x="93.80" y="44.10" font-size="3.2" text-anchor="start" fill="#111">1.9</text>
+<circle cx="47.70" cy="141.00" r="2.00" fill="white" stroke="#111" stroke-width="0.3"/>
+<line x1="43.30" y1="141.00" x2="52.10" y2="141.00" stroke="#666" stroke-width="0.12"/>
+<line x1="47.70" y1="136.60" x2="47.70" y2="145.40" stroke="#666" stroke-width="0.12"/>
+<line x1="42.00" y1="48.00" x2="24.80" y2="48.00" stroke="#666" stroke-width="0.18"/>
+<line x1="25.30" y1="48.70" x2="26.70" y2="47.30" stroke="#111" stroke-width="0.3"/>
+<line x1="42.00" y1="141.00" x2="24.80" y2="141.00" stroke="#666" stroke-width="0.18"/>
+<line x1="25.30" y1="141.70" x2="26.70" y2="140.30" stroke="#111" stroke-width="0.3"/>
+<line x1="26.00" y1="48.00" x2="26.00" y2="141.00" stroke="#666" stroke-width="0.18"/>
+<text x="25.00" y="94.50" font-size="3.2" text-anchor="middle" fill="#111" transform="rotate(-90 25.00 94.50)">46.5</text>
+<line x1="47.70" y1="148.00" x2="47.70" y2="155.20" stroke="#666" stroke-width="0.18"/>
+<line x1="47.00" y1="154.70" x2="48.40" y2="153.30" stroke="#111" stroke-width="0.3"/>
+<line x1="92.00" y1="148.00" x2="92.00" y2="155.20" stroke="#666" stroke-width="0.18"/>
+<line x1="91.30" y1="154.70" x2="92.70" y2="153.30" stroke="#111" stroke-width="0.3"/>
+<line x1="47.70" y1="154.00" x2="92.00" y2="154.00" stroke="#666" stroke-width="0.18"/>
+<text x="69.85" y="153.00" font-size="3.2" text-anchor="middle" fill="#111">22.15</text>
+<line x1="42.00" y1="48.00" x2="15.80" y2="48.00" stroke="#666" stroke-width="0.18"/>
+<line x1="16.30" y1="48.70" x2="17.70" y2="47.30" stroke="#111" stroke-width="0.3"/>
+<line x1="42.00" y1="148.00" x2="15.80" y2="148.00" stroke="#666" stroke-width="0.18"/>
+<line x1="16.30" y1="148.70" x2="17.70" y2="147.30" stroke="#111" stroke-width="0.3"/>
+<line x1="17.00" y1="48.00" x2="17.00" y2="148.00" stroke="#666" stroke-width="0.18"/>
+<text x="16.00" y="98.00" font-size="3.2" text-anchor="middle" fill="#111" transform="rotate(-90 16.00 98.00)">50</text>
+<line x1="42.00" y1="148.00" x2="42.00" y2="164.20" stroke="#666" stroke-width="0.18"/>
+<line x1="41.30" y1="163.70" x2="42.70" y2="162.30" stroke="#111" stroke-width="0.3"/>
+<line x1="92.00" y1="148.00" x2="92.00" y2="164.20" stroke="#666" stroke-width="0.18"/>
+<line x1="91.30" y1="163.70" x2="92.70" y2="162.30" stroke="#111" stroke-width="0.3"/>
+<line x1="42.00" y1="163.00" x2="92.00" y2="163.00" stroke="#666" stroke-width="0.18"/>
+<text x="67.00" y="162.00" font-size="3.2" text-anchor="middle" fill="#111">25</text>
+<text x="96.00" y="98.00" font-size="3.6" text-anchor="middle" fill="#111" font-weight="bold" transform="rotate(90 96.00 98.00)">this side faces the TERMINALS</text>
+<text x="59.00" y="45.50" font-size="3" text-anchor="middle" fill="#111">LED end of the board</text>
+<text x="67.00" y="170.00" font-size="3.2" text-anchor="middle" fill="#111">2 holes M2: drill 1.6, 10 deep; thread at least 8 deep. Do not drill through.</text>
+<text x="140.50" y="34.00" font-size="4" text-anchor="middle" fill="#111" font-weight="bold">TEMPLATE, UNDERSIDE (1:1)</text>
+<text x="140.50" y="39.00" font-size="3" text-anchor="middle" fill="#111">cut out, stick on, centre-punch</text>
+<rect x="128.00" y="48.00" width="25.00" height="50.00" fill="none" stroke="#111" stroke-width="0.2"/>
+<circle cx="151.10" cy="56.20" r="1.00" fill="white" stroke="#111" stroke-width="0.3"/>
+<line x1="148.90" y1="56.20" x2="153.30" y2="56.20" stroke="#666" stroke-width="0.12"/>
+<line x1="151.10" y1="54.00" x2="151.10" y2="58.40" stroke="#666" stroke-width="0.12"/>
+<circle cx="130.85" cy="94.50" r="1.00" fill="white" stroke="#111" stroke-width="0.3"/>
+<line x1="128.65" y1="94.50" x2="133.05" y2="94.50" stroke="#666" stroke-width="0.12"/>
+<line x1="130.85" y1="92.30" x2="130.85" y2="96.70" stroke="#666" stroke-width="0.12"/>
+<text x="156.50" y="73.00" font-size="3" text-anchor="middle" fill="#111" font-weight="bold" transform="rotate(90 156.50 73.00)">TERMINALS</text>
+<line x1="115.50" y1="110.00" x2="165.50" y2="110.00" stroke="#111" stroke-width="0.3"/>
+<line x1="115.50" y1="108.50" x2="115.50" y2="111.50" stroke="#111" stroke-width="0.3"/>
+<line x1="165.50" y1="108.50" x2="165.50" y2="111.50" stroke="#111" stroke-width="0.3"/>
+<text x="140.50" y="115.00" font-size="3" text-anchor="middle" fill="#111">This line must measure 50 mm. If not, print at 100 %.</text>
+<text x="231.00" y="34.00" font-size="4" text-anchor="middle" fill="#111" font-weight="bold">HOW IT STANDS ON THE BOARD (heights 2:1)</text>
+<rect x="193.00" y="48.00" width="50.00" height="40.00" fill="#e4e6e8" stroke="#111" stroke-width="0.35"/>
+<rect x="207.00" y="88.00" width="26.00" height="6.00" fill="#f4d9c6" stroke="#666" stroke-width="0.2"/>
+<rect x="216.00" y="92.00" width="8.00" height="2.00" fill="#333" stroke="#111" stroke-width="0.35"/>
+<rect x="187.00" y="94.00" width="62.00" height="3.20" fill="#cfe3d3" stroke="#111" stroke-width="0.35"/>
+<rect x="194.60" y="88.00" width="6.80" height="6.00" fill="white" stroke="#111" stroke-width="0.35"/>
+<rect x="196.10" y="77.20" width="3.80" height="20.00" fill="#bbb" stroke="#111" stroke-width="0.2"/>
+<rect x="194.40" y="97.20" width="7.20" height="2.60" fill="#bbb" stroke="#111" stroke-width="0.2"/>
+<rect x="234.60" y="88.00" width="6.80" height="6.00" fill="white" stroke="#111" stroke-width="0.35"/>
+<rect x="236.10" y="77.20" width="3.80" height="20.00" fill="#bbb" stroke="#111" stroke-width="0.2"/>
+<rect x="234.40" y="97.20" width="7.20" height="2.60" fill="#bbb" stroke="#111" stroke-width="0.2"/>
+<line x1="193.00" y1="48.00" x2="182.80" y2="48.00" stroke="#666" stroke-width="0.18"/>
+<line x1="183.30" y1="48.70" x2="184.70" y2="47.30" stroke="#111" stroke-width="0.3"/>
+<line x1="193.00" y1="88.00" x2="182.80" y2="88.00" stroke="#666" stroke-width="0.18"/>
+<line x1="183.30" y1="88.70" x2="184.70" y2="87.30" stroke="#111" stroke-width="0.3"/>
+<line x1="184.00" y1="48.00" x2="184.00" y2="88.00" stroke="#666" stroke-width="0.18"/>
+<text x="183.00" y="68.00" font-size="3.2" text-anchor="middle" fill="#111" transform="rotate(-90 183.00 68.00)">20</text>
+<line x1="193.00" y1="88.00" x2="182.80" y2="88.00" stroke="#666" stroke-width="0.18"/>
+<line x1="183.30" y1="88.70" x2="184.70" y2="87.30" stroke="#111" stroke-width="0.3"/>
+<line x1="193.00" y1="94.00" x2="182.80" y2="94.00" stroke="#666" stroke-width="0.18"/>
+<line x1="183.30" y1="94.70" x2="184.70" y2="93.30" stroke="#111" stroke-width="0.3"/>
+<line x1="184.00" y1="88.00" x2="184.00" y2="94.00" stroke="#666" stroke-width="0.18"/>
+<text x="183.00" y="91.00" font-size="3.2" text-anchor="middle" fill="#111" transform="rotate(-90 183.00 91.00)">3</text>
+<line x1="243.00" y1="56.00" x2="252.00" y2="56.00" stroke="#666" stroke-width="0.18"/>
+<text x="253.00" y="57.10" font-size="3" text-anchor="start" fill="#111">bar, on GND</text>
+<line x1="233.00" y1="89.50" x2="252.00" y2="83.00" stroke="#666" stroke-width="0.18"/>
+<text x="253.00" y="84.10" font-size="3" text-anchor="start" fill="#111">soft pad, 3 mm</text>
+<line x1="224.00" y1="93.00" x2="252.00" y2="90.40" stroke="#666" stroke-width="0.18"/>
+<text x="253.00" y="91.50" font-size="3" text-anchor="start" fill="#111">FET, 1 mm</text>
+<line x1="249.00" y1="95.70" x2="252.00" y2="95.70" stroke="#666" stroke-width="0.18"/>
+<text x="253.00" y="96.80" font-size="3" text-anchor="start" fill="#111">board</text>
+<line x1="241.60" y1="98.50" x2="252.00" y2="101.20" stroke="#666" stroke-width="0.18"/>
+<text x="253.00" y="102.30" font-size="3" text-anchor="start" fill="#111">screw M2 x 10</text>
+<text x="128.00" y="126.00" font-size="3.2" text-anchor="start" fill="#111" font-weight="bold">Parts</text>
+<text x="128.00" y="131.50" font-size="3.2" text-anchor="start" fill="#111">1  Thermal pad, soft, 3 mm, 3 W/mK or more: 8 x 33.4 mm or a little more. It must cover all six FETs.</text>
+<text x="128.00" y="137.00" font-size="3.2" text-anchor="start" fill="#111">2  Spacers for M2, 3 mm long, ROUND, 3.8 mm across at most. No washer on the top side: PH_A is 0.5 mm away.</text>
+<text x="128.00" y="142.50" font-size="3.2" text-anchor="start" fill="#111">2  Screws M2 x 10, from below the board. A washer up to 5 mm is allowed on the bottom side.</text>
+<text x="128.00" y="148.00" font-size="3.2" text-anchor="start" fill="#111"></text>
+<text x="128.00" y="153.50" font-size="3.2" text-anchor="start" fill="#111" font-weight="bold">Steps</text>
+<text x="128.00" y="159.00" font-size="3.2" text-anchor="start" fill="#111">1  Solder every part first. Set the bar on its spacers and mark the holes from below, through the board.</text>
+<text x="128.00" y="164.50" font-size="3.2" text-anchor="start" fill="#111">2  Compare the marks with this drawing. Drill, thread and deburr. Paint, but keep the underside and threads bare.</text>
+<text x="128.00" y="170.00" font-size="3.2" text-anchor="start" fill="#111">3  Lay the pad on the FETs, then set the spacers and the bar.</text>
+<text x="128.00" y="175.50" font-size="3.2" text-anchor="start" fill="#111">4  Tighten both screws in turns, by hand, until the bar sits on the spacers.</text>
+<text x="128.00" y="181.00" font-size="3.2" text-anchor="start" fill="#111">5  Measure before power: bar to GND below 1 Ohm; bar to each motor terminal and to +VM not shorted.</text>
+<text x="128.00" y="186.50" font-size="3.2" text-anchor="start" fill="#111"></text>
+<text x="128.00" y="192.00" font-size="3.2" text-anchor="start" fill="#111">The bar gets hot: up to about 75 °C at full load in a room at 40 °C. Never run 5 A without it.</text>
+<text x="15.00" y="202.00" font-size="2.8" text-anchor="start" fill="#111">Made by scripts/bar_drawing.py from the board file. D-068.</text>
+</svg>
