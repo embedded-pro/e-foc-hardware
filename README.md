@@ -9,7 +9,7 @@ Three-phase brushless (BLDC / PMSM) motor drives for the
 
 | Board | What it is | State |
 |---|---|---|
-| [`e-foc-g474`](hardware/e-foc-g474/) | **v2:** the drive with an STM32G474 on the board | Routed, simulated and reviewed twice. Not built yet: do not order it before the [Phase 3 gate](hardware/e-foc-g474/docs/plan.md). |
+| [`e-foc-g474`](hardware/e-foc-g474/) | **v2:** the drive with an STM32G474 on the board | Layout signed off (2026-12-28), ready for a prototype. No board has been built or tested yet: see the [plan](hardware/e-foc-g474/docs/plan.md). |
 | [`e-foc`](hardware/e-foc/) | **v1:** the drive with a plug-in controller | Drawn and routed |
 | [`tiva-80pin-adapter`](hardware/tiva-80pin-adapter/) | v1's adapter to TI's EK-TM4C1294XL | Drawn and routed |
 
