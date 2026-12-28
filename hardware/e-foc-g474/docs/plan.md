@@ -36,7 +36,7 @@ This board joined the matrices in `kicad-bot.yml`, `kicad-diff.yml` and `release
 |---|---|
 | FET second source | BSZ075N08NS5 (C534679), same package, by its listing. Read its data sheet before the order. |
 | P-FET second source | None. The data sheets of C41408089 and C41408040 are not available. KIA35P10AD's stock is enough for 5 boards. |
-| FET land pattern | From EasyEDA, consistent with Infineon's package outline. It covers every lead (`docs/layout.md`). Check it against an Infineon land drawing before Phase 3's gate. |
+| FET land pattern | From EasyEDA, consistent with Infineon's package outline. It covers every lead (`docs/layout.md`). Infineon's land drawing could not be downloaded: accepted at Phase 3's gate. |
 | Firmware changes | 54 V trip on COMP4 (D-009), 12 V fault on PB12 (D-029), NTC (D-015), flash on SPI1 (D-011): see `firmware-interface.md`. |
 
 ## Phase 2: simulation
@@ -68,7 +68,7 @@ capacitor, L201 and L202 in a short, a shorted encoder cable, and the current am
    - [x] Digital and analog I/O (D-049), at the owner's request (2026-12-25). The outline is 85 × 115 mm with all terminals on the long edge, as the owner asked (D-050, 2026-12-25). The bridge, the supplies and the driver moved as one block. The owner accepted the placement (2026-12-25).
    - [x] Optional motor chokes and their links added (D-047). No other part on the top moved.
    - [x] Connectors moved to maxon's order and two LEDs removed (D-044 to D-046), after the owner accepted the earlier placement. The owner accepted the change (2026-12-25).
-   - [ ] The owner places the unlocked parts by hand (2026-12-25). They stand outside the outline, in groups by sheet; the bridge (4xx) stands left as one block, in its accepted arrangement. Only the connectors and the LEDs are on the board, locked. Commit `25ca753` holds the accepted placement.
+   - [x] The owner places the unlocked parts by hand (2026-12-25). They stand outside the outline, in groups by sheet; the bridge (4xx) stands left as one block, in its accepted arrangement. Only the connectors and the LEDs are on the board, locked. Commit `25ca753` holds the accepted placement.
    - [x] Motor chokes and links removed (D-051), J401's pins in the order of the legs (D-052), JLCPCB's smallest values (D-053), at the owner's request (2026-12-26). The bridge parts that the owner placed stand farther apart; each leg's snubber and bypass pair moved into the gaps.
    - [x] MCU, its support parts, U204 and J601 placed (D-055). The owner accepted the placement (2026-12-26). J601 is locked again.
    - [x] The MCU's lines routed at the owner's request (2026-12-26): PWM, current, encoder, debug, UART, supplies. J601 is now the STDC14 with the UART (D-056); it moved 0.8 mm and is locked. TEMP_FET and R561's VDDA stay open: they cross the area kept for the CAN, flash and EEPROM parts.
@@ -83,13 +83,15 @@ capacitor, L201 and L202 in a short, a shorted encoder cable, and the current am
    - [x] Findings of the layout review fixed (D-061, D-063) and pin names on the silkscreen (D-062), at the owner's request (2026-12-27).
    - [x] Second `board-reviewer` round (2026-12-27): no BLOCKER, one MAJOR on F801. Its findings are fixed (D-065, D-066); fiducials added.
    - [x] Ground pour on the top (D-058) and title block with a logo (D-057), at the owner's request (2026-12-27).
-1. [ ] Owner routes the critical nets (`docs/layout.md`).
+1. [x] The critical nets are routed (`docs/layout.md`), by the owner or at the owner's request.
 2. [x] The board is in the CI matrices (2026-12-27).
 3. `pcb_rules.py apply --fab jlcpcb`, then `scripts/net_rules.py`; placement and routing of the rest, with renders at each step.
 
 Main risk: a nearly unbroken bottom ground on two layers. If it cannot be held, stop and show the evidence; do not cut it.
 
 Gate: `pcb_rules.py check`, DRC, `place.py gate`; the reviewer's verdict; owner review.
+
+- [x] **Gate: owner sign-off** (2026-12-28), with the points in *Sign-offs* accepted.
 
 ## Phase 4: fab and bring-up
 
@@ -107,3 +109,4 @@ It measures the bar HS401 and a FET at 5 A (D-068): S6 depends on assumed values
 | Phase 0 | 2026-12-24 | O1 to O4 accepted as proposed. 5 A is the phase current's amplitude. |
 | Phase 1 | 2026-12-24 | Review first, then Phase 2. D-028 and D-029 are the owner's choices. |
 | Phase 2 | 2026-12-24 | Snubbers fitted (D-031) and no soft start (D-033) accepted. |
+| Phase 3 | 2026-12-28 | Accepted: the FET land is not compared with Infineon's own land drawing; C721 and C214 are near the board edge. No board has run yet: simulation is the only evidence. Open before the order: part rotations in JLCPCB's placement preview. |
