@@ -31,7 +31,8 @@
 |---|---|---|
 | Hot plug through 0.25 Ω or more: each P-FET within its 100 A pulse rating (HW-PWR-009) | 81 A; 215 A through 50 mΩ | PASS |
 | Reversed supply on a bus of 0 V to 13.3 V: each P-FET within 100 A (HW-PWR-002) | 91 A; 190 A without Q103 | PASS |
-| Reversed supply: the bus does not go below −0.3 V | -0.03 V; -5.2 V without Q103 | PASS |
+| Reversed supply, the first 2 ms: the bus does not go below −0.3 V | -0.03 V; -5.2 V without Q103 | PASS |
+| Reversed supply that stays on: the bus settles above −0.7 V, at less than 1 mA (D-069) | -0.42 V and 0.49 mA after 1.5 s; U201 allows −0.3 V (SNVSC73B 7.1) | PASS |
 | Input shorted at 50 V: each P-FET within 100 A | 85 A | PASS |
 | Fuse whole in every case: I²t below 15 A²s | 3.5 A²s; 35 A²s without Q103 | PASS |
 | Bus below 80 V (HW-PWR-003) | 76.0 V | PASS |
