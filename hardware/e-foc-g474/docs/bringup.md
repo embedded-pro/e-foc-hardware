@@ -1,161 +1,146 @@
 # Bring-up: e-foc-g474
 
-This plan takes a new board from no power to full load. Do the steps in order. Do not start a step before the previous one passes.
+Do the steps in order. Do not start a step before the previous one passes. Each step closes the requirements in *Closes*
+(`docs/requirements.md`). Write the measured value, the date and the board's serial number in *Result*.
 
-**On a failure, stop.** Switch the supply off. Record the failure in `docs/changes.md` (create it) before you power the next board.
-Take one board through stage 5 before you solder the hand-fitted parts of the others.
+On a failure, stop. Record the failure in `docs/changes.md` (Errata) before the next board gets power.
 
-Each limit names its source: S0 to S7 are sections of `simulation/REPORT.md`. A limit without a source is marked **ASSUMPTION**.
-Write the result as value, date and board number.
+S0 to S7 are the sections of `simulation/REPORT.md`. **ASSUMPTION** marks a limit without a source.
 
-## Safety
+## Before you start
 
-- 50 V DC can hurt you, and C101 can weld a probe tip. Wear eye protection when you apply more than 24 V for the first time.
-- Before you touch or solder the board: switch the supply off, then check that TP103 is below 5 V.
-- **Never power a board without C101** (D-067). Check its "+" before each first power-up.
-- **Never connect a live supply to J101.** Connect it, then switch it on (HW-PWR-009, D-033).
-- Set the current limit named at the start of each stage. At each switch-on the supply may be in the limit for up to 1 s, while C101 charges. If it stays there longer, switch it off and find the cause.
-- The board is not isolated. Put a USB isolator between the ST-LINK and the computer, and another one at the CAN adapter unless the adapter is isolated: J701 has the board's GND. Use a supply with a floating output.
-- Clip the oscilloscope's ground to a GND test point only, never to PHA, PHB, PHC or SRC_x. For a voltage between two other points, use a differential probe.
-- Do not run more than 1 A before the bar HS401 is on (D-059). At 5 A without it, S6 finds 196 °C.
-- Fix the motor to the bench. Keep hands and cables away from the shaft.
+**Instruments:** bench supply 0 V to 60 V with a current limit, multimeter, 4-channel oscilloscope, two isolated
+differential probes, current probe (10 A), ST-LINK V3 with an STDC14 cable, USB-CAN adapter, thermocouples with polyimide tape. For the motor steps
+above 24 V: a diode (100 V, 10 A) and a resistor (100 Ω, 50 W).
 
-## Equipment
+**Safety rules**
 
-| Item | Used for |
-|---|---|
-| Bench supply, 0 to 60 V, 5 A, adjustable current limit | every stage |
-| A second supply, floating, 0 to 30 V, 2 A | stage 4 |
-| Multimeter with diode test; ohmmeter | every stage |
-| Oscilloscope, 100 MHz or more, 4 channels; one differential probe for 100 V | stages 2, 5, 6, 7 |
-| ST-LINK V3 with the 14-pin cable, USB isolator | stage 3 and later |
-| CAN adapter with its own 120 Ω, one that the CAN Commander supports | B12, every step with a motor, B36 |
-| Diode, 100 V, 10 A or more, in the supply's plus lead | stages 7, 8 |
-| Resistors: 47 Ω 2 W, 100 Ω 2 W, 1 kΩ, 10 kΩ. Power resistors: 10 Ω 50 W, 47 Ω 25 W, 100 Ω 50 W | loads |
-| Motor for FOC with an encoder; current clamp for DC | stages 6, 7 |
-| Three thin thermocouples, polyimide tape, a battery-powered thermometer; a thermal camera helps | stages 5, 6, 7 |
+- Never set the supply above 55.0 V. The bus TVS can conduct from 56.7 V (S0).
+- Never power a board without C101 (D-067).
+- Before you touch or solder the board, switch the supply off and check that VBUS (TP103) is below 5 V.
+- The board is not isolated. Put a USB isolator at the ST-LINK, and one at the CAN adapter unless it is isolated.
+- Connect the supply while it is off, then switch it on. Connect a live supply only through 0.25 Ω or more (D-033).
+- Connect no motor before B25 passes. A blank MCU can run its ROM bootloader, which turns Q422 on (D-030).
+- Never run 5 A without HS401 (D-068). The NTC does not find a missing or loose heatsink (D-064).
+- Use a differential probe for each high-side gate and each phase. The ground clip of a normal probe shorts them.
+- Above 24 V with a motor, keep braking energy out of the supply: the bus can reach 66 V (S4), more than a 60 V supply allows. Put
+  the diode in the supply's plus lead, cathode to the board, and the resistor across J101 on the board's side. B42 says when not to.
+- Lock or guard the rotor's coupling before each step with a motor.
 
-## Firmware
+**Firmware** (`embedded-pro/e-foc`, preset `E-FOC-G474`, RelWithDebInfo)
 
-`e_foc.hardware_test.main` of the firmware, preset `NUCLEO-G474RE`, runs stage 3, stage 5 and B26. The FOC firmware, `e_foc.sync_foc_sensored.main`, runs the steps with a motor and B36. The hardware test's terminal is the ST-LINK's serial port, 921600 baud, 8N1. The FOC firmware has no terminal: command it with the CAN Commander (`tools/can_commander`) through the CAN adapter.
+| Name here | Images | Use |
+|---|---|---|
+| Test image | `hardware_test` | B11 to B31. Terminal at 921,600 baud on J601. It replaces the bootloader. |
+| Motor image | `bootloader` with the development keys injected, then `sync_foc_sensored` | From B32. CAN at 1 Mbps, no terminal commands. |
 
-- The first `duty` after a reset, `adc` or `pwm` stops by itself and prints the phase currents. The next `duty` runs until `stop`.
-- The software trips below an 18 V bus and above 6.6 A. Its over-voltage trip is at 57.3 V on this board, above D101's lowest breakdown (56.7 V): only B28's new trip protects a braking motor. `stop` clears a trip.
-- `pwm` accepts 10 kHz to 20 kHz.
+- **DI1 is the enable input.** Link J1001 pin 1 to pin 6 (+5 V). Without the link, both images cut the PWM.
+- **The test image's first `duty` after a reset, `pwm` or `adc` runs for 100 samples only.** It then stops the PWM and
+  prints the currents. Send `duty` again for a continuous output.
+- After a trip, send `stop`, then `duty`. The test image does not print the reason of a trip.
 
-These steps need code that the firmware does not have yet (`docs/firmware-interface.md`). Do the other steps first, and leave their results open. **Exception: B28 must pass before a motor runs above 24 V.**
+## Part 1: no power
 
-| Function | Steps |
-|---|---|
-| Flash driver on SPI1 | B13 |
-| DIN1 to DIN4, DOUT3 and DOUT4 | B17, B18 in part |
-| Hall sensors through GPIO interrupts | B14 in part |
-| Break input for the 12 V fault, PB12 | B32 |
-| COMP4 trip at 54 V | B28 |
-| 40 kHz PWM | B30 |
-| `ratedCurrentAmps` from 3.0 to 5.0 (`BoardCharacteristics.hpp`): the firmware refuses more than 3 A | B29, B30 |
-| Current limit from TH561 | B31 |
+Test points are on the bottom.
 
-## Where to measure
-
-All test points (TPxxx) are on the bottom, with their names. GND: TP105, TP106 and TP207 are at the supplies, TP408 and TP409 at the bridge, TP508 at the amplifiers, TP607 at the MCU.
-
-## Stage 1: no power
-
-| # | Step | Closes | Instrument | Pass criterion | Result |
+| # | Step | Closes | Instrument | Pass criterion | Result (date, serial) |
 |---|---|---|---|---|---|
-| B1 | Look at each part under magnification. Compare pin 1 and polarity with the board: every IC, D101, C222, the LEDs. Look for solder bridges at U601, U301 and the FETs | | microscope | every part as on the drawing, no bridge | |
-| B2 | Solder C101, the terminals, J601 and SW901. Check C101's "+" against the board. Leave the bar off. Measure each rail to GND, red on the rail: TP103, TP201, TP202, TP203, TP204 | | ohmmeter | TP103 above 10 kΩ, the others above 100 Ω, once the capacitors are charged (**ASSUMPTION**) | |
-| B3 | Diode test of the bridge. Red on GND, black on PHA, PHB, PHC. Then red on PHA, PHB, PHC, black on TP103. Then both the other way round | | multimeter, diode test | first two: 0.3 V to 0.8 V, the same on the three phases within 0.05 V. Other way round: the reading rises above 1 V within some seconds, while C101 charges, and stays there (**ASSUMPTION**) | |
-| B4 | CAN termination: measure CANH to CANL at J701 with SW701 at each end | HW-IF-001 | ohmmeter | 120 Ω ± 5 % at one end, above 10 kΩ at the end marked TERM OFF. If they are swapped, record it: the label is wrong | |
+| B1 | Inspect the board: orientation of C101, the TVS, the ICs and the diodes; no solder bridges. Measure VBUS (TP103), +12V (TP201), +5V (TP202), +3V3 (TP203) and VDDA (TP204) to GND. Diode test of the bridge: red on GND, black on each phase; then red on each phase, black on VBUS; then both the other way round | | microscope, multimeter | no short; compare the readings of all boards. Diode test: 0.3 V to 0.8 V, the same on the three phases; the other way round the reading rises above 1 V while C101 charges (ASSUMPTION) | |
+| B2 | Fix a thin thermocouple to the drain copper of Q411, Q421 and Q431: the bar covers them later. **This copper is at the bus voltage and the bar is on GND:** insulate each junction and wire with polyimide tape. Then fit HS401 as `docs/heatsink-bar.svg` shows | HW-DRV-006 | ohmmeter | bar to GND below 1 Ω; no short from the bar to J401 pins 1 to 3 or to VBUS (drawing, step 5); each thermocouple open to VBUS and to GND | |
+| B3 | Measure J701 CANH to CANL with SW701 at each end. The end marked TERM OFF must be off: if not, the label is wrong | | ohmmeter | on: 120 Ω ± 2 %; off: above 1 kΩ (ASSUMPTION) | |
+| B4 | With no supply, put 24 V on J1001 pins 1 to 4 together, limit 20 mA. Measure +3V3 (TP203) | | supply, multimeter | +3V3 at most 3.6 V (MCU operating limit, DS12288; D-049) | |
 
-## Stage 2: first power, no firmware
+## Part 2: supplies
 
-Supply limit 100 mA for B5 and B6, then 500 mA: the 12 V converter's start takes more than 200 mA for some milliseconds. Nothing else connected.
+No motor. The MCU stays blank.
 
-| # | Step | Closes | Instrument | Pass criterion | Result |
+| # | Step | Closes | Instrument | Pass criterion | Result (date, serial) |
 |---|---|---|---|---|---|
-| B5 | Apply **12 V**. The converters do not start yet | | multimeter | supply current below 5 mA (**ASSUMPTION**); TP103 within 0.1 V of the input; TP201 below 1 V | |
-| B6 | Switch off, and wait until TP103 is below 1 V. Swap the wires at J101. Apply −12 V, then in steps to −50 V, each for 5 s at most. Switch off, and swap the wires back | HW-PWR-002 | multimeter | supply current below 1 mA; TP103 between 0 V and −0.7 V; fuse whole. R102 pulls the bus down until D101 conducts, at about −0.4 V (S1, D-069). A reversal just after switch-off is not tested: S1 covers it | |
-| B7 | Raise the supply slowly from 12 V to 20 V, then back to 11 V, and note where +12V starts and stops. Then set 18 V and measure each rail | HW-PWR-001, HW-PWR-005, HW-PWR-006 | multimeter | starts at 13.3 V to 17.0 V, stops at 11.5 V to 14.8 V (S0). At 18 V: TP201 11.6 V to 12.4 V, TP202 4.85 V to 5.29 V (S3), TP203 3.20 V to 3.40 V, TP204 3.26 V to 3.34 V (S0), TP209 as TP203 | |
-| B8 | Set 24 V. Switch the supply on and record TP203 and TP204 on one screen, both against GND. Then record the ripple of TP201 and TP202 | | oscilloscope | while TP203 is below 1 V, TP204 is at most 0.3 V above it (D-066). Each rail rises without a dip. Ripple below 100 mV (**ASSUMPTION**) | |
-| B9 | At 24 V with an empty MCU: measure each driver output to its return: TP307 to PHA, TP309 to PHB, TP311 to PHC; TP308, TP310, TP312 to GND. Then TP301 to TP306 to GND. Repeat with a wire from TP601 (NRST) to GND | HW-DRV-004 | multimeter | each below 0.3 V (**ASSUMPTION**), so all six FETs are off | |
-| B10 | Load steps: connect 47 Ω from J801 pin 4 (5V) to pin 5 (GND), and separately 100 Ω from TP201 to GND. Measure at TP202 and at TP201, not at J801 | | oscilloscope | the rail dips less than 5 % and rings for less than three cycles (**ASSUMPTION**: the converters' loops are not simulated) | |
+| B5 | First power: 12 V, limit 100 mA. Then 24 V, limit 500 mA: the 12 V converter's start takes more than 200 mA for some milliseconds (S3) | | supply, multimeter | 12 V: input below 5 mA (ASSUMPTION), VBUS within 0.1 V of the input, +12V still off. 24 V, after the start: input at most 110 mA (S0: 2.6 W at full load); no part warm | |
+| B6 | Each rail at 24 V | HW-PWR-005 | multimeter | +12V 11.59 V to 12.39 V; +5V 4.85 V to 5.29 V (S3); +3V3 3.20 V to 3.40 V (ASSUMPTION); VDDA 3.26 V to 3.34 V (S0: 1.1 %) | |
+| B7 | Power-up: +3V3 (TP203) and VDDA (TP204) together, supply switched on, then raised slowly | | oscilloscope | VDDA at most 0.3 V above +3V3 while +3V3 is below 1 V (D-066) | |
+| B8 | Raise the supply from 0 V to 18 V. Watch +12V (TP201) and PGOOD_12V (TP209) | HW-PWR-006 | supply, oscilloscope | +12V starts below 17.5 V; in B6's range at 18 V; PGOOD_12V goes high above about 11 V (D-029) | |
+| B9 | Raise the supply from 18 V to 50 V in steps of 8 V. Measure each rail | HW-PWR-001 | multimeter | each rail as in B6; no part hot | |
+| B10 | Reversed supply. Wait until VBUS is below 1 V. Connect −24 V, then −50 V, limit 100 mA, for 5 s at most each | HW-PWR-002 | supply, oscilloscope | VBUS (TP103) settles at about −0.4 V and not below −0.7 V, input below 1 mA (S1, D-069); after it, B5 and B6 pass again | |
 
-## Stage 3: MCU, at 24 V, limit 500 mA, PWM off
+## Part 3: MCU and peripherals
 
-| # | Step | Closes | Instrument | Pass criterion | Result |
+Supply 24 V, limit 500 mA, no motor.
+
+| # | Step | Closes | Instrument | Pass criterion | Result (date, serial) |
 |---|---|---|---|---|---|
-| B11 | Connect the ST-LINK to J601, through the isolator. Read the device ID, program the hardware test, press reset in the tool, open the terminal | HW-IF-003, HW-IF-004, HW-UI-001 | ST-LINK | device ID 0x469 (RM0440, DBGMCU_IDCODE). The green LED D921 flashes every 2 s. `reset_cause` answers. The red LED D923: see B33 | |
-| B12 | CAN: `can_start 1000000 test`, then `can_send 256 1 2 3`. Then connect the CAN adapter to J701, switch the termination on, `can_start 1000000`, `can_listen`, and send both ways for 1 min | HW-IF-001 | CAN adapter | no error at 1 Mbps. 24 V on the bus pins is not tested: the data sheets of U701 and D701 cover it | |
-| B13 | EEPROM: `eeprom_write 0 255 170`, switch the power off and on, `eeprom_read 0 2`. Flash: read the JEDEC ID, write and read back 4 KB | HW-IF-005, HW-IF-006 | terminal | the same bytes. The flash part waits for firmware | |
-| B14 | Encoder: connect it to J801. Use `enc` at the start and after each quarter turn, one turn each way. Watch TP804 for the index. Then without the encoder, connect Z, B and A to GND one after another | HW-SNS-004 | terminal, oscilloscope | each quarter turn changes the position by 1.57 rad, with the sign of the direction, and it jumps by 6.28 rad once a turn. This is for 1000 lines, 4000 counts: for another encoder multiply by its counts / 4000. TP802, TP803 and TP804 are 3.3 V with the pin open and 0 V with it at GND. Hall sensors wait for firmware | |
+| B11 | Connect the ST-LINK to J601. Hold NRST low. Measure each driver output: TP307, TP309, TP311 to its phase (TP401, TP402, TP403); TP308, TP310, TP312 to its source (TP404, TP405, TP406). Release NRST and measure TP310 again: the MCU is blank | HW-DRV-004 | multimeter | NRST low: each 0 V ± 0.1 V (ASSUMPTION). Blank MCU: record TP310, see D-030 | |
+| B12 | Read the MCU's ID, then program the test image. Reset it from the debugger | HW-IF-004 | debug probe | the device ID is 0x469; the image verifies; the reset restarts it | |
+| B13 | Read the banner at each reset | HW-IF-003 | terminal | product, 170 MHz clock, supply voltage within 2 % of the multimeter (ASSUMPTION) | |
+| B14 | Green LED D921 with the test image | | eye | one short flash every 2 s | |
+| B15 | Temperature input TEMP_FET (TP507), board at room temperature | HW-SNS-006 | multimeter, thermometer | 1.81 V at 20 °C, 1.65 V at 25 °C, 1.49 V at 30 °C; within 0.06 V, 2 K | |
+| B16 | EEPROM: `eeprom_write 0 255 170`, reset, `eeprom_read 0 2`, then `eeprom_erase` | HW-IF-005 | terminal | the same bytes after the reset | |
+| B17 | CAN: `can_start 1000000`, `can_listen`, `can_send 256 1 2 3`, with SW701 on at one end | | CAN adapter | frames pass in both directions; no error frame in 1 minute | |
+| B18 | CAN fault: SW701 **off**. Put 24 V, limit 100 mA, on CANH, then on CANL, 10 s each. Then do B17 again. With SW701 on, this burns the termination | HW-IF-001 | supply, CAN adapter | B17 passes again | |
+| B19 | Encoder: `enc` at the start and after each quarter turn by hand, one turn each way, with a 1000-line encoder. Load pin 4 of J801 with 100 mA | HW-SNS-003 | terminal, multimeter | each quarter turn changes the angle by 1.57 rad ± 0.1 rad (ASSUMPTION), sign as the direction. The angle jumps by 6.28 rad once a turn, so a full turn reads the same again; J801 pin 4 at least 4.5 V (S0) | |
+| B20 | Short J801 pin 4 to GND for 5 s. Remove the short | | wire, oscilloscope | the MCU may reset; it restarts, and pin 4 returns to its B19 value in 1 minute (ASSUMPTION) | |
+| B21 | Hall inputs: pull J801 pins 1 to 3 to GND one at a time, open collector, then drive each with 5 V. Measure TP804, TP803, TP802 | HW-SNS-004 | multimeter | below 0.8 V when low; above 2.4 V when open or at 5 V | |
+| B22 | Digital inputs: 0.8 V, 2.4 V, 24 V, then open, on J1001 pins 1 to 4. Read PC6, PC7, PA15 and PB9 in the debugger. Set PA15 and PB9 as inputs there first | HW-IF-008 | supply, debug probe | low at 0.8 V and open; high at 2.4 V and 24 V | |
+| B23 | Digital outputs: load J1001 pin 3, then 4, with 47 Ω, 15 W or more, to an external 24 V. Make PB1, then PC5, an output in the debugger and set it high. Then replace the load with a short for 5 s | HW-IF-009 | supply, oscilloscope | off while NRST is low; about 0.5 A when on; the output works again after the short | |
+| B24 | I/O supply: load J1001 pin 6 with 50 mA, then short it for 5 s. Analog inputs: −10 V, 0 V and +10 V between the pins of each pair of J1002, then 24 V for 10 s, then again. Measure TP1002 and TP1003 | HW-IF-010, HW-IF-011 | multimeter, supply | pin 6 at least 4.3 V, and again after the short; 0.65 V, 1.65 V and 2.65 V within 30 mV (S0) | |
 
-## Stage 4: sensing and terminals, at 24 V, limit 500 mA, PWM off
+## Part 4: power stage, test image
 
-| # | Step | Closes | Instrument | Pass criterion | Result |
+Supply 24 V. Link DI1 to +5 V. Current limit 500 mA with no load.
+
+| # | Step | Closes | Instrument | Pass criterion | Result (date, serial) |
 |---|---|---|---|---|---|
-| B15 | Current sensing. First without current: TP501 to TP504 and TP505. Then the second supply: **plus to GND (J101), minus to PHA (J401)**, set to 3 V and a limit of 1.00 A. Repeat with PHB and PHC. The current flows as it does towards a motor | HW-SNS-001 | second supply, multimeter | without current: each 1.65 V ± 0.03 V, and within 6 mV of TP505 (S0). With 1.00 A: only that phase's test point rises, by 0.200 V ± 0.005 V (S0). TP504 falls by the same amount, because the current returns through R407 | |
-| B16 | Bus voltage and temperature: TP506 and TP507 to GND. Then warm TH561 with a hair dryer | HW-SNS-006 | multimeter | TP506 is TP103 divided by 21.0, ± 0.5 %. TP507 is about 1.65 V at 25 °C and falls when TH561 gets warm | |
-| B17 | Digital inputs: with firmware, apply 0.8 V, 2.4 V and 24 V to IO1 to IO4, and leave them open. Then switch the board off and apply 24 V to all four: measure TP203 | HW-IF-008 | second supply, limit 50 mA | reads low at 0.8 V and open, high at 2.4 V and 24 V. With the board off, TP203 stays below 3.6 V (D-049; DS12288, highest VDD) | |
-| B18 | Digital outputs, second supply minus to J1001 GND: 10 kΩ from IO3 to 24 V, NRST at GND, then the same with IO4. With firmware: 47 Ω 25 W (0.5 A) from IO3 to 24 V for 2 s at most, output on; then a wire in place of the resistor for 1 s, supply limit 2 A | HW-IF-009 | second supply | in reset the pin is at 15 V to 17 V, because the input loads the 10 kΩ. Near 0 V means that the output is on. On with 0.5 A: below 0.5 V (**ASSUMPTION**). After the short the output still works | |
-| B19 | Analog inputs, no firmware needed: connect 1− and 2− to GND. Apply 0 V, +10 V and −10 V to 1+, then to 2+. Measure TP1002 and TP1003. Then apply 24 V | HW-IF-011 | second supply, multimeter | 1.65 V, 2.65 V and 0.65 V, each ± 0.05 V (S0 and the reference). After 24 V, the same readings again | |
-| B20 | Supplies at the terminals: 47 Ω from J801 5V to GND, and 100 Ω from J1001 5V to GND. Then short each to GND for 2 s | HW-SNS-003, HW-IF-010 | multimeter | J801 at least 4.5 V, J1001 at least 4.3 V (S0). With a short the MCU may reset (D-030), and the FETs stay off. After it, both supplies come back within a minute | |
+| B25 | PWM with no motor: `pwm 500 10000`, then `duty 20 40 60` twice, and measure the DC voltage of PHA, PHB and PHC. Then `duty 50 50 50`. Measure the gap of each leg, both edges: first at the driver outputs (TP307 to TP312), then at the FETs' gate pins. The gate resistors stand between them | HW-IF-007 | oscilloscope, two differential probes | PHA, PHB, PHC at about 20 %, 40 % and 60 % of the bus, in this order; 10.000 kHz ± 0.01 % (ASSUMPTION, checks the crystal); the two gates of a leg are never on together; gap at least 500 ns. Record both: the driver adds 100 ns to 300 ns (D-036) | |
+| B26 | **12 V trip.** With the PWM on, connect PGOOD_12V (TP209) to GND through 100 Ω. Remove it. Send `duty`, then `stop`, then `duty` | | oscilloscope | PWM off in 10 µs (ASSUMPTION); it stays off until `stop`, then starts | |
+| B27 | **Over-voltage trip.** With the PWM on, raise the supply slowly. Stop at 55.0 V | HW-SNS-005 | supply, multimeter, oscilloscope | PWM off between 53.1 V and 54.9 V (S0); below 52.5 V it starts again after `stop` (ASSUMPTION) | |
+| B28 | Under-voltage trip. With the PWM on, lower the supply slowly from 20 V | | supply, multimeter | PWM off between 17.6 V and 18.4 V (18 V ± 2 %, ASSUMPTION) | |
+| B29 | Enable input: with the PWM on, open the DI1 link. Trigger on J1001 pin 1 and watch TP301 | | oscilloscope | PWM off in 1 ms (e-foc `drive-interlock-inputs.md`; about 0.2 ms calculated); `[ILK]` on the terminal; it stays off when the link is back, until `stop` | |
+| B30 | Current sense, supply limit 2 A: 0.2 mH or more in series with 0.6 Ω to 1 Ω, from phase A to phase B, then B to C, then C to A. Read the zero at CUR_A, CUR_B, CUR_C (TP501 to TP503) and CUR_TOTAL (TP504). Then raise one duty in steps of 1 % from `duty 50 50 50`, up to 1 A, 3 A and 5 A | HW-SNS-001 | current probe, oscilloscope | zero 1.65 V within 10 mV (50 mA, S0); 0.2 V/A within 2 % on each phase, at the middle of the low-side pulse | |
+| B31 | **Over-current trip.** The load of B30, `duty` up in steps of 1 %. Choose the resistance so that 6.6 A needs 15 % or more between the duties: shorter pulses do not reach the comparator (S3: 3.9 µs). Do not stay above 5 A for more than 5 s | HW-SNS-002 | current probe, oscilloscope | the peak of CUR_TOTAL (TP504) at the trip is 2.97 V ± 0.07 V: 6.6 A ± 5 % (ASSUMPTION); PWM off in 10 µs, inside the pulse. A trip in software comes at the middle of the period | |
 
-## Stage 5: PWM without a motor
+## Part 5: motor image
 
-The supply limit is 300 mA. Nothing is connected to J401. Start at 24 V.
+Program the bootloader with its keys, then the motor image. Connect the motor and its encoder. Use CAN Commander from
+the same e-foc commit: the CAN contract must match. Start at 24 V, limit 2 A. Raise the limit for the current of the step.
 
-| # | Step | Closes | Instrument | Pass criterion | Result |
+| # | Step | Closes | Instrument | Pass criterion | Result (date, serial) |
 |---|---|---|---|---|---|
-| B21 | `pwm 500 10000`, then `duty 20 40 60` twice. Measure PHA, PHB and PHC with the multimeter in DC volts, then with the oscilloscope. `stop` | | multimeter, oscilloscope | about 20 %, 40 % and 60 % of the bus, in that order on PHA, PHB, PHC. A different order means swapped phases. The supply current rises by less than 50 mA (**ASSUMPTION**) | |
-| B22 | Clock: `duty 50 50 50`, and measure the frequency at TP301. `stop` | HW-IF-007 | frequency counter or oscilloscope | 10 kHz ± 0.1 % (**ASSUMPTION**, inside the CAN bit-timing tolerance) | |
-| B23 | Dead time: `duty 50 50 50`. Measure TP308 to GND, and TP307 to PHA with the differential probe, on one screen. Repeat for B and C | | oscilloscope, differential probe | both driver outputs are below 1 V together for at least 300 ns at each edge (**ASSUMPTION**). The FETs' gates follow about 0.1 µs later. Write the value into `docs/firmware-interface.md` | |
-| B24 | Reset while the PWM runs (`duty 50 50 50`): connect TP601 to GND | HW-DRV-004 | oscilloscope | all gates go low and stay low | |
-| B25 | Raise the supply to 36 V, then 50 V. At each, repeat B7's rail readings and B21. Then `pwm 500 20000`, `duty 50 50 50` twice, and `stop` after 5 min | HW-PWR-001 | multimeter, thermal camera | the rails as in B7. No part above 60 °C (**ASSUMPTION**) | |
+| B32 | Start with SW901 all open, then with each switch closed, one at a time. Reset after each change | HW-IF-002 | CAN Commander | node 1; then 2, 3 and 5: a closed switch adds 1, 2 or 4 | |
+| B33 | Indications: no calibration; calibrating; ready; enabled. Red: with the fault of B35 | HW-UI-001 | eye | green double flash; fast blink; heartbeat; steady (e-foc `service-leds.md`) | |
+| B34 | Calibrate. Then run in torque, speed and position mode at low current, both directions | | CAN Commander | the calibration passes; resistance and inductance within 20 % of the motor's data (ASSUMPTION); no fault in 10 minutes | |
+| B35 | External fault input: set it to *used*, enable the motor, open DI2 (J1001 pin 2). Clear with DI2 open, then at +5 V | | CAN Commander | the motor coasts; red 9 flashes; the clear is refused while DI2 is open | |
+| B36 | Enable input with the motor on at 1 A: open DI1, then link it again | | oscilloscope, CAN Commander | PWM off in 1 ms; no fault; the motor stays off until a new Enable command | |
+| B37 | Temperature limits, room at 20 °C to 30 °C, torque mode with the rotor locked. Connect 2.4 kΩ from TEMP_FET (TP507) to GND, then 2.0 kΩ, then a short. Command 5 A for each | | CAN Commander, current probe | 2.4 kΩ (73 °C to 76 °C): the current stays at 5 A × (77 °C − T) / 6 K, T from TP507; 2.0 kΩ (79 °C to 81 °C) and the short: fault, red 4 flashes | |
+| B38 | Firmware update over CAN, with a pack signed with the development keys. Interrupt the supply once during the download, then do it again | HW-IF-006 | CAN Commander | the old firmware starts after the interruption; the new version starts after the update | |
+| B39 | The automatic hardware scenarios of e-foc: `@hil` with the test image, then `@hil_motor` with the motor image | | e-foc's bridge and runner | all pass | |
 
-## Stage 6: first current, 24 V, limit 1.5 A
+## Part 6: full load
 
-Switch off, and check that TP103 is below 5 V. Fix a thin thermocouple to the drain copper of Q411, Q421 and Q431. **This copper is at the bus voltage, and the bar is on GND:** insulate each junction and its wire with polyimide tape, and keep them clear of the bar. Measure each thermocouple to TP103 and to GND: open.
+Supply 50 V. HS401 fitted. Thermocouples on HS401, C101 and the high-side FETs (B2). Keep the diode and the resistor in place, except where a
+step says otherwise.
 
-Then fit the bar HS401 (`heatsink-bar.svg`). Measure the bar to GND: below 1 Ω. Measure it to PHA, PHB, PHC and TP103: no short.
-
-| # | Step | Closes | Instrument | Pass criterion | Result |
+| # | Step | Closes | Instrument | Pass criterion | Result (date, serial) |
 |---|---|---|---|---|---|
-| B26 | Over-current trip. Build the hardware test with `overcurrentThresholdAmps` at 1.0, `ratedCurrentAmps` at 0.9, and 2295 in place of 3685 in the over-current `static_assert`. Connect 10 Ω 50 W from +VM to PHA, and run `duty 50 50 50`. Then put the three values back, build and program again | HW-SNS-002 | oscilloscope on TP308 and TP504 | the gates go off within 10 µs after TP504 passes 1.85 V (S3: 5 µs for the signal; **ASSUMPTION** for the rest) | |
-| B27 | Connect the motor, the encoder and the CAN adapter. Set the encoder's resolution, then run the calibration: the shaft turns, and the current can pass 3 A for a short time. Then run at 0.5 A, then 1 A, both directions | HW-DRV-001 | current clamp, oscilloscope | the phase currents are sine waves of equal size, and the firmware's value agrees with the clamp within 5 % (**ASSUMPTION**). No trip | |
+| B40 | Switching at 50 V and 5 A: V_DS of each FET and the slew of each phase | HW-DRV-005 | oscilloscope, short ground spring or differential probe | peak below 64 V, expected 56 V; slew at most 2 V/ns (S2) | |
+| B41 | 5 A for 30 minutes at 20 kHz: held in each leg in turn, then turning. Record T_FET, TP507 and HS401 | HW-DRV-001, HW-DRV-003, HW-PWR-007 | thermocouples, current probe | FET case plus the calculated junction rise at most 125 °C at 40 °C ambient; HS401 at most 75 °C; the FET at most 48 K above the NTC (S6); C101 within its ripple rating (S0) | |
+| B42 | Braking. Stop the motor from its highest speed: first with a supply that takes current back and is rated for 70 V, without the diode and the resistor. Skip this part without such a supply. Then with the diode, but without the resistor | HW-PWR-002 | current probe, oscilloscope | first: the current returns to the supply, no trip; then: the over-voltage trip acts; VBUS at most 66 V (S4); red 3 flashes | |
+| B43 | Live connection at 50 V through 0.25 Ω | HW-PWR-009 | current probe, oscilloscope | peak at most 163 A (S1); the fuse is whole; B6 passes again | |
 
-## Stage 7: full load
+## Limits of this bring-up
 
-Supply limit 300 mA for B28, 1.5 A up to 1 A of motor current, then 5 A (S0: 4.33 A at full load).
+- **40 kHz is not tested.** The firmware runs the PWM at 20 kHz, and the test image ends at 20 kHz. HW-DRV-001,
+  HW-DRV-003 and HW-PWR-007 also ask for 40 kHz: B41 closes them for 20 kHz only.
+- **The Hall inputs, the digital outputs and the analog inputs have no firmware.** B21 to B24 test the circuit only.
+- **HW-DRV-004 may fail on a blank MCU.** D-030 says that the ROM bootloader turns Q422 on. B11 measures it. Program each board
+  before a motor is connected.
+- The bucks' loops are not simulated (S3). Watch +12V and +5V for oscillation in B19, B25 and B41.
 
-**Do not run a motor above 24 V before B28 passes.** For each step with a motor above 24 V, put the diode in the supply's plus lead, cathode to the board, and 100 Ω 50 W across J101 on the board's side of it. Then the braking energy goes into the resistor, and the supply never sees more than its own voltage. Stop the motor with a slow ramp.
+## Values the firmware needs
 
-Raise one thing at a time: first voltage, then current, then frequency. Stop if the FET copper passes 110 °C, or another part 100 °C.
+e-foc `BoardCharacteristics.hpp` for this board. Do not release this board's firmware before they are in.
 
-| # | Step | Closes | Instrument | Pass criterion | Result |
-|---|---|---|---|---|---|
-| B28 | Over-voltage: no motor, PWM at 50 %, limit 300 mA. Raise the supply slowly from 50 V. **Do not pass 55.5 V** | HW-SNS-005 | multimeter, oscilloscope | the PWM stops between 53.1 V and 54.9 V (S0). The filter's 9.5 µs is a calculation | |
-| B29 | Switching edges at 50 V and 1 A, 3 A, 5 A: PHA to TP409 with a short ground spring. Repeat for B and C | HW-DRV-005 | oscilloscope | peak below 64 V, and edges at or below 2 V/ns (HW-DRV-005, D-031) | |
-| B30 | 5 A at 50 V: 20 kHz for 30 min, then 40 kHz with firmware for it. Hold 5 A at standstill in each phase, then turn the motor. Measure the bar, the copper at each high-side FET (the thermocouples of stage 6), C101 and TH561. Add 40 °C minus the room's temperature to each | HW-DRV-001, HW-DRV-003, HW-DRV-006, HW-PWR-007 | thermocouple | bar at most 80 °C and TP507 as S6 for TH561, ± 5 K. FET copper at most 120 °C: the junction is about 3 K hotter (S6: 2 K/W), so it stays below 125 °C. S6 expects about 112 °C. C101 at most 85 °C (**ASSUMPTION**: its data sheet gives 2000 h at 105 °C) | |
-| B31 | Set the firmware's temperature limit from B30's readings, then cover the bar to make it trip | HW-SNS-006 | terminal | the current falls before the FET copper passes 120 °C | |
-
-## Stage 8: protection
-
-Supply limit 300 mA for B32, 1.5 A for B33, 5 A for B34 and B35, 500 mA for B36. Keep the diode and the resistor of stage 7 for each step with a motor.
-
-| # | Step | Closes | Instrument | Pass criterion | Result |
-|---|---|---|---|---|---|
-| B32 | 12 V fault: PWM on at 24 V, connect TP209 to GND through 1 kΩ | | oscilloscope | the PWM stops and stays off (D-029) | |
-| B33 | Brown-out, with the FOC firmware: motor at a low speed without load, lower the supply slowly from 24 V to 0 V | HW-UI-001 | oscilloscope on TP307 to TP312 | the firmware trips at about 18 V and the red LED D923 comes on. No FET turns on again on the way down | |
-| B34 | Braking: motor at speed, 24 V first and then 50 V, with the diode and the 100 Ω of stage 7. Command a hard stop. Repeat without the resistor, the diode still fitted | HW-PWR-002 | oscilloscope on TP103, current clamp | the bus stays below 66 V (S4). Without the resistor the trip acts. With the resistor, the current in the board's lead at J101 changes direction | |
-| B35 | Switch-on at 50 V, ten times, with the supply already connected and a limit of 5 A | HW-PWR-009 | oscilloscope on TP103 | the bus stays below 60 V, and the fuse is whole (S1) | |
-| B36 | Node ID: set SW901 to each of its eight positions and reset. Read the ID on the CAN bus | HW-IF-002 | CAN adapter | the ID moves by 0 to 7 | |
-
-## After the last step
-
-- Put the measured dead time, sense gain and temperature limit into the firmware and `docs/firmware-interface.md`.
-- Replace the assumptions in `simulation/` with the measured values, and run S2 and S6 again.
-- Close the gate of Phase 4 in `docs/plan.md`. Then the release can lose its `-rc`.
-
-Not in this plan: ESD, surge and radiated emissions. They need a test laboratory.
+| From | Value | Now |
+|---|---|---|
+| B25 and a sweep | Dead band, effective dead time and knee. Make the sweep as in e-foc `service-dead-time-compensation.md` Part C | 0: no compensation |
+| B41 | Start and end of the temperature derating | 71 °C and 77 °C, from S6 |
+| B30 | Gain of the current sense, if it is out of 2 % | 5 A/V |

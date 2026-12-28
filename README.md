@@ -46,7 +46,7 @@ it does at 50 V, 5 A and 40 kHz:
 | [`docs/layout.md`](hardware/e-foc-g474/docs/layout.md) | The layout: reasons and rules |
 | [`docs/bringup.md`](hardware/e-foc-g474/docs/bringup.md) | The test plan for a new board, from first power to full load |
 | [`docs/heatsink-bar.svg`](hardware/e-foc-g474/docs/heatsink-bar.svg) | The heatsink: an aluminium bar to drill, true size on A4 |
-| [`docs/firmware-interface.md`](hardware/e-foc-g474/docs/firmware-interface.md) | What the firmware must change |
+| [`docs/firmware-interface.md`](hardware/e-foc-g474/docs/firmware-interface.md) | What differs from v1, and what the firmware supports |
 | [`simulation/REPORT.md`](hardware/e-foc-g474/simulation/REPORT.md) | Results: ngspice, Elmer FEM and calculations. [How to run them](hardware/e-foc-g474/simulation/README.md) |
 
 The schematic is Python code in `scripts/schgen/`: do not edit the `.kicad_sch` files. One script runs every check:
