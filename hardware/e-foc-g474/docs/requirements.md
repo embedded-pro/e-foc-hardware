@@ -12,7 +12,7 @@ The owner confirmed the ambient temperature, connectors and encoder current at t
 | ID | Requirement | Source | Verify |
 |---|---|---|---|
 | HW-PWR-001 | The board shall run from an 18 V to 50 V DC bus. | R1, `BoardCharacteristics.hpp` (18 V under-voltage limit) | R, S0, B |
-| HW-PWR-002 | A reversed supply, up to 50 V, shall cause no damage and blow no fuse. Braking current shall still return to the supply. | guide §2.3, D-008 | S1, B |
+| HW-PWR-002 | A reversed supply, up to 50 V, shall cause no damage and blow no fuse. Braking current shall still return to the supply. | guide §2.3, D-008, D-069 | S1, B |
 | HW-PWR-003 | Every part on the bus shall survive the bus TVS's clamp voltage at the surge it is sized for. | guide §7.1, D-004, D-007 | S0, S1 |
 | HW-PWR-004 | The bus fuse shall carry the full bus current after derating and be rated for at least 60 V DC. The source shall not be able to deliver more than 50 A into a short, the fuse's breaking capacity; a battery needs its own fuse. | guide §7.2, D-010 | R, S0 |
 | HW-PWR-009 | A live supply shall reach the board through 0.25 Ω or more, or be switched on after it is connected. | D-033 | S1, B |

@@ -71,6 +71,11 @@ def reverse(residual, ls, blocker=True, volts=-50, rs=0.1):
               f"VS S0 0 {volts}\nRS S0 S2 {rs}\nLS S2 S1 {ls}\nRD S2 S1 50\n", ic, "2m", "0.5u", blocker=blocker)
 
 
+def stays_reversed(volts=-50):
+    """A reversed supply that nobody switches off: R102 draws its current out of the empty bus through Q103's emitter and base."""
+    return go("rev_stays", f"VS S0 0 PWL(0 0 10m {volts})\nRS S0 VIN 1\n", "", "1.5", "1m")
+
+
 START = ".nodeset v(VBUS)=50 v(VINF)=50 v(PFET_G)=38\n"         # P-FETs on; without it the solver can start with them off
 
 
@@ -91,7 +96,7 @@ def main():
     back = common.parallel(reverse, backs)
     bare = common.parallel(reverse, [(BUCK_STOP, ls, False) for ls in (0.3e-6, 1e-6)])
     short = common.parallel(reverse, [(50.0, ls, True, 0) for ls in (0.3e-6, 1e-6)])
-    hit, regen = surge(32), brake(6.6)
+    hit, regen, stays = surge(32), brake(6.6), stays_reversed()
     row = lambda case, m: {"case": case, "input A": f"{m['i']:.0f}", "A in each P-FET": f"{m['each']:.0f}", "I²t A²s": f"{m['i2t']:.2f}",
                            "bus max V": f"{m['vbus']:.1f}", "V_GS max V": f"{m['vgs']:.1f}"}
     rows = [row(f"hot plug, {rs * 1e3:.0f} mΩ, {ls * 1e6:.1f} µH", m) for (rs, ls), m in zip(plugs, plug)]
@@ -109,7 +114,9 @@ def main():
     ok = common.report("s1_power_entry", "S1: power entry", rows, [
         ("Hot plug through 0.25 Ω or more: each P-FET within its 100 A pulse rating (HW-PWR-009)", worst(allowed, "each") <= I_DM, f"{worst(allowed, 'each'):.0f} A; {worst(plug, 'each'):.0f} A through 50 mΩ"),
         ("Reversed supply on a bus of 0 V to 13.3 V: each P-FET within 100 A (HW-PWR-002)", worst(back, "each") <= I_DM, f"{worst(back, 'each'):.0f} A; {worst(bare, 'each'):.0f} A without Q103"),
-        ("Reversed supply: the bus does not go below −0.3 V", min(m["vbus_min"] for m in back) >= -0.3, f"{min(m['vbus_min'] for m in back):.2f} V; {min(m['vbus_min'] for m in bare):.1f} V without Q103"),
+        ("Reversed supply, the first 2 ms: the bus does not go below −0.3 V", min(m["vbus_min"] for m in back) >= -0.3, f"{min(m['vbus_min'] for m in back):.2f} V; {min(m['vbus_min'] for m in bare):.1f} V without Q103"),
+        ("Reversed supply that stays on: the bus settles above −0.7 V, at less than 1 mA (D-069)", stays["vend"] >= -0.7 and abs(stays["r"]["i(VF)"][-1]) < 1e-3,
+         f"{stays['vend']:.2f} V and {abs(stays['r']['i(VF)'][-1]) * 1e3:.2f} mA after 1.5 s; U201 allows −0.3 V (SNVSC73B 7.1)"),
         ("Input shorted at 50 V: each P-FET within 100 A", worst(short, "each") <= I_DM, f"{worst(short, 'each'):.0f} A"),
         ("Fuse whole in every case: I²t below 15 A²s", worst([m for m in every if m is not regen], "i2t") < I2T, f"{worst([m for m in every if m is not regen], 'i2t'):.1f} A²s; {worst(bare, 'i2t'):.0f} A²s without Q103"),
         ("Bus below 80 V (HW-PWR-003)", worst(every, "vbus") < 80, f"{worst(every, 'vbus'):.1f} V"),
