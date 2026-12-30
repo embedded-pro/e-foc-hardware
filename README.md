@@ -2,7 +2,7 @@
 
 [![kicad-bot](https://github.com/embedded-pro/e-foc-hardware/actions/workflows/kicad-bot.yml/badge.svg)](https://github.com/embedded-pro/e-foc-hardware/actions/workflows/kicad-bot.yml)
 [![KiCad](https://img.shields.io/badge/KiCad-10-blue.svg)](https://www.kicad.org/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-Non--Commercial-orange.svg)](LICENSE)
 
 Three-phase brushless (BLDC / PMSM) motor drives for the
 [**e-foc** Field-Oriented Control firmware](https://github.com/embedded-pro/e-foc), as **KiCad 10** projects.
@@ -238,4 +238,4 @@ behaviour is configured in [`release-please-config.json`](release-please-config.
 
 ## License
 
-Released under the [MIT License](LICENSE).
+e-foc-hardware Non-Commercial License: commercial use needs written permission from the owner. See [LICENSE](LICENSE).
